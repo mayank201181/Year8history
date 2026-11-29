@@ -694,7 +694,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Written with 1933 in mind, West Germany's 1949 Basic Law protected human dignity in Article 1, stripped the President of Article 48-style decree powers, created a Constitutional Court able to ban anti-democratic parties, and made tiny splinter parties harder to elect. Students sometimes assume the only way to stop extremism is abolishing elections, rather than building constitutional safeguards.",
+          "Written with 1933 in mind, West Germany's 1949 Basic Law protected human dignity in Article 1, stripped the President of Article 48-style decree powers, allowed a Constitutional Court to ban parties aiming to destroy democracy; separate electoral laws later added a 5% threshold to keep tiny splinter parties out. Students sometimes assume the only way to stop extremism is abolishing elections, rather than building constitutional safeguards.",
         difficulty: "challenge",
         guideRef: "why-hitler-came-to-power",
         hints: ["Think back to the specific Weimar weaknesses that helped Hitler in 1930–33.", "Which constitutional safeguards directly block rule by presidential decree and anti-democratic parties?"],
@@ -2027,7 +2027,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "hitler-rise-m6-q17",
-        question: "Why did losing 34 seats in November 1932 NOT prevent Adolf Hitler from becoming Chancellor two months later?",
+        question: "Why did losing 34 seats in November 1932 NOT prevent Adolf Hitler from becoming Chancellor less than three months later?",
         options: [
           "The Nazis quickly won an outright majority of over 50% in a fresh December 1932 election",
           "The Weimar constitution required Hindenburg to appoint whichever party lost seats in autumn",

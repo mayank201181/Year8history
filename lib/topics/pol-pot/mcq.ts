@@ -221,13 +221,13 @@ export const mcqPapers: Paper[] = [
         question: "A student writes: \"Most people who died under the Khmer Rouge were executed.\" Which piece of evidence most challenges this claim?",
         options: [
           "S-21 held somewhere between about 12,000 and 20,000 prisoners",
-          "Historians think even more people died from starvation, overwork and untreated disease than from execution",
+          "Many historians estimate that as many people, or more, died from starvation, overwork and untreated disease as from execution",
           "Around 20,000 mass graves have been found across Cambodia",
           "Duch, the head of S-21, was convicted in 2010",
         ],
         answerIndex: 1,
         explanation:
-          "Executions were widespread, but most historians estimate that hunger, exhaustion and disease — all caused by the regime's policies — killed even more people. The S-21 numbers and mass graves are evidence of killing, so they support rather than challenge the claim; Duch's conviction does not address it at all.",
+          "Executions were widespread, but many historians estimate that hunger, exhaustion and disease — all caused by the regime's policies — killed at least as many people (the exact split is disputed). The S-21 numbers and mass graves are evidence of killing, so they support rather than challenge the claim; Duch's conviction does not address it at all.",
         difficulty: "challenge",
         guideRef: "genocide-and-fall",
         hints: ["You need evidence that points the *other* way.", "Which option is about a different cause of death?"],
@@ -254,7 +254,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "pol-pot-m1-q16",
-        question: "What brought the secret US bombing of Cambodia to an end in August 1973?",
+        question: "What brought the US bombing of Cambodia to an end in August 1973?",
         options: [
           "Prince Sihanouk signed a peace treaty with President Nixon",
           "The Khmer Rouge shot down most of the American aircraft",
@@ -263,7 +263,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "The US bombing widened after 1970 and only stopped in August 1973 when the US Congress cut off the funding for it. General Lon Nol depended heavily on American air support to hold back the Khmer Rouge, so he would never have asked the USA to stop.",
+          "The secret bombing of 1969–70 was followed by open bombing, which widened after 1970 and only stopped in August 1973 when the US Congress cut off the funding for it. General Lon Nol depended heavily on American air support to hold back the Khmer Rouge, so he would never have asked the USA to stop.",
         difficulty: "warmup",
         guideRef: "war-spills-over",
         hints: ["Think about who in the United States had been kept in the dark when the bombing began in 1969."],
@@ -1070,7 +1070,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "pol-pot-m4-q07",
-        question: "What military operation took place in April–May 1970, shortly after Lon Nol removed Sihanouk from power?",
+        question: "What military operation began in late April 1970, shortly after Lon Nol removed Sihanouk from power?",
         options: [
           "North Vietnamese forces captured Phnom Penh for the first time",
           "The US Congress voted to cut off all funding for bombing Cambodia",
@@ -1079,7 +1079,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Following the 18 March 1970 coup, US and South Vietnamese ground troops crossed into Cambodia in April–May 1970 to attack North Vietnamese bases along the border. Congress did not cut off bombing funds until August 1973, and China supported Sihanouk and the Khmer Rouge, not Lon Nol.",
+          "Following the 18 March 1970 coup, US and South Vietnamese ground troops crossed into Cambodia from late April 1970 (US troops left by the end of June) to attack North Vietnamese bases along the border. Congress did not cut off bombing funds until August 1973, and China supported Sihanouk and the Khmer Rouge, not Lon Nol.",
         difficulty: "core",
         guideRef: "war-spills-over",
         hints: ["Check the year carefully: this happened right after the March 1970 coup.", "Which foreign forces were fighting North Vietnam in 1970?"],

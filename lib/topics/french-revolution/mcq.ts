@@ -1024,7 +1024,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "french-revolution-m3-q19",
-        question: "Which government ruled France between the end of the Terror (**1795**) and Napoleon's coup (**1799**)?",
+        question: "Which government ruled France from **1795** until Napoleon's coup in **1799**, after the Terror had ended in 1794?",
         options: [
           "The Directory, consisting of five Directors and a two-chamber parliament",
           "The Estates-General, meeting again as three separate estates",
@@ -2148,7 +2148,7 @@ export const mcqPapers: Paper[] = [
         question: "Which country declared independence on **1 January 1804** under **Jean-Jacques Dessalines**, becoming the first state founded by formerly enslaved people?",
         options: ["Guadeloupe", "Martinique", "Corsica", "Haiti"],
         answerIndex: 3,
-        explanation: "After defeating the army Napoleon sent to reimpose French control and slavery, former enslaved people in Saint-Domingue declared independence as Haiti on 1 January 1804 under Jean-Jacques Dessalines. Guadeloupe and Martinique are sharp distractors: they stayed French colonies where Napoleon's 1802 restoration of slavery lasted until 1848.",
+        explanation: "After defeating the army Napoleon sent to reimpose French control and slavery, former enslaved people in Saint-Domingue declared independence as Haiti on 1 January 1804 under Jean-Jacques Dessalines. Guadeloupe and Martinique are sharp distractors: they stayed French colonies where slavery continued until 1848 (restored in Guadeloupe in 1802; in Martinique, occupied by Britain in 1794–1802, it had never been ended).",
         difficulty: "warmup",
         guideRef: "revolution-change-and-continuity",
         hints: ["It was the new name chosen for the former French colony of Saint-Domingue."],

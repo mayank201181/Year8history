@@ -778,7 +778,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Just as a spark does nothing without dry fuel and heat, a trigger — such as storming the Bastille or Papen persuading Hindenburg — only sets off a major event because deeper causes built up first. Assuming the trigger is always the most important cause simply because it came last is one of the commonest causation misconceptions.",
+          "Just as a spark does nothing without dry fuel and heat, a trigger — such as Louis XVI summoning the Estates-General or Papen persuading Hindenburg — only sets off a major event because deeper causes built up first. Assuming the trigger is always the most important cause simply because it came last is one of the commonest causation misconceptions.",
         difficulty: "challenge",
         guideRef: "causation-and-consequence",
         hints: [
@@ -1439,7 +1439,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "historians-toolkit-m4-q12",
         question:
-          "In 1961 historian W. L. Warren described King John as a “capable administrator with serious flaws” — far more balanced than Matthew Paris's fierce attack in the mid-1200s. What major type of evidence allowed modern historians like Warren to revise the monks' verdict?",
+          "In 1961 historian W. L. Warren portrayed King John as a capable administrator with serious flaws — far more balanced than Matthew Paris's fierce attack in the mid-1200s. What major type of evidence allowed modern historians like Warren to revise the monks' verdict?",
         options: [
           "Robin Hood ballads and Hollywood films about Sherwood Forest",
           "King John's personal diary discovered in 1960",
@@ -1885,7 +1885,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "While Matthew Paris and Roger of Wendover placed John at the 'villain' end and W. L. Warren (1961) pushed strongly towards 'capable administrator with serious flaws', many recent historians take a middle position: acknowledging his administrative energy while still judging him cruel and untrustworthy. Putting them alongside Robin Hood films confuses academic historical scholarship with popular entertainment.",
+          "While Matthew Paris and Roger of Wendover placed John at the 'villain' end and W. L. Warren (1961) pushed strongly towards a view of John as a capable administrator with serious flaws, many recent historians take a middle position: acknowledging his administrative energy while still judging him cruel and untrustworthy. Putting them alongside Robin Hood films confuses academic historical scholarship with popular entertainment.",
         difficulty: "challenge",
         guideRef: "interpretations",
         hints: [
@@ -1939,7 +1939,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "historians-toolkit-m5-q16",
         question:
-          "The Nazi Party's share of the vote actually **fell** from about 37% in July 1932 to about 33% in November 1932 — just two months before Hitler became Chancellor. Why is this fact so important when weighing the causes of Hitler's rise?",
+          "The Nazi Party's share of the vote actually **fell** from about 37% in July 1932 to about 33% in November 1932 — less than three months before Hitler became Chancellor. Why is this fact so important when weighing the causes of Hitler's rise?",
         options: [
           "It proves the Depression had no effect on German voters at all",
           "It shows the Nazis won an absolute majority in November 1932",
@@ -2319,7 +2319,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "historians-toolkit-m6-q14",
         question:
-          "In 1789, what final **trigger** turned years of resentment over the estate system and months of hunger into open revolution in Paris?",
+          "In July 1789, which event is often described as the spark that turned years of resentment over the estate system and months of hunger into open, violent revolution on the streets of Paris?",
         options: [
           "The centuries-old tax privileges of the clergy and nobility",
           "The bad harvest of 1788 that drove bread prices higher",
@@ -2328,7 +2328,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "The storming of the Bastille on 14 July 1789 was the immediate spark (trigger) that ignited open revolution after the Third Estate had formed the National Assembly. The bad harvest of 1788 is a tempting distractor, but it was a short-term cause in the months beforehand; tax privileges were long-term; and Napoleon's coronation (1804) came fifteen years *after* 1789.",
+          "The storming of the Bastille on 14 July 1789 was the immediate spark that ignited open revolution in Paris after the Third Estate had formed the National Assembly (historians often call Louis XVI's summoning of the Estates-General the trigger of the Revolution as a whole). The bad harvest of 1788 is a tempting distractor, but it was a short-term cause in the months beforehand; tax privileges were long-term; and Napoleon's coronation (1804) came fifteen years *after* 1789.",
         difficulty: "warmup",
         guideRef: "causation-and-consequence",
         hints: ["A trigger is the final spark right at the outbreak of the event — which option happened on 14 July 1789?"],

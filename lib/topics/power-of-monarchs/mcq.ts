@@ -1565,7 +1565,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "John depended heavily on paid mercenary armies — which increased his need for cash from scutage, fines and reliefs and angered his barons. The royal navy belonged to Henry VIII's era, Rajput allies to Mughal India under Akbar, and the Witan ended after 1066.",
+          "John depended heavily on paid mercenary armies — which increased his need for cash from scutage, fines and reliefs and angered his barons. A Tudor navy belonged to Henry VIII's era (though John himself built up royal galleys), Rajput allies to Mughal India under Akbar, and the Witan ended after 1066.",
         difficulty: "warmup",
         guideRef: "tools-of-control",
         hints: ["Hiring these professional foreign soldiers was one reason John demanded so much money in taxes."],

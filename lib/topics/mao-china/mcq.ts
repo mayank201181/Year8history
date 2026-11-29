@@ -1381,16 +1381,16 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "mao-china-m5-q04",
-        question: "Roughly how far did the Red Army travel during the Long March (1934–35), comparing historians' estimates with the official figure?",
+        question: "Roughly how far is the Red Army's Long March (1934–35) usually said to have covered, and what is the official Communist figure?",
         options: [
           "Roughly 1,000 km (official figure 1,500 km)",
           "Roughly 3,000 km (official figure 4,000 km)",
-          "Roughly 10,000 km (official figure 12,500 km)",
+          "Usually given as roughly 10,000 km (official figure 25,000 li, about 12,500 km)",
           "Roughly 30,000 km (official figure 40,000 km)",
         ],
         answerIndex: 2,
         explanation:
-          "The year-long zig-zag retreat from Jiangxi to Shaanxi covered roughly 10,000 km across mountains, rivers and swamps, while the official Communist figure is 12,500 km. Estimating 30,000 km exaggerates the distance far beyond China's width, while 1,000 km underestimates how far the Red Army circled west to evade GMD forces.",
+          "The year-long zig-zag retreat from Jiangxi to Shaanxi is usually said to have covered roughly 10,000 km, against the official figure of 25,000 li (about 12,500 km). Distances are estimates: two researchers who retraced the route in 2003 argued it was nearer 6,000 km. Estimating 30,000 km exaggerates the distance far beyond China's width, while 1,000 km underestimates how far the Red Army circled west to evade GMD forces.",
         difficulty: "warmup",
         guideRef: "nationalists-vs-communists",
         hints: ["Think in five figures — around ten thousand kilometres."],

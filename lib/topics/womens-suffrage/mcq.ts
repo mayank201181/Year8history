@@ -633,7 +633,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Meeting shortly after Lloyd George became Prime Minister, the cross-party Speaker's Conference recommended giving the vote to some women alongside reform for men — laying the groundwork for the 1918 Act. Saying it rejected change gets the outcome backwards.",
+          "Set up under Asquith in October 1916 and reporting in January 1917, shortly after Lloyd George became Prime Minister, the cross-party Speaker's Conference recommended giving the vote to some women alongside reform for men — laying the groundwork for the 1918 Act. Saying it rejected change gets the outcome backwards.",
         difficulty: "core",
         guideRef: "the-vote-is-won",
         hints: ["‘Cross-party’ means MPs from different parties trying to agree on voting reform.", "What law followed a year later, in February 1918?"],

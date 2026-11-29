@@ -913,7 +913,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Germany's own military commanders, Hindenburg and Ludendorff, admitted on 29 September 1918 that the war was lost and urged an armistice — proving the stab-in-the-back myth was false. Picking Friedrich Ebert and Philipp Scheidemann falls right into the nationalists' trap: those civilian politicians signed the armistice later, but did not cause the defeat.",
+          "Germany's own military commanders, Hindenburg and Ludendorff, admitted on 29 September 1918 that the war was lost and urged an armistice — proving the stab-in-the-back myth was false. Picking Friedrich Ebert and Philipp Scheidemann falls right into the nationalists' trap: these civilian politicians led the new republic that accepted the armistice (signed by Matthias Erzberger), but they did not cause the defeat.",
         difficulty: "core",
         guideRef: "germany-after-ww1",
         hints: ["Remember why the stab-in-the-back myth was false.", "Who actually commanded the German army in autumn 1918?"],
@@ -1159,7 +1159,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "With its army capped at 100,000 men and no tanks or air force under Versailles, Germany could not defeat France militarily, so Ebert's government urged workers to strike instead. Picking Hindenburg is a chronology trap (he did not become President until 1925), and saying the army was completely abolished exaggerates the Versailles limit.",
+          "With its army capped at 100,000 men and no tanks or air force under Versailles, Germany could not defeat France militarily, so Chancellor Wilhelm Cuno's government urged workers to strike instead. Picking Hindenburg is a chronology trap (he did not become President until 1925), and saying the army was completely abolished exaggerates the Versailles limit.",
         difficulty: "core",
         guideRef: "crises-of-1923",
         hints: ["Link the Treaty of Versailles (‘A’ in LAMB) to the Ruhr crisis of 1923.", "Check who was actually President in January 1923."],

@@ -1082,11 +1082,11 @@ export const mcqPapers: Paper[] = [
           "In 1959 Britain surrendered defence and foreign affairs as well, making Singapore fully independent",
           "In 1959 Britain took back control of housing, schools and local budgets from elected Singapore ministers",
           "Nothing changed in 1959: appointed British officials still held a majority of Assembly seats until 1965",
-          "In 1955 Britain kept defence, foreign affairs and internal security; in 1959 it kept only defence and foreign affairs",
+          "In 1955 Britain kept defence, foreign affairs and internal security; in 1959 it kept defence and foreign affairs, and shared internal security through an Internal Security Council",
         ],
         answerIndex: 3,
         explanation:
-          "Under the 1955 Rendel Constitution Britain kept defence, foreign affairs and internal security; in 1959 full internal self-government gave Singapore's fully elected Assembly control of internal affairs while Britain still kept defence and foreign affairs. Believing 1959 brought full independence is a classic misconception — independence did not come until 9 August 1965.",
+          "Under the 1955 Rendel Constitution Britain kept defence, foreign affairs and internal security; in 1959 full internal self-government gave Singapore's fully elected Assembly control of most internal affairs, while Britain kept defence and foreign affairs and internal security was shared through an Internal Security Council (British, Singaporean and Malayan members). Believing 1959 brought full independence is a classic misconception — independence did not come until 9 August 1965.",
         difficulty: "challenge",
         guideRef: "democracy-in-singapore",
         hints: [
@@ -1751,7 +1751,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "democracy-rights-m5-q16",
         question:
-          "> “No free man shall be seized or imprisoned … except by the lawful judgement of his equals or by the law of the land.” — Magna Carta, clause 39, 1215\n\nWhich article of the Universal Declaration of Human Rights (1948) most directly expands this medieval safeguard to *every* human being?",
+          "> “No free man shall be seized or imprisoned … except by the lawful judgement of his equals or by the law of the land.” — Magna Carta, clause 39, 1215\n\nWhich of these articles of the Universal Declaration of Human Rights (1948) most directly expands this medieval safeguard to *every* human being?",
         options: [
           "Article 21 — the right to genuine elections by universal suffrage and secret vote",
           "Article 23 — the right to work and equal pay for equal work",
@@ -1760,7 +1760,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Clause 39 protected 'free men' from arbitrary imprisonment without lawful judgement, a principle expanded to all human beings in UDHR Article 10 (a fair and public hearing by an independent court). Article 21 is tempting because Magna Carta is often misremembered as democratic, yet Clause 39 is about justice and fair trials, not elections.",
+          "Clause 39 protected 'free men' from arbitrary imprisonment without lawful judgement, a principle expanded to all human beings in UDHR Article 10 (a fair and public hearing by an independent court). (Article 9, 'No one shall be subjected to arbitrary arrest, detention or exile', is the closest match of all, but it is not one of the options.) Article 21 is tempting because Magna Carta is often misremembered as democratic, yet Clause 39 is about justice and fair trials, not elections.",
         difficulty: "challenge",
         guideRef: "early-democracy",
         hints: [
@@ -1777,13 +1777,13 @@ export const mcqPapers: Paper[] = [
           "Which modern British practice is a living reminder of the constitutional monarchy created by the Bill of Rights in 1689?",
         options: [
           "The monarch still collects Ship Money whenever MPs disagree over annual tax budgets",
-          "The monarch personally appoints the Prime Minister without waiting for general elections",
+          "The monarch chooses any Prime Minister they personally prefer, even one without the support of the House of Commons",
           "The monarch still presides over treason trials inside the House of Commons each year",
           "The monarch opens Parliament each session by reading a speech written by the government",
         ],
         answerIndex: 3,
         explanation:
-          "Today the British monarch opens each session of Parliament with a speech written by the government — showing that the monarch reigns, yet governs within laws and decisions made by Parliament as settled in 1689. Raising Ship Money or choosing the Prime Minister without elections contradicts constitutional monarchy completely.",
+          "Today the British monarch opens each session of Parliament with a speech written by the government — showing that the monarch reigns, yet governs within laws and decisions made by Parliament as settled in 1689. Raising Ship Money, or picking a Prime Minister who lacks the Commons' support, would contradict constitutional monarchy: today the monarch appoints whoever can command a majority in the Commons.",
         difficulty: "challenge",
         guideRef: "parliament-vs-crown",
         hints: [
@@ -2094,7 +2094,7 @@ export const mcqPapers: Paper[] = [
         question:
           "The UDHR (1948) was not legally binding. How were some of its human rights principles later given real legal force?",
         options: [
-          "Through later treaties like the 1966 UN covenants and courts like the 1950 European Convention",
+          "Through later binding treaties like the 1966 UN covenants and the 1950 European Convention on Human Rights, which set up its own court",
           "By inserting all 30 UDHR articles directly into England's medieval Magna Carta in 1949",
           "By empowering the UN General Assembly to abolish national parliaments in member countries",
           "They never gained binding legal force in any international treaty or regional court",

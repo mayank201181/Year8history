@@ -14,7 +14,7 @@ export const practice: TopicPractice = {
         { spec: { type: "number", value: 1970 }, feedback: "1970 is the year of Lon Nol's coup. The secret bombing had already begun a year earlier, while Sihanouk was still in power." },
         { spec: { type: "number", value: 1973 }, feedback: "1973 is when the bombing ended — the US Congress stopped it in August 1973." },
       ],
-      solution: ["The secret bombing began in March 1969, ordered by President Nixon.", "It targeted North Vietnamese bases and supply routes, and lasted until August 1973."],
+      solution: ["The secret bombing began in March 1969, ordered by President Nixon.", "It targeted North Vietnamese bases and supply routes; it was kept secret at first, and US bombing of Cambodia continued openly until August 1973."],
       commonError: "Mixing up the start of the bombing (1969) with the coup (1970).",
       difficulty: "warmup",
       guideRef: "war-spills-over",
