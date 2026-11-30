@@ -1524,7 +1524,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "historians-toolkit-m4-q16",
         question:
-          "In 1948, Eleanor Roosevelt hoped the Universal Declaration of Human Rights would become “the international Magna Carta for all men everywhere”. In causation and consequence analysis, Magna Carta's influence on later ideas about human rights is best classified as…",
+          "In 1948, Eleanor Roosevelt hoped the Universal Declaration of Human Rights would become “the international Magna Carta of all men everywhere”. In causation and consequence analysis, Magna Carta's influence on later ideas about human rights is best classified as…",
         options: [
           "a short-term consequence of sealing the charter in June 1215",
           "a long-term cause of King John's quarrel with the Pope",

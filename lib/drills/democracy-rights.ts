@@ -717,7 +717,7 @@ export const drills: Drill[] = [
       },
       {
         tier: 2,
-        prompt: "Who was Singapore's first Yang di-Pertuan Negara (1959) and then its first President (1965)?",
+        prompt: "Who was Singapore's first Malayan-born Yang di-Pertuan Negara (1959) and then its first President (1965)?",
         answer: txt(["Yusof Ishak", "Yusof bin Ishak", "Encik Yusof Ishak", "Yusof"], "Yusof Ishak"),
         solution: "Yusof Ishak, a journalist who co-founded the Malay newspaper Utusan Melayu. His face is on Singapore's banknotes.",
         hint: "His portrait is on every Singapore banknote today.",

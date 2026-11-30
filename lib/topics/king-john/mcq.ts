@@ -1017,7 +1017,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "king-john-m3-q20",
-        question: "In 1948, Eleanor Roosevelt hoped which global document would become “the international Magna Carta for all men everywhere”?",
+        question: "In 1948, Eleanor Roosevelt hoped which global document would become “the international Magna Carta of all men everywhere”?",
         options: [
           "The Treaty of Le Goulet",
           "The Petition of Right",

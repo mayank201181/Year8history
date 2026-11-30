@@ -97,7 +97,7 @@ function order1066(rng: Rng, tier: 1 | 2 | 3): DrillItem {
     return {
       prompt: `${cap(a.label)} was on ${a.date} 1066 and ${b.label} was on ${b.date} 1066. How many days later was the second event?`,
       answer: { type: "number", value: gap },
-      solution: [`Count on from ${a.date} to ${b.date}: ${gap} days. (September has 30 days, October 31, November 30.)`],
+      solution: [`Count on from ${a.date} to ${b.date}: ${gap} day${gap === 1 ? "" : "s"}.${a.date.split(" ")[1] !== b.date.split(" ")[1] ? " (September has 30 days, October 31, November 30.)" : ""}`],
       hint: "Count to the end of the first month, then add the days in each later month.",
       traps: gap > 1 ? [{ spec: { type: "number", value: gap + 1 }, feedback: "You counted both end days — count the days AFTER the first date." }] : undefined,
     };
