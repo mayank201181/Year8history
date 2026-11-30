@@ -258,7 +258,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Friedrich Ebert led the Social Democrats (SPD), the largest democratic socialist party, when the Kaiser abdicated on 9 November 1918. A common trap is picking the Centre Party (which Heinrich Brüning led later in 1930) or the Communists (the Spartacists actually rose up against Ebert's government in January 1919).",
+          "Friedrich Ebert led the Social Democrats (SPD), the largest democratic socialist party, when the Kaiser abdicated on 9 November 1918. A common trap is picking the Centre Party (the party of Heinrich Brüning, Chancellor from 1930) or the Communists (the Spartacists actually rose up against Ebert's government in January 1919).",
         difficulty: "warmup",
         guideRef: "germany-after-ww1",
         hints: ["Its initials were SPD, and it wanted a democratic republic rather than a communist revolution."],
@@ -1546,7 +1546,7 @@ export const mcqPapers: Paper[] = [
           "When armed police blocked the Nazi march through Munich on 9 November 1923, gunfire broke out, killing sixteen Nazis and four policemen and ending the Putsch within moments. Exaggerating the clash into hundreds of dead is a common trap — the Nazi Party was still a small, local movement in 1923.",
         difficulty: "core",
         guideRef: "crises-of-1923",
-        hints: ["The Nazi Party was still small in 1923, so casualties were in the dozens, not hundreds.", "Both marchers and police suffered losses when shots were fired."],
+        hints: ["The Nazi Party was still small in 1923, so the dead numbered about twenty, not hundreds.", "Both marchers and police suffered losses when shots were fired."],
         strategy: "Use precise evidence",
       },
       {

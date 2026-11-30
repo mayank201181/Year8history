@@ -138,7 +138,7 @@ L("chrono", "Somebody turn me over. And save me a prata.", mood="bored", shot="w
 
 # ---------------- PAUSE CHALLENGE ----------------
 card("PAUSE CHALLENGE", "Chrono gives you 5 seconds. Then he gets smug.", 3.0)
-challenge(1, "Who won the Battle of Stamford Bridge, 25 Sept 1066?", "Harold", "Harold beat Hardrada and Tostig in the north",
+challenge(1, "Who won the Battle of Stamford Bridge, 25 Sept 1066?", "Harold Godwinson", "Harold beat Hardrada and Tostig in the north",
   "Question one. Who won the Battle of Stamford Bridge, in September ten sixty six?",
   "Harold Godwinson. Harold with an O beat Harald with an A. Then he had to march all the way south.")
 challenge(2, "Why did Hardrada's invasion help William win at Hastings?", "Tired army", "Battle + 200-mile march; south coast unguarded",
