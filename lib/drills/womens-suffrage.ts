@@ -476,7 +476,7 @@ export const drills: Drill[] = [
         traps: [{ spec: { type: "number", value: 30 }, feedback: "30 was the 1918 age. 1928 made it equal with men." }],
       },
       {
-        prompt: "Asquith had long opposed votes for women, but women's war work changed his mind. In which year did he say so publicly? Type a year.",
+        prompt: "Asquith had long opposed votes for women, but women's war work changed his mind. In which year did he tell the Commons so, in the debate on the Speaker's Conference plan? Type a year.",
         answer: { type: "number", value: 1917, display: "1917" },
         solution: "1917 — the year the Speaker's Conference plan went before Parliament.",
         hint: "Halfway through the war, the year before the Act.",

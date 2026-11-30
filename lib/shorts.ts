@@ -981,7 +981,7 @@ export const SHORTS: ShortClip[] = [
     "index": 6,
     "totalInTopic": 6,
     "title": "William I & 1066 — 3 Quick-Fire Exam Challenges",
-    "summary": "Q1: Who won the Battle of Stamford Bridge, 25 Sept 1066? → Harold · Q2: Why did Hardrada's invasion help William win at Hastings? → Tired army · Q3: In the feudal system, what did a baron owe the k...",
+    "summary": "Q1: Who won the Battle of Stamford Bridge, 25 Sept 1066? → Harold Godwinson · Q2: Why did Hardrada's invasion help William win at Hastings? → Tired army · Q3: In the feudal system, what did a baron owe the k...",
     "startSec": 441.25,
     "endSec": 499.0,
     "durationSec": 57.75,
@@ -991,7 +991,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 444.25,
         "who": "Quiz",
-        "text": "Who won the Battle of Stamford Bridge, 25 Sept 1066? — Answer: Harold"
+        "text": "Who won the Battle of Stamford Bridge, 25 Sept 1066? — Answer: Harold Godwinson"
       },
       {
         "t": 462.4,

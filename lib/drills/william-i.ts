@@ -288,7 +288,7 @@ const TERMS: BankItem[] = [
     solution: "A villein: the largest group in the feudal pyramid.",
   },
   {
-    prompt: "What were the barons and bishops who held land directly from the king called? (four words with hyphens)",
+    prompt: "What were the barons and bishops who held land directly from the king called? (three words with hyphens)",
     answer: { type: "text", accept: ["tenants-in-chief", "tenant-in-chief", "tenants in chief", "tenant in chief"], display: "Tenants-in-chief" },
     solution: "Tenants-in-chief: they held land straight from the king and owed him knights.",
   },

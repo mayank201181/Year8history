@@ -747,7 +747,7 @@ export const drills: Drill[] = [
       },
       {
         tier: 2,
-        prompt: "What change to voter registration, introduced in 1955, made Singapore's electorate jump from about 22,000 to about 300,000?",
+        prompt: "What change to voter registration, introduced in 1955, made Singapore's electorate jump from about 22,000 in 1948 to about 300,000?",
         answer: txt(["automatic registration", "automatic voter registration", "automatic"], "Automatic registration"),
         solution: "Automatic registration: people no longer had to sign themselves up to vote.",
         hint: "People no longer had to apply.",
@@ -829,7 +829,7 @@ export const drills: Drill[] = [
         hint: "It turned the Declaration of Right into law.",
       },
       {
-        prompt: "American colonists objected to taxes passed by a Parliament they could not elect. What three-word slogan summed this up?",
+        prompt: "American colonists objected to taxes passed by a Parliament they could not elect. What four-word slogan summed this up?",
         answer: txt(["no taxation without representation", "taxation without representation"], "No taxation without representation"),
         solution: "'No taxation without representation' — leading to revolution and the Declaration of Independence in 1776.",
         hint: "No ___ without ___.",

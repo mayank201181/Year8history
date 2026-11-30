@@ -18,7 +18,7 @@ export const extras: TopicExtras = {
       materials: ["Two sheets of paper or card", "Coloured pencils or pens (including red, purple and green)", "A ruler"],
       steps: [
         "Choose one message, for example “Women pay taxes — women should vote.”",
-        "Make poster 1 as an NUWSS suffragist in 1907: use red, white and green, a calm and respectable tone, and invite people to a peaceful march or to sign a petition.",
+        "Make poster 1 as an NUWSS suffragist in 1909: use red, white and green, a calm and respectable tone, and invite people to a peaceful march or to sign a petition.",
         "Make poster 2 as a WSPU suffragette in 1912: use purple, white and green, the motto “Deeds not words”, and a bolder, more urgent tone.",
         "Show both posters to someone in your family without explaining. Ask which one they would have joined in 1912 — and which one they think an MP would have listened to.",
         "Write two sentences: one on a strength of each approach, one on a risk.",
@@ -38,7 +38,7 @@ export const extras: TopicExtras = {
         "Finally add a column for Singapore today: citizens aged 21 and over must vote. Compare your 1918 and 1928 columns — who gained the vote in between?",
       ],
       history:
-        "This turns the Reform Acts into people you know. It shows that before 1918 most men could not vote either, that 1918 still left out young women and many poorer women, and why 1928 — not 1918 — was the year of equal voting. It is the 1918/1928 trap, made personal. (The rules are simplified; the real ones had more conditions.)",
+        "This turns the Reform Acts into people you know. It shows that before 1918 about four in ten men could not vote either, that 1918 still left out young women and many poorer women, and why 1928 — not 1918 — was the year of equal voting. It is the 1918/1928 trap, made personal. (The rules are simplified; the real ones had more conditions.)",
     },
   ],
   bonusDiagrams: [

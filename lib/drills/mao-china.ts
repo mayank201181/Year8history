@@ -176,7 +176,7 @@ export const drills: Drill[] = [
         prompt: "Who did Mao choose as his successor, and ordered the arrest of the Gang of Four in October 1976?",
         answer: text(["Hua Guofeng", "Hua"], "Hua Guofeng"),
         solution: "Hua Guofeng. Within a few years he was sidelined by Deng Xiaoping.",
-        hint: "A little-known official from Hunan.",
+        hint: "A little-known official who had made his career in Hunan.",
         tier: 3,
       },
       {

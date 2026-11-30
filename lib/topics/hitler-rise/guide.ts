@@ -167,7 +167,7 @@ export const guide: TopicGuide = {
       heading: "From Chancellor to Führer",
       discovery: {
         problem:
-          "30 January 1933. Hitler is Chancellor — but not yet a dictator. List the obstacles in his way:\n\n- Only 3 of his cabinet colleagues are Nazis\n- The Nazis do not have a majority in the Reichstag, which makes the laws\n- President Hindenburg can dismiss him at any time\n- Other parties, trade unions and a free press can criticise him\n- The army is independent and suspicious of the SA\n- Within his own party, the SA leader Ernst Röhm wants a 'second revolution'\n\nBefore you read on: which obstacle would you expect him to remove first? And how could he remove them while still looking **legal**?",
+          "30 January 1933. Hitler is Chancellor — but not yet a dictator. List the obstacles in his way:\n\n- Only 3 members of the cabinet are Nazis, counting Hitler himself\n- The Nazis do not have a majority in the Reichstag, which makes the laws\n- President Hindenburg can dismiss him at any time\n- Other parties, trade unions and a free press can criticise him\n- The army is independent and suspicious of the SA\n- Within his own party, the SA leader Ernst Röhm wants a 'second revolution'\n\nBefore you read on: which obstacle would you expect him to remove first? And how could he remove them while still looking **legal**?",
         idea:
           "Hitler removed the obstacles one by one in about eighteen months. Most steps used the law — presidential decrees, a vote in the Reichstag — backed by intimidation and violence. This 'legal revolution' mattered: because each step looked lawful, judges, civil servants, soldiers and ordinary Germans went on obeying the government.",
       },
