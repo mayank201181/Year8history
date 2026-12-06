@@ -65,24 +65,24 @@ function topicCount(paper: ExamPaper): number {
 
 const TIPS = [
   {
-    icon: "✏️",
-    title: "Show your working on paper",
-    text: "Keep scrap paper and a pencil beside you. Writing each step makes slips easy to spot — and in a real exam, method earns marks even when the final answer is wrong.",
+    icon: "📜",
+    title: "Use PEEL and specific evidence",
+    text: "Back every Point with precise dates, names and events, then Explain clearly how that evidence answers the exact question asked.",
   },
   {
-    icon: "📏",
-    title: "Check units and rounding",
-    text: "Before you type, re-read the question: cm or cm²? To 1 decimal place or 3 significant figures? A fraction or a decimal?",
+    icon: "🔎",
+    title: "Interrogate historical sources",
+    text: "For source questions, look beyond what the source says: check who wrote it, when, why (NOP: Nature, Origin, Purpose) and its limits.",
   },
   {
     icon: "⏭️",
     title: "Skip and come back",
-    text: "Stuck for more than a couple of minutes? Jump ahead with the numbered buttons and return later with fresh eyes. Easy marks first.",
+    text: "Stuck on a tricky question? Jump ahead with the numbered buttons, pick up the quick knowledge marks first, and come back with fresh eyes.",
   },
   {
-    icon: "🔍",
-    title: "Estimate, then check",
-    text: "A quick estimate tells you whether an answer is sensible. Leave five minutes at the end to look back over everything.",
+    icon: "⚖️",
+    title: "Weigh both sides and judge",
+    text: "For essay questions, consider more than one factor or viewpoint and finish with a clear, justified judgement. Leave five minutes to check.",
   },
 ];
 
