@@ -1,0 +1,594 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Mao and Communist China",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 63.828,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.448,
+     "cap": "Room H2, Raffles Quay Academy, Singapore. Quill has summarised Mao's China in three bullet points.",
+     "who": "narr"
+    },
+    {
+     "id": "poster",
+     "start": 7.748,
+     "end": 18.137,
+     "cap": "**Quill:** Easy! **1911**: Mao topples the emperor! **1934**: the Long March wins a huge battle! **1949**: Mao wins an election!",
+     "who": "quill"
+    },
+    {
+     "id": "err1",
+     "start": 18.437,
+     "end": 25.285,
+     "cap": "**Tick:** Stop! **Mao Zedong** was only **17** in 1911 — that revolution belonged to **Sun Yat-sen's** movement!",
+     "who": "tick"
+    },
+    {
+     "id": "err2",
+     "start": 25.585,
+     "end": 32.519,
+     "cap": "**Scroll:** The **Long March** was a retreat where **nine in ten** never arrived — turned into legend by propaganda!",
+     "who": "scroll"
+    },
+    {
+     "id": "err3",
+     "start": 32.819,
+     "end": 38.707,
+     "cap": "**Arjun:** Strike three! Mao won through **civil war**, not free elections, building a **one-party state**!",
+     "who": "arjun"
+    },
+    {
+     "id": "enquiry",
+     "start": 39.007,
+     "end": 46.729,
+     "cap": "**Ms Patel:** Our enquiry asks: **Under what circumstances did dictatorships come to power?** Watch for **crisis**, **weak government**, and **leadership**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "road",
+     "start": 47.029,
+     "end": 57.376,
+     "cap": "**Arjun:** Then follow Mao's rule (**1949–76**) — land reform, Great Leap Forward, Cultural Revolution — and how historians judge him.",
+     "who": "arjun"
+    },
+    {
+     "id": "title",
+     "start": 57.676,
+     "end": 62.028,
+     "cap": "**ARCHIVE FEVER** — Episode 8: Mao and Communist China.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "crisis",
+   "title": "China in crisis, 1839–1927",
+   "short": "1839–1927",
+   "card": true,
+   "start": 63.828,
+   "end": 156.179,
+   "lines": [
+    {
+     "id": "humil",
+     "start": 65.628,
+     "end": 82.609,
+     "cap": "**Scroll:** From **1839**, the **'century of humiliation'**: Britain won the **Opium Wars (1839–42, 1856–60)**, taking **Hong Kong** (**Treaty of Nanjing, 1842**) under **unequal treaties** giving foreigners special rights.",
+     "who": "scroll"
+    },
+    {
+     "id": "defeats",
+     "start": 82.909,
+     "end": 95.901,
+     "cap": "**Ms Patel:** **Japan** beat China (**1894–95**), taking **Taiwan**, and eight nations crushed the **Boxer Rebellion (1900)**. Patriots blamed the weak **Qing dynasty** — Manchu emperors since 1644.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "rev1911",
+     "start": 96.201,
+     "end": 109.492,
+     "cap": "**Tick:** On **10 October 1911**, the **Wuchang** revolt began revolution. **Sun Yat-sen** — who raised funds in **Singapore** — led the Republic, and six-year-old emperor **Puyi** abdicated in **February 1912**.",
+     "who": "tick"
+    },
+    {
+     "id": "warlords",
+     "start": 109.792,
+     "end": 121.568,
+     "cap": "**Arjun:** Over **2,000 years** of emperors ended, yet the Republic stayed weak. After **Yuan Shikai** died (**1916**), China split among **warlords** — commanders with private armies.",
+     "who": "arjun"
+    },
+    {
+     "id": "may4",
+     "start": 121.868,
+     "end": 133.025,
+     "cap": "**Scroll:** On **4 May 1919**, the **May Fourth Movement** saw Beijing students protest **Versailles** giving **Shandong** rights to Japan, sparking a hunt for new ideas.",
+     "who": "scroll"
+    },
+    {
+     "id": "parties",
+     "start": 133.325,
+     "end": 147.555,
+     "cap": "**Ms Patel:** In **July 1921**, the **Chinese Communist Party (CCP)** formed in Shanghai with about **50 members**, including **Mao Zedong**. Sun rebuilt the Nationalist **Guomindang (GMD)** on nationalism, democracy, and livelihood.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "link",
+     "start": 147.855,
+     "end": 155.279,
+     "cap": "**Arjun:** Link the factors: **foreign humiliation** exposed **Qing weakness**, toppling the dynasty and leaving a **power vacuum**.",
+     "who": "arjun"
+    }
+   ]
+  },
+  {
+   "id": "civilwar",
+   "title": "Nationalists vs Communists",
+   "short": "1927–1935",
+   "card": true,
+   "start": 156.179,
+   "end": 246.908,
+   "lines": [
+    {
+     "id": "split",
+     "start": 157.979,
+     "end": 173.253,
+     "cap": "**Tick:** After Sun died (**1925**), **Chiang Kai-shek** led the GMD. The **First United Front (1923–27)** fought warlords — until Chiang's **Shanghai Massacre (April 1927)** killed thousands of Communists, starting civil war.",
+     "who": "tick"
+    },
+    {
+     "id": "barrel",
+     "start": 173.553,
+     "end": 180.7,
+     "cap": "**Scroll:** Mao's blunt lesson (**August 1927**): “Political power grows out of the barrel of a gun.”",
+     "who": "scroll"
+    },
+    {
+     "id": "peasant",
+     "start": 181.0,
+     "end": 192.541,
+     "cap": "**Ms Patel:** Over **80%** of Chinese were **peasants**. Against Soviet advice, Mao built rural bases — the **Jiangxi Soviet (1931)** — winning poor farmers by sharing landlords' land.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "march",
+     "start": 192.841,
+     "end": 208.948,
+     "cap": "**Tick:** Surrounded in **October 1934**, about **86,000** in the **Red Army** fled on the **Long March** — roughly **10,000 km** (officially **12,500**). Only about **8,000** reached **Shaanxi** (**October 1935**) — roughly **1 in 10**!",
+     "who": "tick"
+    },
+    {
+     "id": "zunyi",
+     "start": 209.248,
+     "end": 223.136,
+     "cap": "**Arjun:** How did retreat help Mao? At **Zunyi (January 1935)**, failed rivals lost credibility and Mao gained military leadership, dominating the party at **Yan'an** (Chairman from **1943**).",
+     "who": "arjun"
+    },
+    {
+     "id": "legend",
+     "start": 223.436,
+     "end": 237.58,
+     "cap": "**Quill:** Propaganda built a legend: the **Luding Bridge (May 1935)** symbolised courage — though historians debate the fighting — and **Edgar Snow** spread it in **Red Star Over China (1937)**.",
+     "who": "quill"
+    },
+    {
+     "id": "seeding",
+     "start": 237.88,
+     "end": 246.008,
+     "cap": "**Scroll:** Mao said (**December 1935**): “The Long March is a manifesto… a propaganda force… a seeding-machine.”",
+     "who": "scroll"
+    }
+   ]
+  },
+  {
+   "id": "victory",
+   "title": "War & Communist victory, 1937–49",
+   "short": "1937–1949",
+   "card": true,
+   "start": 246.908,
+   "end": 347.707,
+   "lines": [
+    {
+     "id": "japan",
+     "start": 248.708,
+     "end": 263.599,
+     "cap": "**Tick:** Japan took **Manchuria (1931)** and invaded in **July 1937**, committing the **Nanjing Massacre (December 1937)**. The **Xi'an Incident (1936)** forced a tense **Second United Front (1937–45)**.",
+     "who": "tick"
+    },
+    {
+     "id": "sglink",
+     "start": 263.899,
+     "end": 273.733,
+     "cap": "**Ms Patel:** Singapore link: **Tan Kah Kee** led war fundraising, and during Japan's **1942–45** occupation, Chinese men were targeted in the **Sook Ching** massacre.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "gmd",
+     "start": 274.033,
+     "end": 288.561,
+     "cap": "**Arjun:** Myth alert: the **GMD** fought most major battles against Japan and retreated to **Chongqing**. Losses, corruption, brutal conscription, and taxes during the **Henan famine (1942–43)** wrecked support.",
+     "who": "arjun"
+    },
+    {
+     "id": "ccp",
+     "start": 288.861,
+     "end": 304.307,
+     "cap": "**Ms Patel:** The **CCP** fought **guerrilla warfare** — small surprise attacks backed by locals — cut rents, and forbade taking 'a single needle or piece of thread'. Membership surged from **40,000 (1937)** to **1.2 million (1945)**!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "civil46",
+     "start": 304.607,
+     "end": 322.057,
+     "cap": "**Scroll:** In the **1946–49 Civil War**, runaway **inflation** made GMD money worthless by **1948** and troops deserted. The **People's Liberation Army (PLA)** won in **Manchuria** and **Huaihai (1948–49)**, spreading **land reform**.",
+     "who": "scroll"
+    },
+    {
+     "id": "prc",
+     "start": 322.357,
+     "end": 333.771,
+     "cap": "**Tick:** On **1 October 1949**, Mao proclaimed the **People's Republic of China (PRC)** at **Tiananmen Gate**, Beijing. Chiang and about two million followers retreated to **Taiwan**.",
+     "who": "tick"
+    },
+    {
+     "id": "lips",
+     "start": 334.071,
+     "end": 346.807,
+     "cap": "**Arjun:** Remember **LIPS**! **L**and reform, **I**nflation and corruption, **P**easant support, **S**ino-Japanese War — **GMD weaknesses** and **CCP strengths** together won 1949!",
+     "who": "arjun"
+    }
+   ]
+  },
+  {
+   "id": "fifties",
+   "title": "Building Mao's China, 1950–57",
+   "short": "1950s",
+   "card": true,
+   "start": 347.707,
+   "end": 438.756,
+   "lines": [
+    {
+     "id": "oneparty",
+     "start": 349.507,
+     "end": 357.165,
+     "cap": "**Ms Patel:** Mao's China was a **one-party state** — only one party allowed to rule — controlling government, army, courts, media, and schools.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "landref",
+     "start": 357.465,
+     "end": 373.721,
+     "cap": "**Scroll:** **Land reform (1950–52)** held 'speak bitterness' meetings against landlords, sharing land among peasants. Deaths in land reform and **1950–53** 'counter-revolutionary' campaigns exceeded a million.",
+     "who": "scroll"
+    },
+    {
+     "id": "social",
+     "start": 374.021,
+     "end": 384.944,
+     "cap": "**Arjun:** Many welcomed social reforms: the **Marriage Law (1950)** banned forced marriage and allowed divorce, alongside village **literacy** and **public-health** campaigns.",
+     "who": "arjun"
+    },
+    {
+     "id": "plan",
+     "start": 385.244,
+     "end": 400.519,
+     "cap": "**Tick:** In the **First Five-Year Plan (1953–57)**, Soviet help raised steel from **1.35 million tonnes (1952)** to **5.35 million (1957)**, while peasants entered **collective farms** by late **1956**.",
+     "who": "tick"
+    },
+    {
+     "id": "flowers",
+     "start": 400.819,
+     "end": 413.32,
+     "cap": "**Ms Patel:** In the **Hundred Flowers Campaign (1956–57)**, Mao invited criticism: 'Let a hundred flowers bloom, let a hundred schools of thought contend.' Critics soon attacked the Party's monopoly.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "rightist",
+     "start": 413.62,
+     "end": 430.196,
+     "cap": "**Scroll:** Mao reversed course! From **June 1957**, the **Anti-Rightist Campaign** labelled about **550,000** **'rightists'** — accused opponents losing jobs or sent to labour camps. Trap or shocked reaction? Historians debate.",
+     "who": "scroll"
+    },
+    {
+     "id": "silence",
+     "start": 430.496,
+     "end": 437.856,
+     "cap": "**Arjun:** Either way, intellectuals fell silent — removing honest warnings right before **1958's Great Leap Forward**.",
+     "who": "arjun"
+    }
+   ]
+  },
+  {
+   "id": "greatleap",
+   "title": "The Great Leap Forward, 1958–62",
+   "short": "Great Leap",
+   "card": true,
+   "start": 438.756,
+   "end": 533.347,
+   "lines": [
+    {
+     "id": "aim",
+     "start": 440.556,
+     "end": 452.887,
+     "cap": "**Ms Patel:** In **1957** Mao vowed to overtake **Britain's** industrial output in **15 years**. The **Great Leap Forward (1958–62)** used mass mobilisation over Soviet-style planning.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "communes",
+     "start": 453.187,
+     "end": 464.579,
+     "cap": "**Tick:** By late **1958**, almost all peasants lived in about **25,000** **people's communes** — giant farms sharing land, labour, and communal kitchens, with private plots abolished.",
+     "who": "tick"
+    },
+    {
+     "id": "furnaces",
+     "start": 464.879,
+     "end": 476.783,
+     "cap": "**Arjun:** Millions melted pots and tools in **backyard furnaces** into useless iron while crops rotted. Close planting and killing **sparrows** ('Four Pests') let insects ruin harvests.",
+     "who": "arjun"
+    },
+    {
+     "id": "false",
+     "start": 477.083,
+     "end": 494.725,
+     "cap": "**Ms Patel:** Fear drove **false reporting**: officials claimed **375 million tonnes** of grain in **1958** when real output was about **200 million** — plunging to **170**, **144**, and **148**. The state took and exported grain on fake numbers.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "lushan",
+     "start": 495.025,
+     "end": 506.396,
+     "cap": "**Scroll:** When Marshal **Peng Dehuai** spoke out at **Lushan (1959)**, Mao purged him. With no free press — as economist **Amartya Sen** highlighted — bad news stayed hidden.",
+     "who": "scroll"
+    },
+    {
+     "id": "famine",
+     "start": 506.696,
+     "end": 519.624,
+     "cap": "**Ms Patel:** The **Great Famine (1959–61)** hit rural peasants hardest. Because records were hidden, always give an **estimate**: roughly **15 to 45 million** deaths, around **30 million** commonly cited.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "recovery",
+     "start": 519.924,
+     "end": 532.447,
+     "cap": "**Arjun:** Mao stepped back as head of state (**1959**), staying Chairman, while **Liu Shaoqi** and **Deng Xiaoping** restored private plots. In **1962**, Liu called it **mostly man-made** — Mao never forgot.",
+     "who": "arjun"
+    }
+   ]
+  },
+  {
+   "id": "culturalrev",
+   "title": "Cultural Revolution & cult of Mao",
+   "short": "1966–1976",
+   "card": true,
+   "start": 533.347,
+   "end": 634.167,
+   "lines": [
+    {
+     "id": "why",
+     "start": 535.147,
+     "end": 546.475,
+     "cap": "**Ms Patel:** Sidelined and fearing a privileged elite, Mao launched the **Cultural Revolution (1966)** to regain authority and purge 'capitalist roaders' — including **Liu Shaoqi** and **Deng Xiaoping**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "guards",
+     "start": 546.775,
+     "end": 557.783,
+     "cap": "**Tick:** Student **Red Guards** rallied at **Tiananmen Square (1966)**, attacking the **'Four Olds'** — **Old CCHI**: **Customs, Culture, Habits, Ideas** — smashing temples, books, and art.",
+     "who": "tick"
+    },
+    {
+     "id": "persec",
+     "start": 558.083,
+     "end": 577.283,
+     "cap": "**Scroll:** Struggle sessions hit teachers and officials; **Liu** died (**1969**); deaths estimated at several hundred thousand to **2 million**. Schools shut (**1966**; exams paused to **1977**), and **17 million** youths 'sent down' (**1968**).",
+     "who": "scroll"
+    },
+    {
+     "id": "cult",
+     "start": 577.583,
+     "end": 588.911,
+     "cap": "**Ms Patel:** The **cult of personality** — propaganda making a leader seem almost god-like — peaked: Mao badges, 'The East is Red', and the **Little Red Book** (Quotations from Chairman Mao) outranked Party and family.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "sources",
+     "start": 589.211,
+     "end": 605.488,
+     "cap": "**Arjun:** Check the provenance! **Source A** (1960s smiling-Mao poster) shows the cult, not suffering; **Source B** (Jung Chang's 1991 memoir **Wild Swans**, written in Britain) shows one persecuted family. Ask: **useful FOR what?**",
+     "who": "arjun"
+    },
+    {
+     "id": "end76",
+     "start": 605.788,
+     "end": 618.844,
+     "cap": "**Tick:** From **1968**, the army reined in Red Guards. Mao died on **9 September 1976** — ending 27 PRC years — and weeks later his widow **Jiang Qing** and the **'Gang of Four'** were arrested.",
+     "who": "tick"
+    },
+    {
+     "id": "verdict",
+     "start": 619.144,
+     "end": 633.267,
+     "cap": "**Ms Patel:** In **1981** the CCP judged Mao **'70% right, 30% wrong'**. Historians disagree — **Frank Dikötter** stresses the huge human cost. Link back to our enquiry: **crisis, weak government, and leadership**.",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 634.167,
+   "end": 715.68,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 635.967,
+     "end": 639.124,
+     "cap": "**Ms Patel:** Before the bell — three memory hooks and five exam traps!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 639.424,
+     "end": 651.605,
+     "cap": "**Arjun:** **LIPS** for Civil War victory; **Lazy Pandas Find Leaves Crunchy** for Land reform, Plan, Flowers, Leap, Cultural Revolution; and **Old CCHI** — Cats Can Hide Inside!",
+     "who": "arjun"
+    },
+    {
+     "id": "t1",
+     "start": 651.905,
+     "end": 663.297,
+     "cap": "**Tick:** Trap 1: mixing up leaders! **Sun Yat-sen** (not 17-year-old Mao) led **1911**; **Guomindang** under Chiang fought **CCP** under Mao; and Mao won by **civil war**, not election!",
+     "who": "tick"
+    },
+    {
+     "id": "t2",
+     "start": 663.597,
+     "end": 674.477,
+     "cap": "**Scroll:** Trap 2: calling the **Long March** a victory or just retelling it — it was a **1-in-10 retreat**! Explain **how** **Zunyi (1935)** and legend raised Mao.",
+     "who": "scroll"
+    },
+    {
+     "id": "t3",
+     "start": 674.777,
+     "end": 687.641,
+     "cap": "**Arjun:** Trap 3: one-sided Civil War essays! Combine **GMD weaknesses** (war with Japan, corruption, inflation) with **CCP strengths** (land reform, discipline, guerrilla war)!",
+     "who": "arjun"
+    },
+    {
+     "id": "t4",
+     "start": 687.941,
+     "end": 700.165,
+     "cap": "**Ms Patel:** Trap 4: blaming the **Great Famine (1959–61)** only on weather or giving an **exact** toll — explain policy and fear, and give an **estimate**: **15–45 million**, around **30 million**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "t5",
+     "start": 700.465,
+     "end": 714.78,
+     "cap": "**Quill:** Trap 5: muddling the **Great Leap (1958–62)** with the **Cultural Revolution (1966–76)**, skipping **NOP provenance**, or forgetting **crisis, weak government, and leadership**!",
+     "who": "quill"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 715.68,
+   "end": 841.204,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 717.48,
+     "end": 722.515,
+     "cap": "**Arjun:** Five quick-fire questions! Say each answer out loud before the ring finishes.",
+     "who": "arjun"
+    },
+    {
+     "id": "q1",
+     "start": 722.815,
+     "end": 729.748,
+     "cap": "**Tick:** Question 1: What happened in the **Shanghai Massacre (1927)**, and what was **Mao's big idea** afterwards?",
+     "who": "tick"
+    },
+    {
+     "id": "a1",
+     "start": 734.048,
+     "end": 740.277,
+     "cap": "**Tick:** **Chiang** turned on the Communists starting civil war; Mao built a **peasant** revolution in the countryside!",
+     "who": "tick"
+    },
+    {
+     "id": "q2",
+     "start": 740.577,
+     "end": 748.62,
+     "cap": "**Scroll:** Question 2: Roughly how many started and finished the **Long March**, and which **1935** conference boosted Mao?",
+     "who": "scroll"
+    },
+    {
+     "id": "a2",
+     "start": 752.92,
+     "end": 759.555,
+     "cap": "**Scroll:** About **86,000** started, **8,000** arrived (**1 in 10**), and the **Zunyi Conference**!",
+     "who": "scroll"
+    },
+    {
+     "id": "q3",
+     "start": 759.855,
+     "end": 765.828,
+     "cap": "**Arjun:** Question 3: Give the exact date Mao proclaimed the **PRC**, and where **Chiang** retreated!",
+     "who": "arjun"
+    },
+    {
+     "id": "a3",
+     "start": 770.128,
+     "end": 772.965,
+     "cap": "**Ms Patel:** **1 October 1949**, and **Taiwan**!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "q4",
+     "start": 773.265,
+     "end": 780.284,
+     "cap": "**Ms Patel:** Question 4: Compare the **claimed** and **actual** 1958 grain harvest — and give historians' **estimate** of famine deaths!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "a4",
+     "start": 784.584,
+     "end": 796.147,
+     "cap": "**Arjun:** **375 million tonnes** claimed vs about **200 million** real; roughly **15 to 45 million** deaths, around **30 million** commonly cited!",
+     "who": "arjun"
+    },
+    {
+     "id": "q5",
+     "start": 796.447,
+     "end": 802.612,
+     "cap": "**Quill:** Question 5: Name the **'Four Olds'** attacked from **1966**, and the date **Mao died**!",
+     "who": "quill"
+    },
+    {
+     "id": "a5",
+     "start": 806.912,
+     "end": 813.163,
+     "cap": "**Scroll:** Old **customs, culture, habits, and ideas** — and **9 September 1976**!",
+     "who": "scroll"
+    },
+    {
+     "id": "outro",
+     "start": 813.463,
+     "end": 817.623,
+     "cap": "**Ms Patel:** Brilliant work! Now head to **Practise** for the Quick check and Mao's China drills.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 817.923,
+     "end": 832.536,
+     "cap": "**Quill:** Wait! Behold my fixed poster: **1911** Sun Yat-sen (Mao aged 17); Long March **86,000 to 8,000** retreat turned legend; and **1949** civil war victory!",
+     "who": "quill"
+    },
+    {
+     "id": "sting2",
+     "start": 832.836,
+     "end": 840.004,
+     "cap": "**Scroll:** Spotless evidence, Quill — stamped **Verified**! Even Tick is humming Lazy Pandas Find Leaves Crunchy.",
+     "who": "scroll"
+    }
+   ]
+  }
+ ],
+ "total": 841.204
+}

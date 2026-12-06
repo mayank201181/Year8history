@@ -1,0 +1,608 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The French Revolution",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 71.423,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.576,
+     "cap": "Room H2, Raffles Quay Academy, Singapore. Term 3 enquiry: how and why has democracy developed?",
+     "who": "narr"
+    },
+    {
+     "id": "playbill",
+     "start": 7.876,
+     "end": 18.308,
+     "cap": "**Quill:** Behold my playbill! Marie Antoinette cries 'Let them eat cake!', crowds free hundreds at the Bastille, and Louis XVI dies before the Republic!",
+     "who": "quill"
+    },
+    {
+     "id": "cake",
+     "start": 18.608,
+     "end": 26.949,
+     "cap": "**Scroll:** Check your **provenance**! No evidence proves she said that — a similar line appeared in **Rousseau's Confessions** when she was a child!",
+     "who": "scroll"
+    },
+    {
+     "id": "bastille",
+     "start": 27.249,
+     "end": 37.297,
+     "cap": "**Arjun:** Strike two! On **14 July 1789**, the **Bastille** held only **seven prisoners**. Parisians wanted **gunpowder**, and it mattered as a **symbol**!",
+     "who": "arjun"
+    },
+    {
+     "id": "order",
+     "start": 37.597,
+     "end": 46.493,
+     "cap": "**Tick:** Strike three! The **Republic** began in **September 1792** — four months **before** Louis XVI died in **January 1793**!",
+     "who": "tick"
+    },
+    {
+     "id": "patel",
+     "start": 46.793,
+     "end": 56.351,
+     "cap": "**Ms Patel:** In **1788** France had an absolute king; by **1793** he was executed and France was a republic; by **1804** it had an emperor!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "roadmap",
+     "start": 56.651,
+     "end": 65.099,
+     "cap": "**Arjun:** Let's see why revolution erupted, how it turned violent, and how far **equality**, **representation**, and **rights** changed — and **for whom**.",
+     "who": "arjun"
+    },
+    {
+     "id": "title",
+     "start": 65.399,
+     "end": 69.623,
+     "cap": "**ARCHIVE FEVER** — Episode 11: The French Revolution.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "ancien",
+   "title": "France under the Ancien Régime",
+   "short": "Ancien Régime",
+   "card": true,
+   "start": 71.423,
+   "end": 161.385,
+   "lines": [
+    {
+     "id": "def",
+     "start": 73.223,
+     "end": 83.868,
+     "cap": "**Scroll:** Before 1789, France lived under the **Ancien Régime** ('old order'): an **absolute monarchy** unlimited by any parliament or constitution.",
+     "who": "scroll"
+    },
+    {
+     "id": "louis",
+     "start": 84.168,
+     "end": 95.496,
+     "cap": "**Ms Patel:** **Louis XVI** (1774–92) claimed **Divine Right** — power from God. The **Estates-General** hadn't met since **1614**, and a **lettre de cachet** (sealed royal order) could jail anyone without trial.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "versailles",
+     "start": 95.796,
+     "end": 104.969,
+     "cap": "**Quill:** The court glittered at the **Palace of Versailles**. Austrian queen **Marie Antoinette** was blamed for royal spending and nicknamed **'Madame Deficit'**!",
+     "who": "quill"
+    },
+    {
+     "id": "puzzle",
+     "start": 105.269,
+     "end": 116.704,
+     "cap": "**Arjun:** Picture 1788: a wealthy bishop, a count in his château, and a struggling peasant. The collector arrives for the **taille** — the main direct royal tax. Who pays?",
+     "who": "arjun"
+    },
+    {
+     "id": "pyramid",
+     "start": 117.004,
+     "end": 128.716,
+     "cap": "**Ms Patel:** Only the peasant! **First Estate**: clergy (under 1%, collecting the Church **tithe**, no taille). **Second Estate**: nobility (about 2%, exempt from taille, top jobs, feudal dues).",
+     "who": "ms_patel"
+    },
+    {
+     "id": "third",
+     "start": 129.016,
+     "end": 137.699,
+     "cap": "**Tick:** **Third Estate** — about **97%** — paid the **taille**, the Church **tithe**, the **gabelle** (salt tax), and feudal dues! Hook: **Pray, Fight, Pay**!",
+     "who": "tick"
+    },
+    {
+     "id": "bourg",
+     "start": 137.999,
+     "end": 150.671,
+     "cap": "**Scroll:** Under **privilege**, tax followed **status, not wealth**. Yet the Third Estate included rich bankers, merchants, and lawyers — the **bourgeoisie** — with wealth and ideas, but no political voice!",
+     "who": "scroll"
+    },
+    {
+     "id": "exam",
+     "start": 150.971,
+     "end": 160.485,
+     "cap": "**Ms Patel:** Exam tip: on 'describe two features', pair each feature with a **precise fact** — like **97%**, or naming the **taille**, the Church **tithe**, and the **gabelle**!",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "causes",
+   "title": "Causes of the Revolution",
+   "short": "Causes",
+   "card": true,
+   "start": 161.385,
+   "end": 252.777,
+   "lines": [
+    {
+     "id": "bread",
+     "start": 163.185,
+     "end": 173.041,
+     "cap": "**Ms Patel:** Sort 1789's causes into **long-term**, **short-term**, and **trigger** — using **BREAD**: **B**ad harvest, **R**oyal debt, **E**nlightenment, **A**merican example, **D**ivided estates!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "enlight",
+     "start": 173.341,
+     "end": 188.915,
+     "cap": "**Scroll:** **Enlightenment** writers used reason to challenge tradition: **Montesquieu** (1748) urged separating powers; **Voltaire** attacked intolerance; **Rousseau** (1762) argued sovereignty belongs to the people.",
+     "who": "scroll"
+    },
+    {
+     "id": "quote",
+     "start": 189.215,
+     "end": 196.809,
+     "cap": "**Quill:** Hear **Rousseau** in **The Social Contract** (1762): “Man is born free, and everywhere he is in chains.”",
+     "who": "quill"
+    },
+    {
+     "id": "america",
+     "start": 197.109,
+     "end": 207.52,
+     "cap": "**Arjun:** Helping America defeat Britain (**1778–83**) sat in **two** piles: veterans like **Lafayette** brought home revolutionary ideas, while war costs deepened French debt!",
+     "who": "arjun"
+    },
+    {
+     "id": "debt",
+     "start": 207.82,
+     "end": 218.615,
+     "cap": "**Tick:** By **1788**, about **half** of spending paid debt interest! Ministers tried taxing the privileged, yet in **1787** the **Assembly of Notables** refused.",
+     "who": "tick"
+    },
+    {
+     "id": "hunger",
+     "start": 218.915,
+     "end": 228.749,
+     "cap": "**Ms Patel:** Hailstorms ruined the **1788** harvest, followed by a bitter winter. Paris bread prices nearly **doubled** by early **1789**, hitting workers hard.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "trigger",
+     "start": 229.049,
+     "end": 242.127,
+     "cap": "**Scroll:** The **trigger**: in **August 1788**, Louis called the **Estates-General** for **May 1789** — first since **1614**, 175 years earlier! People wrote **cahiers de doléances**, lists of grievances.",
+     "who": "scroll"
+    },
+    {
+     "id": "peel",
+     "start": 242.427,
+     "end": 251.877,
+     "cap": "**Arjun:** **Link** causes, don't just list them! Debt led to tax refusal, **which forced** the Estates-General — just when hungry people met new ideas.",
+     "who": "arjun"
+    }
+   ]
+  },
+  {
+   "id": "uprising",
+   "title": "1789: the year everything changed",
+   "short": "1789",
+   "card": true,
+   "start": 252.777,
+   "end": 341.949,
+   "lines": [
+    {
+     "id": "vote",
+     "start": 254.577,
+     "end": 266.161,
+     "cap": "**Tick:** **5 May 1789**: the **Estates-General** opens at Versailles — and stalls over voting! By **estate**, the privileged win **2–1**; by **head**, the Third Estate matched both combined!",
+     "who": "tick"
+    },
+    {
+     "id": "oath",
+     "start": 266.461,
+     "end": 277.896,
+     "cap": "**Ms Patel:** On **17 June**, the Third Estate declared itself the **National Assembly**. Locked out on **20 June**, deputies swore the **Tennis Court Oath**: not to separate until France had a constitution.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "bastille",
+     "start": 278.196,
+     "end": 290.548,
+     "cap": "**Arjun:** Louis ringed Paris with troops and sacked minister **Necker**. On **14 July**, crowds stormed the **Bastille** for **gunpowder** — about 100 attackers died, yet only **seven prisoners** were inside!",
+     "who": "arjun"
+    },
+    {
+     "id": "symbol",
+     "start": 290.848,
+     "end": 302.795,
+     "cap": "**Scroll:** Louis lost Paris, recalled Necker, and wore the **cockade**. The **Great Fear** hit châteaux, so on **4 August**, **feudal privileges** ended! **14 July** is France's national day.",
+     "who": "scroll"
+    },
+    {
+     "id": "decl",
+     "start": 303.095,
+     "end": 316.129,
+     "cap": "**Ms Patel:** On **26 August 1789**, the **Declaration of the Rights of Man** declared: “Men are born and remain free and equal in rights. Social distinctions may be founded only upon the general good.”",
+     "who": "ms_patel"
+    },
+    {
+     "id": "infer",
+     "start": 316.429,
+     "end": 327.437,
+     "cap": "**Arjun:** Inference tip: **'This suggests…'** they rejected birth privilege, tying rank to usefulness. It also promised liberty, property, security, and presumption of innocence.",
+     "who": "arjun"
+    },
+    {
+     "id": "march",
+     "start": 327.737,
+     "end": 341.049,
+     "cap": "**Tick:** **5–6 October**: women marched on Versailles, bringing Louis to Paris — towards **constitutional monarchy**! Hook: **Every Tired Baker Gets Flour Delivered Weekly** (and seating gave us **left** and **right**)!",
+     "who": "tick"
+    }
+   ]
+  },
+  {
+   "id": "terror",
+   "title": "Republic and the Reign of Terror",
+   "short": "The Terror",
+   "card": true,
+   "start": 341.949,
+   "end": 445.735,
+   "lines": [
+    {
+     "id": "varennes",
+     "start": 343.749,
+     "end": 356.72,
+     "cap": "**Ms Patel:** Trust collapsed after the **Flight to Varennes** (**June 1791**), when the royal family tried to flee in disguise. Meanwhile, the **1791 Constitution** limited voting to tax-paying 'active citizens'.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "war",
+     "start": 357.02,
+     "end": 372.359,
+     "cap": "**Arjun:** **War** with Austria and Prussia (**April 1792**; Britain 1793) radicalised Paris. On **10 August**, **sans-culottes** — radical long-trousered workers — stormed the **Tuileries Palace**, jailing Louis.",
+     "who": "arjun"
+    },
+    {
+     "id": "republic",
+     "start": 372.659,
+     "end": 389.661,
+     "cap": "**Tick:** Order check! The **National Convention** abolished monarchy on **21 September 1792** — starting the **Republic** (no monarch) on **22 September**. Then **21 January 1793**, Louis XVI was guillotined!",
+     "who": "tick"
+    },
+    {
+     "id": "terror",
+     "start": 389.961,
+     "end": 404.233,
+     "cap": "**Ms Patel:** Amid war and civil war in the **Vendée**, the **Committee of Public Safety** under **Robespierre** launched the **Reign of Terror (1793–94)**, using the **Law of Suspects (Sep 1793)** to jail critics.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "quote",
+     "start": 404.533,
+     "end": 417.717,
+     "cap": "**Scroll:** In **February 1794**, **Robespierre** declared: “Terror is nothing other than justice, prompt, severe, inflexible.” Tragically, this destroyed 1789's presumption of innocence.",
+     "who": "scroll"
+    },
+    {
+     "id": "toll",
+     "start": 418.017,
+     "end": 432.353,
+     "cap": "**Arjun:** Historians estimate **about 17,000 official executions**, plus thousands more in prison or without trial — full toll debated. And **over half** of official victims were **peasants and workers**, not nobles.",
+     "who": "arjun"
+    },
+    {
+     "id": "fall",
+     "start": 432.653,
+     "end": 444.835,
+     "cap": "**Tick:** Finally the Convention turned on **Robespierre** — arrested **27 July**, guillotined **28 July 1794**, ending the Terror. Monarchy, Republic, and Terror rose and fell in three years!",
+     "who": "tick"
+    }
+   ]
+  },
+  {
+   "id": "napoleon",
+   "title": "Napoleon and the end of Revolution",
+   "short": "Napoleon",
+   "card": true,
+   "start": 445.735,
+   "end": 539.28,
+   "lines": [
+    {
+     "id": "coup",
+     "start": 447.535,
+     "end": 462.447,
+     "cap": "**Ms Patel:** From **1795**, the **Directory** (five Directors, property-limited vote) was unstable. On **9 November 1799**, war hero **Napoleon Bonaparte** seized power in a **coup d'état** — a sudden, army-backed takeover!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "emperor",
+     "start": 462.747,
+     "end": 471.728,
+     "cap": "**Tick:** First Consul, Consul for life (**1802**), and on **2 December 1804**, he crowned himself **Emperor** in Notre-Dame Cathedral!",
+     "who": "tick"
+    },
+    {
+     "id": "pleb",
+     "start": 472.028,
+     "end": 486.513,
+     "cap": "**Arjun:** Official **plebiscites** — yes-or-no national votes — claimed over **99% yes**. People wanted **order** and land security — yet public registers made 'no' risky, and brother **Lucien** inflated the 1800 count!",
+     "who": "arjun"
+    },
+    {
+     "id": "kept",
+     "start": 486.813,
+     "end": 501.619,
+     "cap": "**Scroll:** What did he **keep**? Legal equality for men, no feudal dues, careers 'open to talent', religious toleration (1801), peasants' land, and his **Napoleonic Code (1804)** exported across Europe.",
+     "who": "scroll"
+    },
+    {
+     "id": "betray",
+     "start": 501.919,
+     "end": 515.828,
+     "cap": "**Quill:** What did he **betray**? He closed most Paris newspapers (**1800**), ran a powerful police ministry, sidelined assemblies, built an imperial nobility, and **restored slavery (1802)**!",
+     "who": "quill"
+    },
+    {
+     "id": "code",
+     "start": 516.128,
+     "end": 527.029,
+     "cap": "**Scroll:** And his **Code** subordinated wives. Article 213 (1804) reads: “The husband owes protection to his wife; the wife owes obedience to her husband.”",
+     "who": "scroll"
+    },
+    {
+     "id": "judge",
+     "start": 527.329,
+     "end": 538.38,
+     "cap": "**Ms Patel:** Defeated at **Waterloo (1815)**, he gave way to Bourbon king **Louis XVIII**. Split the ideals: Napoleon kept **legal equality for men**, yet betrayed **political liberty**!",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "legacy",
+   "title": "How much did the Revolution change?",
+   "short": "Legacy & Change",
+   "card": true,
+   "start": 539.28,
+   "end": 629.88,
+   "lines": [
+    {
+     "id": "motto",
+     "start": 541.08,
+     "end": 547.779,
+     "cap": "**Ms Patel:** **'Liberty, Equality, Fraternity'** sounds universal — yet historians always ask: **change for whom**, and **did it last**?",
+     "who": "ms_patel"
+    },
+    {
+     "id": "scale",
+     "start": 548.079,
+     "end": 564.74,
+     "cap": "**Arjun:** By **1815**: **peasants** won lasting change (feudal dues gone); **Protestants** (1789) and **Jews** (1791) kept citizenship; **poorer men** voted in 1792 but lost real choice under Napoleon.",
+     "who": "arjun"
+    },
+    {
+     "id": "gouges",
+     "start": 565.04,
+     "end": 583.835,
+     "cap": "**Scroll:** **Women** lost clubs (**1793**) and waited until **1944** to vote. **Olympe de Gouges** wrote the **Rights of Woman (1791)** and died in **1793** — by **NOP**, great for **demands**, not **results**.",
+     "who": "scroll"
+    },
+    {
+     "id": "gquote",
+     "start": 584.135,
+     "end": 590.727,
+     "cap": "**Ms Patel:** Hear her **Article 10 (1791)**: “Woman has the right to mount the scaffold; she must equally have the right to mount the rostrum.”",
+     "who": "ms_patel"
+    },
+    {
+     "id": "haiti",
+     "start": 591.027,
+     "end": 610.291,
+     "cap": "**Tick:** In **Saint-Domingue**, enslaved people revolted (**1791**, **Toussaint Louverture**), forcing **1794** abolition! Napoleon restored slavery (**1802**), yet **Haiti** won independence (**1 Jan 1804**); final abolition **1848**.",
+     "who": "tick"
+    },
+    {
+     "id": "today",
+     "start": 610.591,
+     "end": 628.98,
+     "cap": "**Arjun:** Those ideas shaped the **metric system**, the **1948 UDHR**, and **Singapore's Article 12**: “All persons are equal before the law and entitled to the equal protection of the law.” **All persons**, not just men!",
+     "who": "arjun"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 629.88,
+   "end": 701.837,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 631.68,
+     "end": 635.243,
+     "cap": "**Ms Patel:** Before the bell — three memory hooks and six classic exam traps!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 635.543,
+     "end": 643.585,
+     "cap": "**Arjun:** **Pray, Fight, Pay** for estates; **BREAD** for causes; **Every Tired Baker Gets Flour Delivered Weekly** for 1789!",
+     "who": "arjun"
+    },
+    {
+     "id": "t1",
+     "start": 643.885,
+     "end": 651.331,
+     "cap": "**Quill:** Trap 1: myths! No proof of 'Let them eat cake', and the **Bastille** held **7 prisoners** — crowds wanted **gunpowder**!",
+     "who": "quill"
+    },
+    {
+     "id": "t2",
+     "start": 651.631,
+     "end": 660.015,
+     "cap": "**Scroll:** Trap 2: calling the Third Estate all poor — include the **bourgeoisie**! And **link** debt to tax refusal to Estates-General.",
+     "who": "scroll"
+    },
+    {
+     "id": "t3",
+     "start": 660.315,
+     "end": 671.621,
+     "cap": "**Tick:** Trap 3: mixing up **1792–93**! The **Republic (Sep 1792)** came **before** Louis XVI's execution (**Jan 1793**)!",
+     "who": "tick"
+    },
+    {
+     "id": "t4",
+     "start": 671.921,
+     "end": 682.972,
+     "cap": "**Arjun:** Trap 4: exact Terror numbers or blaming nobles! Say **about 17,000 official executions**, full total debated, **over half** ordinary peasants and workers.",
+     "who": "arjun"
+    },
+    {
+     "id": "t5",
+     "start": 683.272,
+     "end": 693.832,
+     "cap": "**Ms Patel:** Trap 5: mixing up **1789** Rights of Man with **Olympe de Gouges's 1791** Rights of Woman, or saying slavery stayed abolished after 1794!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "t6",
+     "start": 694.132,
+     "end": 700.937,
+     "cap": "**Ms Patel:** Trap 6: writing 'a bit of both' on essays! Ask **change for whom?**, and split **legal equality** from **political liberty**!",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 701.837,
+   "end": 827.553,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 703.637,
+     "end": 708.672,
+     "cap": "**Arjun:** Five quick-fire questions! Say each answer out loud before the ring finishes.",
+     "who": "arjun"
+    },
+    {
+     "id": "q1",
+     "start": 708.972,
+     "end": 712.407,
+     "cap": "**Tick:** Question 1: Name the **Three Estates** — and which paid the **taille**?",
+     "who": "tick"
+    },
+    {
+     "id": "a1",
+     "start": 716.707,
+     "end": 725.325,
+     "cap": "**Tick:** **Clergy** (<1%), **nobility** (~2%), **everyone else** (~97%) — only the **Third Estate** paid the taille!",
+     "who": "tick"
+    },
+    {
+     "id": "q2",
+     "start": 725.625,
+     "end": 733.988,
+     "cap": "**Scroll:** Question 2: Why was the **Bastille (14 July 1789)** significant, despite only **7 prisoners**?",
+     "who": "scroll"
+    },
+    {
+     "id": "a2",
+     "start": 738.288,
+     "end": 745.563,
+     "cap": "**Scroll:** Seized **gunpowder**, Louis lost **Paris**, revolt spread, and it symbolised ending imprisonment without trial!",
+     "who": "scroll"
+    },
+    {
+     "id": "q3",
+     "start": 745.863,
+     "end": 751.943,
+     "cap": "**Tick:** Question 3: Which came first — the **Republic** or **Louis XVI's execution**? Give both dates!",
+     "who": "tick"
+    },
+    {
+     "id": "a3",
+     "start": 756.243,
+     "end": 765.437,
+     "cap": "**Arjun:** The **Republic** (**September 1792**) came before Louis XVI's execution (**21 January 1793**)!",
+     "who": "arjun"
+    },
+    {
+     "id": "q4",
+     "start": 765.737,
+     "end": 770.495,
+     "cap": "**Arjun:** Question 4: Name one ideal **Napoleon** kept — and one he **betrayed**!",
+     "who": "arjun"
+    },
+    {
+     "id": "a4",
+     "start": 774.795,
+     "end": 785.504,
+     "cap": "**Ms Patel:** Kept **legal equality for men** and no feudal dues; betrayed **liberty** via censorship, **Emperor (1804)**, restoring **slavery (1802)**, and wives obeying husbands!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "q5",
+     "start": 785.804,
+     "end": 792.567,
+     "cap": "**Ms Patel:** Question 5: Who wrote the **1791 Rights of Woman**, and which colony won independence in **1804**?",
+     "who": "ms_patel"
+    },
+    {
+     "id": "a5",
+     "start": 796.867,
+     "end": 802.691,
+     "cap": "**Scroll:** **Olympe de Gouges**, and **Haiti** — the first state founded by formerly enslaved people!",
+     "who": "scroll"
+    },
+    {
+     "id": "outro",
+     "start": 802.991,
+     "end": 807.279,
+     "cap": "**Ms Patel:** Brilliant work! Now head to **Practise** for the Quick check and French Revolution drills.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 807.579,
+     "end": 819.419,
+     "cap": "**Quill:** Wait! Behold my **revised** playbill: zero cake quotes, **7 prisoners plus gunpowder**, and **Republic 1792** before **Execution 1793**!",
+     "who": "quill"
+    },
+    {
+     "id": "sting2",
+     "start": 819.719,
+     "end": 826.353,
+     "cap": "**Scroll:** Magnifique, Quill — stamped **Approved** with my royal wax seal! Though Tick is still checking your dates.",
+     "who": "scroll"
+    }
+   ]
+  }
+ ],
+ "total": 827.553
+}

@@ -1,0 +1,643 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Weimar Germany in Crisis",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 71.7,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.533,
+     "cap": "Room H2, Raffles Quay Academy, Singapore. One prop loaf of bread has sparked an archive crisis.",
+     "who": "narr"
+    },
+    {
+     "id": "wheel",
+     "start": 7.833,
+     "end": 22.425,
+     "cap": "**Quill:** Behold **1923**! **200 billion marks** for bread — after Germany was invaded in 1918, Versailles set **£6.6 billion** in 1919, and the Putsch put Hitler in power!",
+     "who": "quill"
+    },
+    {
+     "id": "myth",
+     "start": 22.725,
+     "end": 29.872,
+     "cap": "**Arjun:** Three traps, Quill! No enemy stood on German soil in 1918, feeding the false **stab-in-the-back myth**!",
+     "who": "arjun"
+    },
+    {
+     "id": "dates",
+     "start": 30.172,
+     "end": 41.393,
+     "cap": "**Tick:** My springs! The **1923 Munich Putsch failed** — Hitler took power legally in **January 1933**! And reparations were set in **1921**, not 1919!",
+     "who": "tick"
+    },
+    {
+     "id": "scroll",
+     "start": 41.693,
+     "end": 50.227,
+     "cap": "**Scroll:** From **1918 to 1933**, Germany's new democracy — the **Weimar Republic** — lurched through crisis after crisis.",
+     "who": "scroll"
+    },
+    {
+     "id": "enquiry",
+     "start": 50.527,
+     "end": 60.553,
+     "cap": "**Ms Patel:** Our Term 2 enquiry asks: **Under what circumstances did dictatorships come to power?** Today: defeat, Versailles, weak government, and two economic disasters.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "road",
+     "start": 60.853,
+     "end": 64.907,
+     "cap": "**Arjun:** Keep asking: **how did each crisis help extremists win support?**",
+     "who": "arjun"
+    },
+    {
+     "id": "title",
+     "start": 65.207,
+     "end": 69.9,
+     "cap": "**ARCHIVE FEVER** — Episode 6: Weimar Germany in Crisis.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "defeat",
+   "title": "Born in defeat, 1918–20",
+   "short": "1918–20",
+   "card": true,
+   "start": 71.7,
+   "end": 162.452,
+   "lines": [
+    {
+     "id": "exhaust",
+     "start": 73.5,
+     "end": 86.087,
+     "cap": "**Ms Patel:** Autumn 1918: blockade shortages, a failed offensive, and fresh US troops exhausted Germany. On **29 September**, **Hindenburg and Ludendorff** demanded an **armistice** — a deal to stop fighting.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "nov",
+     "start": 86.387,
+     "end": 98.376,
+     "cap": "**Tick:** **Kiel** sailors mutinied. On **9 November**, **Kaiser Wilhelm II's** **abdication** — giving up his throne — was announced; **Friedrich Ebert** took charge, and civilians signed the armistice on **11 November**.",
+     "who": "tick"
+    },
+    {
+     "id": "weimar",
+     "start": 98.676,
+     "end": 107.465,
+     "cap": "**Arjun:** Berlin was unsafe, so the National Assembly met at **Weimar** in **1919**, naming the **Weimar Republic**, with **Ebert** as President.",
+     "who": "arjun"
+    },
+    {
+     "id": "myth",
+     "start": 107.765,
+     "end": 114.251,
+     "cap": "**Ms Patel:** With no enemy in Germany, nationalists branded the signers **“November Criminals”** in the false **stab-in-the-back myth**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "quote",
+     "start": 114.551,
+     "end": 125.729,
+     "cap": "**Scroll:** In **November 1919**, **Hindenburg** claimed: “As an English general has very truly said, the German army was ‘stabbed in the back’.” Yet he had asked for the armistice!",
+     "who": "scroll"
+    },
+    {
+     "id": "spart",
+     "start": 126.029,
+     "end": 138.403,
+     "cap": "**Tick:** In **January 1919**, Communists under **Rosa Luxemburg** and **Karl Liebknecht** launched the **Spartacist Uprising**. The army and **Freikorps** — armed right-wing ex-soldiers — crushed it, killing both leaders.",
+     "who": "tick"
+    },
+    {
+     "id": "kapp",
+     "start": 138.703,
+     "end": 152.911,
+     "cap": "**Arjun:** In **March 1920**, right-wing Freikorps under **Wolfgang Kapp** staged the **Kapp Putsch** — a **putsch** is a sudden violent takeover — taking Berlin. The army would not act; a workers' **general strike** defeated Kapp!",
+     "who": "arjun"
+    },
+    {
+     "id": "legit",
+     "start": 153.211,
+     "end": 161.552,
+     "cap": "**Ms Patel:** Governments need **legitimacy** — belief in their right to rule. Blamed for defeat and unable to keep order alone, Weimar started with almost none.",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "versailles",
+   "title": "The Treaty of Versailles, 1919",
+   "short": "Versailles",
+   "card": true,
+   "start": 162.452,
+   "end": 261.652,
+   "lines": [
+    {
+     "id": "diktat",
+     "start": 164.252,
+     "end": 178.993,
+     "cap": "**Scroll:** **28 June 1919**, Hall of Mirrors, Versailles. The Big Three — **Clemenceau** (France), **Lloyd George** (Britain), **Wilson** (USA) — barred Germany from negotiating: a **Diktat**, or dictated peace.",
+     "who": "scroll"
+    },
+    {
+     "id": "lamb",
+     "start": 179.293,
+     "end": 186.141,
+     "cap": "**Arjun:** Remember the terms with **LAMB**: **Land, Army, Money, Blame** — and explain **why** each angered Germans!",
+     "who": "arjun"
+    },
+    {
+     "id": "land",
+     "start": 186.441,
+     "end": 202.1,
+     "cap": "**Ms Patel:** **L for Land:** **13%** of European land, a tenth of its people, and all colonies lost — **Alsace-Lorraine** to France, the **Saar** to the League for 15 years, Austria union banned, and the **Polish Corridor** cutting **East Prussia** off from the rest of Germany.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "army",
+     "start": 202.4,
+     "end": 212.085,
+     "cap": "**Tick:** **A for Army:** capped at **100,000 men**; no conscription, tanks, air force, or submarines; and the **Rhineland** **demilitarised** — no troops or weapons allowed!",
+     "who": "tick"
+    },
+    {
+     "id": "money",
+     "start": 212.385,
+     "end": 224.673,
+     "cap": "**Arjun:** **M for Money:** **reparations** — war-damage payments — set in **1921**, not 1919, at **132 billion gold marks**, **£6.6 billion**!",
+     "who": "arjun"
+    },
+    {
+     "id": "blame",
+     "start": 224.973,
+     "end": 235.661,
+     "cap": "**Ms Patel:** **B for Blame:** **Article 231**, **War Guilt**. It cost zero marks, yet Germans hated that humiliation most — used to justify reparations!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "quote",
+     "start": 235.961,
+     "end": 248.804,
+     "cap": "**Scroll:** Nationalist paper **Deutsche Zeitung** cried on **28 June 1919**: “Vengeance! German nation! Today in the Hall of Mirrors the disgraceful treaty is being signed. Do not forget it!”",
+     "who": "scroll"
+    },
+    {
+     "id": "debate",
+     "start": 249.104,
+     "end": 260.752,
+     "cap": "**Ms Patel:** Unfairly harsh? Germany kept the **Ruhr** and forced harsher **Brest-Litovsk** terms on Russia in **March 1918**. Still, anger targeted Weimar — giving extremists a lasting grievance.",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "constitution",
+   "title": "The Weimar Constitution",
+   "short": "Constitution",
+   "card": true,
+   "start": 261.652,
+   "end": 358.292,
+   "lines": [
+    {
+     "id": "strengths",
+     "start": 263.452,
+     "end": 272.497,
+     "cap": "**Ms Patel:** **August 1919**: the **Weimar Constitution** gave votes to men **and women** aged **20+**, plus rights to free speech, press, religion, and assembly.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "struct",
+     "start": 272.797,
+     "end": 285.256,
+     "cap": "**Arjun:** Voters elected the **Reichstag** — parliament — every four years and the **President** every seven. The President appointed the **Chancellor**, needing Reichstag support, while the **Reichsrat** represented states.",
+     "who": "arjun"
+    },
+    {
+     "id": "pr",
+     "start": 285.556,
+     "end": 296.436,
+     "cap": "**Tick:** Flaw one: **proportional representation (PR)** matched seats to votes. If Party A wins **30%**, B **25%**, C **15%**, and others split the rest, nobody wins half!",
+     "who": "tick"
+    },
+    {
+     "id": "coal",
+     "start": 296.736,
+     "end": 305.291,
+     "cap": "**Ms Patel:** Governments were unstable **coalitions** — parties teaming up. Partners kept falling out: **about 20 governments** from **1919 to 1933**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "art48",
+     "start": 305.591,
+     "end": 320.759,
+     "cap": "**Scroll:** **Article 48**: “If public safety and order in the German Reich are seriously disturbed or endangered, the Reich President may take the measures necessary for their restoration…” **Rule by decree**, bypassing parliament!",
+     "who": "scroll"
+    },
+    {
+     "id": "elites",
+     "start": 321.059,
+     "end": 329.741,
+     "cap": "**Arjun:** Flaw three: Kaiser-era **judges, army officers, and senior civil servants** kept their posts — and many disliked democracy!",
+     "who": "arjun"
+    },
+    {
+     "id": "gumbel",
+     "start": 330.041,
+     "end": 341.967,
+     "cap": "**Ms Patel:** Statistician **Emil Gumbel** counted **354** right-wing political murders in **1919–22**, mostly unpunished, versus **22** left-wing murders — with **10** death sentences.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "verdict",
+     "start": 342.267,
+     "end": 357.392,
+     "cap": "**Scroll:** Calm times hid these flaws; crisis made them fatal. West Germany's **1949 Basic Law** and election rules added a **5%** threshold and gave the President no Article 48-style decree power!",
+     "who": "scroll"
+    }
+   ]
+  },
+  {
+   "id": "crisis",
+   "title": "1923: the year of crisis",
+   "short": "1923 Crisis",
+   "card": true,
+   "start": 358.292,
+   "end": 463.211,
+   "lines": [
+    {
+     "id": "ruhr",
+     "start": 360.092,
+     "end": 371.057,
+     "cap": "**Tick:** Late 1922: Germany missed reparations. On **11 January 1923**, French and Belgian troops occupied the **Ruhr** — Germany's coal and steel heartland.",
+     "who": "tick"
+    },
+    {
+     "id": "chain",
+     "start": 371.357,
+     "end": 381.768,
+     "cap": "**Ms Patel:** Remember: **Ruhr, Resist, Print, Prices**! Weimar ordered **passive resistance** — non-violent strikes. With factories idle and taxes down, it **printed money** to pay strikers!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "hyper",
+     "start": 382.068,
+     "end": 392.628,
+     "cap": "**Quill:** Money needs trust! Paper floods chasing scarce goods triggered **hyperinflation** — runaway prices where workers got paid **twice a day** and sprinted to shop!",
+     "who": "quill"
+    },
+    {
+     "id": "loaf",
+     "start": 392.928,
+     "end": 412.085,
+     "cap": "**Arjun:** Bread on a log scale: **0.63 marks** (1918), **250** (Jan 1923), **3,465** (Jul), **1.5 million** (Sep), **about 200 billion** (Nov) — one US dollar at **4.2 trillion**!",
+     "who": "arjun"
+    },
+    {
+     "id": "weber",
+     "start": 412.385,
+     "end": 421.047,
+     "cap": "**Ms Patel:** Did everyone lose? **Frau Weber**, a retired teacher with **100,000 marks** saved, couldn't buy one loaf! **Savers** and **pensioners** were ruined.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "fischer",
+     "start": 421.347,
+     "end": 432.973,
+     "cap": "**Arjun:** Yet factory owner **Herr Fischer** cleared his **100,000-mark** debt with worthless paper! **Borrowers** and farmers with food gained; middle-class savers never forgave Weimar.",
+     "who": "arjun"
+    },
+    {
+     "id": "putsch",
+     "start": 433.273,
+     "end": 444.985,
+     "cap": "**Scroll:** On **8–9 November 1923**, **Hitler** and **Ludendorff** launched the **Munich Putsch** from a beer hall. Police fired on their march, killing **16 Nazis** and **4 policemen**.",
+     "who": "scroll"
+    },
+    {
+     "id": "fail",
+     "start": 445.285,
+     "end": 451.707,
+     "cap": "**Tick:** It **failed** completely — Bavarian leaders refused backing, and the Nazis were still a tiny local party!",
+     "who": "tick"
+    },
+    {
+     "id": "useful",
+     "start": 452.007,
+     "end": 462.311,
+     "cap": "**Ms Patel:** Yet his **1924 trial** gave national fame. Serving **about nine months** out of five years in **Landsberg prison**, Hitler wrote **Mein Kampf** and switched to winning **through elections**.",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "golden",
+   "title": "The 'Golden Twenties', 1924–29",
+   "short": "Golden 20s",
+   "card": true,
+   "start": 463.211,
+   "end": 560.384,
+   "lines": [
+    {
+     "id": "stres",
+     "start": 465.011,
+     "end": 474.269,
+     "cap": "**Ms Patel:** **Gustav Stresemann** — Chancellor for **100 days** in 1923, then Foreign Minister until **3 October 1929** — rebuilt confidence!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "renten",
+     "start": 474.569,
+     "end": 484.063,
+     "cap": "**Tick:** Use **Real Dollars Lift Lost Youth**! First, **November 1923 Rentenmark**: ending strikes and launching a new currency stopped hyperinflation.",
+     "who": "tick"
+    },
+    {
+     "id": "dawes",
+     "start": 484.363,
+     "end": 496.459,
+     "cap": "**Arjun:** Second, **1924 Dawes Plan**: affordable reparations, an **800 million mark** loan, much of it from US banks, and French troops left the Ruhr by **1925**!",
+     "who": "arjun"
+    },
+    {
+     "id": "circle",
+     "start": 496.759,
+     "end": 505.612,
+     "cap": "**Ms Patel:** Trace the **circle of borrowed money**: **US banks** lent to **Germany**, Germany paid **reparations** to **Britain and France**, who repaid **war debts** to the **USA**!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "diplo",
+     "start": 505.912,
+     "end": 522.915,
+     "cap": "**Scroll:** Abroad: **1925 Locarno Treaties** accepted western borders, **September 1926** joined the **League of Nations** with a permanent Council seat, and the **1929 Young Plan** cut reparations over **59 years**.",
+     "who": "scroll"
+    },
+    {
+     "id": "culture",
+     "start": 523.215,
+     "end": 537.465,
+     "cap": "**Quill:** Germany dazzled with **Bauhaus** design, Berlin cabarets, and **Metropolis (1927)**! Extremists faded: in **May 1928**, Nazis won just **12 seats** — **2.6%**!",
+     "who": "quill"
+    },
+    {
+     "id": "cracks",
+     "start": 537.765,
+     "end": 551.205,
+     "cap": "**Arjun:** Check the cracks: recallable **US loans**, struggling farmers, **1.4 million** jobless in 1928, ruined savers, and President **Hindenburg** (1925) distrusting democracy.",
+     "who": "arjun"
+    },
+    {
+     "id": "volcano",
+     "start": 551.505,
+     "end": 559.484,
+     "cap": "**Ms Patel:** Stresemann warned Germany was **“dancing on a volcano”**. Weigh **both sides**: a **real** recovery on the surface, yet **fragile** underneath!",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "depression",
+   "title": "The Great Depression, 1929–33",
+   "short": "Depression",
+   "card": true,
+   "start": 560.384,
+   "end": 665.045,
+   "lines": [
+    {
+     "id": "crash",
+     "start": 562.184,
+     "end": 572.083,
+     "cap": "**Tick:** Weeks after Stresemann died in **October 1929**, **Wall Street** crashed — sparking the **Great Depression**, a world slump hitting even Singapore's rubber and tin!",
+     "who": "tick"
+    },
+    {
+     "id": "unemp",
+     "start": 572.383,
+     "end": 586.527,
+     "cap": "**Ms Patel:** US banks recalled loans. Firms collapsed, a **1931 banking crisis** hit, and unemployment jumped from **1.4 million** (1928) to **about 6 million** in early **1932** — one in three workers.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "bruning",
+     "start": 586.827,
+     "end": 598.475,
+     "cap": "**Arjun:** Democracy broke **before** Hitler! When the coalition split in **March 1930**, Hindenburg named **Heinrich Brüning** — **“the Hunger Chancellor”** — cutting wages, benefits, and spending.",
+     "who": "arjun"
+    },
+    {
+     "id": "decrees",
+     "start": 598.775,
+     "end": 613.537,
+     "cap": "**Scroll:** Brüning ruled by **Article 48** decrees! In **1930**, **98** Reichstag laws beat **5** decrees; by **1932**, **66** decrees crushed **5** laws, and parliament sat just **13 days**!",
+     "who": "scroll"
+    },
+    {
+     "id": "seats",
+     "start": 613.837,
+     "end": 628.664,
+     "cap": "**Tick:** Desperate voters turned extreme! Nazi seats leaped from **12** (1928) to **107** (1930) and **230** in **July 1932** — the **largest party** — then **196** in November.",
+     "who": "tick"
+    },
+    {
+     "id": "comm",
+     "start": 628.964,
+     "end": 643.535,
+     "cap": "**Arjun:** **Communists** rose from **54** (1928) to **100** in **November 1932**! Many unemployed backed Communists; fear of revolution pushed farmers, shopkeepers, and the middle class toward Hitler.",
+     "who": "arjun"
+    },
+    {
+     "id": "link",
+     "start": 643.835,
+     "end": 654.672,
+     "cap": "**Ms Patel:** Link every factor: **Versailles** left bitterness, **1923** ruined savers, **PR** weakened coalitions, **Article 48** bypassed parliament, and the **Depression** broke recovery.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "jan33",
+     "start": 654.972,
+     "end": 664.145,
+     "cap": "**Scroll:** By **30 January 1933**, when Hitler became Chancellor, democracy was hollowed out from above and rejected from below.",
+     "who": "scroll"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 665.045,
+   "end": 735.7,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 666.845,
+     "end": 670.515,
+     "cap": "**Ms Patel:** Before the bell — three memory hooks and five Weimar exam traps!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 670.815,
+     "end": 678.879,
+     "cap": "**Arjun:** **LAMB** for Versailles; **Ruhr, Resist, Print, Prices** for 1923; and **Real Dollars Lift Lost Youth** for Stresemann!",
+     "who": "arjun"
+    },
+    {
+     "id": "t1",
+     "start": 679.179,
+     "end": 692.64,
+     "cap": "**Tick:** Trap 1: dates! **1918** armistice, **1919** Versailles and Constitution, **1921** reparations set at **£6.6 billion**, **1923** Ruhr, hyperinflation, and Munich Putsch!",
+     "who": "tick"
+    },
+    {
+     "id": "t2",
+     "start": 692.94,
+     "end": 705.377,
+     "cap": "**Scroll:** Trap 2: risings! **Spartacists (1919)** were **left-wing** Communists; **Kapp Putsch (1920)** was **right-wing** Freikorps — and **1923 Munich Putsch failed**!",
+     "who": "scroll"
+    },
+    {
+     "id": "t3",
+     "start": 705.677,
+     "end": 713.955,
+     "cap": "**Arjun:** Trap 3: describing wheelbarrows without the **cause chain**, or listing Versailles terms without explaining **why** they weakened Weimar!",
+     "who": "arjun"
+    },
+    {
+     "id": "t4",
+     "start": 714.255,
+     "end": 725.497,
+     "cap": "**Ms Patel:** Trap 4: claiming everyone lost equally in 1923, or democracy worked until 1933 — **borrowers gained**, and **Brüning** ruled by **Article 48** from **1930**!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "t5",
+     "start": 725.797,
+     "end": 734.8,
+     "cap": "**Quill:** Trap 5: one-sided essays! Weigh **both sides** of the Golden Twenties, judge clearly, and link crises to extremist support!",
+     "who": "quill"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 735.7,
+   "end": 859.773,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 737.5,
+     "end": 742.535,
+     "cap": "**Arjun:** Five quick-fire questions! Say each answer out loud before the ring finishes.",
+     "who": "arjun"
+    },
+    {
+     "id": "q1",
+     "start": 742.835,
+     "end": 750.792,
+     "cap": "**Tick:** Question 1: Which Versailles article was the clause for **War Guilt**, and when were reparations fixed at **£6.6 billion**?",
+     "who": "tick"
+    },
+    {
+     "id": "a1",
+     "start": 755.092,
+     "end": 762.559,
+     "cap": "**Tick:** **Article 231** was War Guilt, and reparations were fixed in **1921** — not 1919!",
+     "who": "tick"
+    },
+    {
+     "id": "q2",
+     "start": 762.859,
+     "end": 767.467,
+     "cap": "**Scroll:** Question 2: Name **two weaknesses** of the Weimar Constitution!",
+     "who": "scroll"
+    },
+    {
+     "id": "a2",
+     "start": 771.767,
+     "end": 779.724,
+     "cap": "**Scroll:** **Proportional representation** (unstable coalitions) and **Article 48** (ruling by decree without parliament)!",
+     "who": "scroll"
+    },
+    {
+     "id": "q3",
+     "start": 780.024,
+     "end": 786.723,
+     "cap": "**Arjun:** Question 3: Give the four-step **1923 hyperinflation** chain — and name one group who **gained**!",
+     "who": "arjun"
+    },
+    {
+     "id": "a3",
+     "start": 791.023,
+     "end": 797.529,
+     "cap": "**Ms Patel:** **Ruhr → passive resistance → printing money → soaring prices**! **Borrowers**, some businessmen, and farmers with food gained.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "q4",
+     "start": 797.829,
+     "end": 805.723,
+     "cap": "**Ms Patel:** Question 4: What currency ended hyperinflation in **November 1923**, and what **1924** plan brought US loans?",
+     "who": "ms_patel"
+    },
+    {
+     "id": "a4",
+     "start": 810.023,
+     "end": 816.423,
+     "cap": "**Arjun:** The **Rentenmark** ended hyperinflation, and the **1924 Dawes Plan** brought US loans!",
+     "who": "arjun"
+    },
+    {
+     "id": "q5",
+     "start": 816.723,
+     "end": 826.045,
+     "cap": "**Quill:** Question 5: Who became Chancellor in **March 1930** ruling by decree, and how many Nazi seats in **July 1932**?",
+     "who": "quill"
+    },
+    {
+     "id": "a5",
+     "start": 830.345,
+     "end": 835.487,
+     "cap": "**Scroll:** **Heinrich Brüning** — the Hunger Chancellor — and **230** Nazi seats!",
+     "who": "scroll"
+    },
+    {
+     "id": "outro",
+     "start": 835.787,
+     "end": 840.181,
+     "cap": "**Ms Patel:** Brilliant work! Now head to **Practise** for the Quick check and Weimar Germany drills.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 840.481,
+     "end": 851.361,
+     "cap": "**Quill:** Wait! Behold my fixed 1923 exhibit: **0.63 marks** in 1918 to **200 billion** in November — zero mixed dates!",
+     "who": "quill"
+    },
+    {
+     "id": "sting2",
+     "start": 851.661,
+     "end": 858.573,
+     "cap": "**Tick:** Spotless chronology, Quill — stamped **Verified**! Though Scroll says you still owe Room H2 one real prop loaf of bread.",
+     "who": "tick"
+    }
+   ]
+  }
+ ],
+ "total": 859.773
+}

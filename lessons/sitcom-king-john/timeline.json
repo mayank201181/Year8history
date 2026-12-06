@@ -1,0 +1,643 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "King John and Magna Carta",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 64.255,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.765,
+     "cap": "Room H2, Raffles Quay Academy, Singapore. Someone has hung up a medieval movie poster.",
+     "who": "narr"
+    },
+    {
+     "id": "poster",
+     "start": 7.065,
+     "end": 17.561,
+     "cap": "**Quill:** Behold my **King John** blockbuster! He **signed** Magna Carta with a pen in 1215, freed every peasant, created democracy, and fought **Robin Hood**!",
+     "who": "quill"
+    },
+    {
+     "id": "seal",
+     "start": 17.861,
+     "end": 24.091,
+     "cap": "**Arjun:** Four myths, Quill! King John never **signed** Magna Carta — copies were **sealed** with his **Great Seal**!",
+     "who": "arjun"
+    },
+    {
+     "id": "free",
+     "start": 24.391,
+     "end": 35.036,
+     "cap": "**Scroll:** It protected **free men** — mostly barons, churchmen, and townspeople — not unfree peasants called **villeins**. And **Robin Hood** is a 1400s legend!",
+     "who": "scroll"
+    },
+    {
+     "id": "tick",
+     "start": 35.336,
+     "end": 41.203,
+     "cap": "**Tick:** Democracy came centuries later — and the Pope **cancelled** the 1215 charter within ten weeks!",
+     "who": "tick"
+    },
+    {
+     "id": "patel",
+     "start": 41.503,
+     "end": 48.073,
+     "cap": "**Ms Patel:** Today tackles two Term 1 questions: **how did John rise to power in 1199**, and **how did he lose it**?",
+     "who": "ms_patel"
+    },
+    {
+     "id": "roadmap",
+     "start": 48.373,
+     "end": 57.717,
+     "cap": "**Arjun:** Unlike William I's conquest, John **inherited** an empire — then lost Normandy, fought the Pope, angered his barons, and sealed **Magna Carta**.",
+     "who": "arjun"
+    },
+    {
+     "id": "title",
+     "start": 58.017,
+     "end": 62.455,
+     "cap": "**ARCHIVE FEVER** — Episode 3: King John and Magna Carta.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "inheritance",
+   "title": "John's Angevin inheritance (1199)",
+   "short": "1199 Inheritance",
+   "card": true,
+   "start": 64.255,
+   "end": 156.777,
+   "lines": [
+    {
+     "id": "empire",
+     "start": 66.055,
+     "end": 76.764,
+     "cap": "**Ms Patel:** Born in **1166**, John was the son of **Henry II** and **Eleanor of Aquitaine**, rulers of the **Angevin Empire** — England plus half of France, from Normandy to Aquitaine.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "vassal",
+     "start": 77.064,
+     "end": 86.429,
+     "cap": "**Scroll:** A **vassal** holds land from a lord in return for loyalty. For his French lands, England's king was officially a **vassal** of France's king!",
+     "who": "scroll"
+    },
+    {
+     "id": "lackland",
+     "start": 86.729,
+     "end": 95.839,
+     "cap": "**Quill:** As the youngest of four sons, John was nicknamed **“Lackland”** — expected to inherit little! Then his older brothers died one by one.",
+     "who": "quill"
+    },
+    {
+     "id": "richard",
+     "start": 96.139,
+     "end": 109.984,
+     "cap": "**Tick:** **Richard I, “the Lionheart”**, died on **6 April 1199**. His **Third Crusade** and **150,000-mark ransom** — two to three times yearly income, a **mark** being two-thirds of a pound — left the Crown broke!",
+     "who": "tick"
+    },
+    {
+     "id": "rivals",
+     "start": 110.284,
+     "end": 123.34,
+     "cap": "**Arjun:** In **1199**, two rivals claimed the crown: **John**, 32, versus his nephew **Arthur of Brittany**, 12 — son of John's older brother Geoffrey, backed by **Philip II** of France.",
+     "who": "arjun"
+    },
+    {
+     "id": "choice",
+     "start": 123.64,
+     "end": 133.645,
+     "cap": "**Ms Patel:** Strict blood order favoured **Arthur**, yet **John** won by **inheritance plus choice**: named heir by Richard and backed by Eleanor, **William Marshal**, and **Archbishop Hubert Walter**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "crowned",
+     "start": 133.945,
+     "end": 144.185,
+     "cap": "**Tick:** Like adult Harold beating young Edgar in 1066, nobles wanted a grown king — not a French puppet. John was crowned on **27 May 1199**.",
+     "who": "tick"
+    },
+    {
+     "id": "arthur",
+     "start": 144.485,
+     "end": 155.877,
+     "cap": "**Scroll:** Yet John had once plotted against Richard. He captured Arthur at **Mirebeau** in **1202**; by **1203**, Arthur vanished. Most historians think John was responsible.",
+     "who": "scroll"
+    }
+   ]
+  },
+  {
+   "id": "normandy",
+   "title": "Losing Normandy & Bouvines",
+   "short": "Normandy & 1214",
+   "card": true,
+   "start": 156.777,
+   "end": 246.868,
+   "lines": [
+    {
+     "id": "war",
+     "start": 158.577,
+     "end": 172.956,
+     "cap": "**Scroll:** In **1200**, John married **Isabella of Angoulême**, already engaged to Hugh de Lusignan. The Lusignans appealed to overlord **Philip II**, who declared John's French lands **forfeit** in **1202**.",
+     "who": "scroll"
+    },
+    {
+     "id": "bargain",
+     "start": 173.256,
+     "end": 183.603,
+     "cap": "**Ms Patel:** Loyalty was a **feudal bargain**: protection for service. Harsh treatment of prisoners, Arthur's disappearance, and John sailing home in **December 1203** broke Norman trust.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "fall",
+     "start": 183.903,
+     "end": 193.908,
+     "cap": "**Tick:** Castles don't defend themselves — people do! Norman lords sided with Philip. **Château Gaillard** fell in **March 1204**, and **Rouen** surrendered in **June 1204**!",
+     "who": "tick"
+    },
+    {
+     "id": "soft",
+     "start": 194.208,
+     "end": 205.237,
+     "cap": "**Quill:** By **1205** Anjou, Maine, and Touraine were gone too — leaving England, Ireland, and Gascony. Critics jeered **“Softsword”**, and “Lackland” became ironic!",
+     "who": "quill"
+    },
+    {
+     "id": "impact",
+     "start": 205.537,
+     "end": 218.444,
+     "cap": "**Arjun:** Link the effects! Losing Normandy cost land held since 1066, wrecked John's reputation, cost barons Norman estates, and kept John in England taxing hard to win France back!",
+     "who": "arjun"
+    },
+    {
+     "id": "plan",
+     "start": 218.744,
+     "end": 227.811,
+     "cap": "**Ms Patel:** After ten years of taxing, John built a **1214** alliance with nephew **Emperor Otto IV** and the Count of Flanders to strike Philip from two sides.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "trap",
+     "start": 228.111,
+     "end": 233.145,
+     "cap": "**Quill:** And then — tragic drums! — King John lost the **Battle of Bouvines** himself!",
+     "who": "quill"
+    },
+    {
+     "id": "bouvines",
+     "start": 233.445,
+     "end": 245.968,
+     "cap": "**Arjun:** Exam trap! John was **not** at **Bouvines**! He was in Poitou while Philip II crushed his allies at **Bouvines on 27 July 1214** — leaving John broke and humiliated!",
+     "who": "arjun"
+    }
+   ]
+  },
+  {
+   "id": "church",
+   "title": "Quarrel with the Pope (1205–1213)",
+   "short": "The Pope",
+   "card": true,
+   "start": 246.868,
+   "end": 324.691,
+   "lines": [
+    {
+     "id": "langton",
+     "start": 248.668,
+     "end": 260.081,
+     "cap": "**Tick:** Meanwhile, John clashed with Rome! When **Archbishop Hubert Walter** died in **1205**, **Pope Innocent III** rejected John's choice and consecrated **Stephen Langton** in **1207**.",
+     "who": "tick"
+    },
+    {
+     "id": "interdict",
+     "start": 260.381,
+     "end": 271.197,
+     "cap": "**Ms Patel:** John refused Langton and expelled Canterbury's monks. In **March 1208**, Innocent placed England under an **Interdict** — a papal ban stopping normal church services nationwide.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "ban",
+     "start": 271.497,
+     "end": 280.649,
+     "cap": "**Scroll:** Normal **Mass** and **churchyard burials** stopped; only **baby baptisms** and **dying confessions** continued. Ordinary people were terrified.",
+     "who": "scroll"
+    },
+    {
+     "id": "profit",
+     "start": 280.949,
+     "end": 292.021,
+     "cap": "**Arjun:** In **1209**, Innocent **excommunicated** John — cutting him off from the Church. Unfazed, John seized Church lands and income as bishops fled, funding his wars!",
+     "who": "arjun"
+    },
+    {
+     "id": "uturn",
+     "start": 292.321,
+     "end": 302.604,
+     "cap": "**Tick:** Then came a U-turn! By **1212–13**, Philip planned an invasion and barons plotted. Enemies could call attacking an excommunicated king a holy cause!",
+     "who": "tick"
+    },
+    {
+     "id": "fief",
+     "start": 302.904,
+     "end": 313.485,
+     "cap": "**Ms Patel:** In **May 1213**, John accepted Langton and made England a **papal fief** — land held from the Pope — paying **1,000 marks a year**. The Interdict ended in 1214.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "irony",
+     "start": 313.785,
+     "end": 323.791,
+     "cap": "**Arjun:** Not defeat — **shrewd**! Innocent III became John's protector and annulled Magna Carta, while **Langton** ironically helped the barons write their demands!",
+     "who": "arjun"
+    }
+   ]
+  },
+  {
+   "id": "barons",
+   "title": "Money, fear & angry barons",
+   "short": "Angry barons",
+   "card": true,
+   "start": 324.691,
+   "end": 411.368,
+   "lines": [
+    {
+     "id": "feudal",
+     "start": 326.491,
+     "end": 335.045,
+     "cap": "**Ms Patel:** **Barons** were great landholders owing service to the king. Earlier kings charged feudal fees too — John pushed every right **far more often** and **harshly**!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "scutage",
+     "start": 335.345,
+     "end": 344.796,
+     "cap": "**Arjun:** **Scutage** — “shield money” paid instead of sending knights — was charged **11 times in 17 years**, often at higher rates, for losing wars!",
+     "who": "arjun"
+    },
+    {
+     "id": "fees",
+     "start": 345.096,
+     "end": 357.939,
+     "cap": "**Scroll:** He demanded huge **reliefs** (inheritance fees), made rich **widows** pay to stay unmarried, raised **£60,000** in a **1207** tax, and levied harsh **forest law** fines.",
+     "who": "scroll"
+    },
+    {
+     "id": "justice",
+     "start": 358.239,
+     "end": 366.665,
+     "cap": "**Quill:** Want a lawsuit heard fast? Pay the king! John **sold justice**, while living in England so barons felt every single demand!",
+     "who": "quill"
+    },
+    {
+     "id": "fear",
+     "start": 366.965,
+     "end": 373.6,
+     "cap": "**Ms Patel:** Money caused **anger**; cruelty caused **fear**. John weaponised crushing debts and took barons' sons as **hostages**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "braose",
+     "start": 373.9,
+     "end": 386.679,
+     "cap": "**Scroll:** After former favourite **William de Braose** fell out over debts, his wife **Matilda** refused to hand over her sons. In **1210**, Matilda and her son died in John's prison, probably starved.",
+     "who": "scroll"
+    },
+    {
+     "id": "trigger",
+     "start": 386.979,
+     "end": 396.728,
+     "cap": "**Tick:** A **1212** plot failed, then came the **trigger**: defeat at **Bouvines** in **July 1214**! Money gone, war lost, king weak — barons refused another scutage!",
+     "who": "tick"
+    },
+    {
+     "id": "london",
+     "start": 397.028,
+     "end": 410.468,
+     "cap": "**Arjun:** On **5 May 1215** rebels renounced loyalty, and on **17 May 1215** they captured **London**, England's richest city! Not all barons rebelled, yet without London, John had to talk.",
+     "who": "arjun"
+    }
+   ]
+  },
+  {
+   "id": "charter",
+   "title": "Magna Carta: seal, failure & survival",
+   "short": "Magna Carta",
+   "card": true,
+   "start": 411.368,
+   "end": 514.281,
+   "lines": [
+    {
+     "id": "runny",
+     "start": 413.168,
+     "end": 424.901,
+     "cap": "**Scroll:** At **Runnymede**, a Thames meadow near Windsor, **Magna Carta** — Latin for “Great Charter” — was dated **15 June 1215** and **sealed** with John's **Great Seal**, never signed!",
+     "who": "scroll"
+    },
+    {
+     "id": "charter",
+     "start": 425.201,
+     "end": 434.801,
+     "cap": "**Ms Patel:** A **charter** is a formal written grant of rights approved by seal. Most of its **63 Latin clauses** fixed baron grievances, yet four held huge principles.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "c12",
+     "start": 435.101,
+     "end": 445.256,
+     "cap": "**Arjun:** **Clause 1** kept the English Church free. **Clause 12** banned scutage or extra aid without the **common counsel of the kingdom** — **no tax without consent**!",
+     "who": "arjun"
+    },
+    {
+     "id": "c39",
+     "start": 445.556,
+     "end": 453.769,
+     "cap": "**Ms Patel:** **Clause 39** forbade punishing any **free man** without lawful judgement or the law of the land — the **rule of law**: even the king must obey!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "c40",
+     "start": 454.069,
+     "end": 465.163,
+     "cap": "**Scroll:** **Clause 40** vowed: “To no one will we sell, to no one deny or delay right or justice.” Yet remember — “free men” excluded most unfree peasants (**villeins**).",
+     "who": "scroll"
+    },
+    {
+     "id": "c61",
+     "start": 465.463,
+     "end": 475.404,
+     "cap": "**Quill:** Boldest of all, **Clause 61** let **25 barons** seize the king's lands and castles if he broke his word! No king would tolerate that!",
+     "who": "quill"
+    },
+    {
+     "id": "annul",
+     "start": 475.704,
+     "end": 486.883,
+     "cap": "**Tick:** So 1215 collapsed within weeks! John appealed to overlord **Pope Innocent III**, who **annulled** Magna Carta on **24 August 1215** — sparking the **First Barons' War**!",
+     "who": "tick"
+    },
+    {
+     "id": "death",
+     "start": 487.183,
+     "end": 498.98,
+     "cap": "**Scroll:** Rebels invited Prince **Louis of France** (May 1216). Then John died of dysentery at **Newark** in **October 1216**, leaving nine-year-old **Henry III**.",
+     "who": "scroll"
+    },
+    {
+     "id": "reissue",
+     "start": 499.28,
+     "end": 513.381,
+     "cap": "**Arjun:** Regent **William Marshal** reissued Magna Carta in **1216** and **1217** — dropping **Clauses 12 and 61** — winning rebels back. Henry III's **1225** reissue became English law!",
+     "who": "arjun"
+    }
+   ]
+  },
+  {
+   "id": "legacy",
+   "title": "Chroniclers, bias & long-term legacy",
+   "short": "Bias & legacy",
+   "card": true,
+   "start": 514.281,
+   "end": 607.423,
+   "lines": [
+    {
+     "id": "chron",
+     "start": 516.081,
+     "end": 527.409,
+     "cap": "**Scroll:** Why “Bad King John”? A **chronicler** was a writer, often a monk, recording events year by year — especially **Roger of Wendover** and **Matthew Paris** of St Albans Abbey.",
+     "who": "scroll"
+    },
+    {
+     "id": "paris",
+     "start": 527.709,
+     "end": 536.627,
+     "cap": "**Quill:** Hear **Matthew Paris** in the mid-1200s: “Foul as it is, Hell itself is made fouler by the presence of John.” Pure monster!",
+     "who": "quill"
+    },
+    {
+     "id": "nop",
+     "start": 536.927,
+     "end": 546.036,
+     "cap": "**Arjun:** Check **provenance** with **NOP**! Paris was a **monk** writing decades later from rumours, about a king who had taxed the Church during the Interdict!",
+     "who": "arjun"
+    },
+    {
+     "id": "useful",
+     "start": 546.336,
+     "end": 553.461,
+     "cap": "**Ms Patel:** Ask **useful for what?** Limited for John's real character, yet very useful for showing how bitterly **churchmen** remembered him!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "records",
+     "start": 553.761,
+     "end": 565.324,
+     "cap": "**Scroll:** Modern historians like **W. L. Warren** read thousands of royal **parchment rolls** — showing a hard-working administrator facing a brilliant rival, **Philip II**.",
+     "who": "scroll"
+    },
+    {
+     "id": "verdict",
+     "start": 565.624,
+     "end": 577.379,
+     "cap": "**Arjun:** Today's **mixed verdict**: able and energetic, yet cruel and untrustworthy — which cost him loyalty. Skip **Robin Hood** and Shakespeare's play — neither is evidence about 1215!",
+     "who": "arjun"
+    },
+    {
+     "id": "afterlife",
+     "start": 577.679,
+     "end": 592.036,
+     "cap": "**Tick:** Magna Carta's **significance** grew later: **1225** law, **Parliament** (1265), **1628** against Charles I, the **1791 US Bill of Rights**, and **1948** human rights!",
+     "who": "tick"
+    },
+    {
+     "id": "world",
+     "start": 592.336,
+     "end": 606.523,
+     "cap": "**Ms Patel:** **Eleanor Roosevelt** called the UN Declaration “the international Magna Carta of all men everywhere”. **Singapore's Constitution Article 9** echoes Clause 39 — “save in accordance with law” — like the mutual covenant in the **Malay Annals**!",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 607.423,
+   "end": 686.996,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 609.223,
+     "end": 612.785,
+     "cap": "**Ms Patel:** Before the bell — **three memory hooks** and **six classic exam traps**!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 613.085,
+     "end": 630.024,
+     "cap": "**Arjun:** Order: **A Normal Church Barely Copes** (Arthur, Normandy, Church, Bouvines, Charter). Clauses: **Twelve taxes, thirty-nine jails, forty sells, sixty-one polices**. Reissues: **Sixteen, seventeen, twenty-five — that's how the charter stayed alive!**",
+     "who": "arjun"
+    },
+    {
+     "id": "t1",
+     "start": 630.324,
+     "end": 637.513,
+     "cap": "**Scroll:** Trap 1: writing **signed** — write **sealed** with his Great Seal! And it protected **free men**, not unfree villeins.",
+     "who": "scroll"
+    },
+    {
+     "id": "t2",
+     "start": 637.813,
+     "end": 648.053,
+     "cap": "**Tick:** Trap 2: putting John at **Bouvines** — his allies lost while John was in Poitou! Separate **1204** (Normandy), **1214** (Bouvines), and **1215** (Magna Carta)!",
+     "who": "tick"
+    },
+    {
+     "id": "t3",
+     "start": 648.353,
+     "end": 658.7,
+     "cap": "**Arjun:** Trap 3: mixing **clause numbers**! **12** = tax, **39** = lawful judgement, **40** = justice not sold, **61** = **25 barons**.",
+     "who": "arjun"
+    },
+    {
+     "id": "t4",
+     "start": 659.0,
+     "end": 667.064,
+     "cap": "**Ms Patel:** Trap 4: telling the story without **linking causes** — show Normandy's loss driving scutage, meeting defeat at Bouvines, and sparking rebellion!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "t5",
+     "start": 667.364,
+     "end": 675.471,
+     "cap": "**Quill:** Trap 5: trusting **Matthew Paris** or Roger of Wendover without checking **provenance** — or citing **Robin Hood**!",
+     "who": "quill"
+    },
+    {
+     "id": "t6",
+     "start": 675.771,
+     "end": 686.096,
+     "cap": "**Ms Patel:** Trap 6: forgetting how John **rose** in 1199 over Arthur, or claiming 1215 succeeded immediately — it mattered because later generations **reused** it!",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 686.996,
+   "end": 811.837,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 688.796,
+     "end": 693.831,
+     "cap": "**Arjun:** Five quick-fire questions! Say each answer out loud before the ring finishes.",
+     "who": "arjun"
+    },
+    {
+     "id": "q1",
+     "start": 694.131,
+     "end": 698.909,
+     "cap": "**Ms Patel:** Question 1: Why did **John** beat 12-year-old **Arthur** to the throne in **1199**?",
+     "who": "ms_patel"
+    },
+    {
+     "id": "a1",
+     "start": 703.209,
+     "end": 712.148,
+     "cap": "**Arjun:** **Inheritance plus choice!** John was an adult of 32, named by Richard, and backed by Eleanor, William Marshal, and Hubert Walter.",
+     "who": "arjun"
+    },
+    {
+     "id": "q2",
+     "start": 712.448,
+     "end": 720.427,
+     "cap": "**Tick:** Question 2: Name the **July 1214** defeat of John's allies — and the payment instead of fighting charged **11 times**!",
+     "who": "tick"
+    },
+    {
+     "id": "a2",
+     "start": 724.727,
+     "end": 728.951,
+     "cap": "**Tick:** The **Battle of Bouvines** (John was in Poitou!) and **scutage** (“shield money”)!",
+     "who": "tick"
+    },
+    {
+     "id": "q3",
+     "start": 729.251,
+     "end": 735.48,
+     "cap": "**Scroll:** Question 3: Why was making England a **papal fief** in **May 1213** a shrewd move?",
+     "who": "scroll"
+    },
+    {
+     "id": "a3",
+     "start": 739.78,
+     "end": 747.716,
+     "cap": "**Ms Patel:** Facing invasion and plots, John turned **Pope Innocent III** into his protector — who annulled Magna Carta in August 1215!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "q4",
+     "start": 748.016,
+     "end": 754.715,
+     "cap": "**Quill:** Question 4: What did **Clauses 39 and 40** promise — and which **reissue** became English law?",
+     "who": "quill"
+    },
+    {
+     "id": "a4",
+     "start": 759.015,
+     "end": 770.279,
+     "cap": "**Scroll:** **Clause 39**: lawful judgement for free men; **Clause 40**: justice never sold, denied, or delayed; Henry III's **1225** reissue became law!",
+     "who": "scroll"
+    },
+    {
+     "id": "q5",
+     "start": 770.579,
+     "end": 775.656,
+     "cap": "**Arjun:** Question 5: Why must we check **provenance** before trusting monk **Matthew Paris**?",
+     "who": "arjun"
+    },
+    {
+     "id": "a5",
+     "start": 779.956,
+     "end": 788.041,
+     "cap": "**Ms Patel:** Written decades later from rumours by a monk whose Church John had taxed — useful for Church hostility, must be checked against **royal records**!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "outro",
+     "start": 788.341,
+     "end": 792.288,
+     "cap": "**Ms Patel:** Brilliant work! Now head to **Practise** for the Quick check and King John drills.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 792.588,
+     "end": 802.785,
+     "cap": "**Quill:** Wait! Look at my fixed poster: a wax **Great Seal**, zero Robin Hood, **1225** law, and Matthew Paris wearing a **Check Provenance** badge!",
+     "who": "quill"
+    },
+    {
+     "id": "sting2",
+     "start": 803.085,
+     "end": 810.637,
+     "cap": "**Scroll:** Splendid, Quill — though touch my wax seal again, and I am invoking **Clause 61** with twenty-five barons!",
+     "who": "scroll"
+    }
+   ]
+  }
+ ],
+ "total": 811.837
+}

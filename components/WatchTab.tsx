@@ -6,6 +6,7 @@ import type { Topic } from "@/lib/types";
 import { useStore } from "@/lib/store";
 import { sitcomEpisodeFor } from "@/lib/sitcom";
 import { EpisodePlayer, formatDuration, useWatchedEpisodes } from "./EpisodePlayer";
+import { ClaudeSitcomCard } from "./ClaudeSitcomCard";
 
 export function WatchTab({
   topic,
@@ -27,6 +28,7 @@ export function WatchTab({
 
   return (
     <div className="space-y-4">
+      <ClaudeSitcomCard topic={topic} />
       {episode ? (
         <>
           <div className="card flex items-start gap-3 p-4">

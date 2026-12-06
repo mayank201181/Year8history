@@ -1,0 +1,629 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Pol Pot and the Khmer Rouge",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 68.927,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.765,
+     "cap": "Room H2, Raffles Quay Academy, Singapore. Quill has written three quick revision flashcards.",
+     "who": "narr"
+    },
+    {
+     "id": "cards",
+     "start": 7.065,
+     "end": 16.815,
+     "cap": "**Quill:** All set! One: **Lon Nol** led the **Khmer Rouge**! Two: they were always huge! Three: **Pol Pot** was convicted in **1979**!",
+     "who": "quill"
+    },
+    {
+     "id": "fix1",
+     "start": 17.115,
+     "end": 25.456,
+     "cap": "**Arjun:** Three classic exam mix-ups, Quill! **Lon Nol** led the US-backed coup in **1970**; **Pol Pot** led the Khmer Rouge!",
+     "who": "arjun"
+    },
+    {
+     "id": "fix2",
+     "start": 25.756,
+     "end": 34.524,
+     "cap": "**Scroll:** Before **1970**, the Khmer Rouge had only a few thousand fighters. War, bombing, and a weak government helped them grow.",
+     "who": "scroll"
+    },
+    {
+     "id": "fix3",
+     "start": 34.824,
+     "end": 43.485,
+     "cap": "**Tick:** And my clock never lies! The regime fell in **January 1979**, yet Pol Pot died in **1998** without facing a court.",
+     "who": "tick"
+    },
+    {
+     "id": "care",
+     "start": 43.785,
+     "end": 53.385,
+     "cap": "**Ms Patel:** We handle this file with care. Historians estimate **1.5 to 2 million** died — teachers, farmers, monks, children, and grandparents, with names and families.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "enquiry",
+     "start": 53.685,
+     "end": 62.24,
+     "cap": "**Arjun:** Same Term 2 enquiry as Hitler and Mao: **under what circumstances do dictatorships come to power?** Then justice and memory.",
+     "who": "arjun"
+    },
+    {
+     "id": "title",
+     "start": 62.54,
+     "end": 67.127,
+     "cap": "**ARCHIVE FEVER** — Episode 9: Pol Pot and the Khmer Rouge.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "before",
+   "title": "Cambodia before 1970",
+   "short": "Before 1970",
+   "card": true,
+   "start": 68.927,
+   "end": 142.312,
+   "lines": [
+    {
+     "id": "cond",
+     "start": 70.727,
+     "end": 78.236,
+     "cap": "**Ms Patel:** Start with **long-term conditions** — weaknesses that do not make disaster inevitable, yet leave a country vulnerable to crisis.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "angkor",
+     "start": 78.536,
+     "end": 87.987,
+     "cap": "**Scroll:** From the **9th to 15th century**, the **Khmer Empire** ruled from Angkor, building **Angkor Wat** in the **12th century** — still on Cambodia's flag.",
+     "who": "scroll"
+    },
+    {
+     "id": "indep",
+     "start": 88.287,
+     "end": 100.105,
+     "cap": "**Tick:** A French **protectorate** from **1863**, Cambodia won independence on **9 November 1953** under King **Norodom Sihanouk**, who ruled as Prince from **1955**.",
+     "who": "tick"
+    },
+    {
+     "id": "neutral",
+     "start": 100.405,
+     "end": 110.859,
+     "cap": "**Arjun:** Trying to stay neutral in the Vietnam War, Sihanouk broke US ties in **1965**, yet let North Vietnam use border areas and **Sihanoukville**.",
+     "who": "arjun"
+    },
+    {
+     "id": "twocamb",
+     "start": 111.159,
+     "end": 119.372,
+     "cap": "**Ms Patel:** Notice **two Cambodias**: poor, indebted rice farmers in the countryside, while **Phnom Penh** — with boulevards and schools — felt like another world.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "saloth",
+     "start": 119.672,
+     "end": 132.131,
+     "cap": "**Scroll:** **Saloth Sar** — later **Pol Pot** — studied in **Paris (1949–53)**, joined Marxists, taught at home, and led the jungle communist party from **1963**.",
+     "who": "scroll"
+    },
+    {
+     "id": "small",
+     "start": 132.431,
+     "end": 141.412,
+     "cap": "**Tick:** Sihanouk named these rebels the **Khmer Rouge** — **Red Khmers**. Starting armed struggle in **1968**, they had only a few thousand fighters.",
+     "who": "tick"
+    }
+   ]
+  },
+  {
+   "id": "war",
+   "title": "The Vietnam War spills over",
+   "short": "War & 1970",
+   "card": true,
+   "start": 142.312,
+   "end": 228.605,
+   "lines": [
+    {
+     "id": "motiv",
+     "start": 144.112,
+     "end": 152.283,
+     "cap": "**Ms Patel:** Why did villagers join extreme rebels? Separate **ideology** — what leaders believed — from **motivation**: grief, anger, loyalty, or fear.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "trail",
+     "start": 152.583,
+     "end": 161.948,
+     "cap": "**Scroll:** North Vietnam ran bases in eastern Cambodia along the **Ho Chi Minh trail**, its supply route south through Laos and Cambodia.",
+     "who": "scroll"
+    },
+    {
+     "id": "bomb",
+     "start": 162.248,
+     "end": 176.2,
+     "cap": "**Tick:** From **March 1969** to **August 1973**, US President **Nixon** ordered **secret bombing**. Estimates range from tens of thousands to over **100,000** deaths; refugees swelled Phnom Penh to **2 million**.",
+     "who": "tick"
+    },
+    {
+     "id": "coup",
+     "start": 176.5,
+     "end": 188.511,
+     "cap": "**Arjun:** On **18 March 1970**, the Assembly removed Sihanouk in a **coup** — a sudden, illegal seizure of power. General **Lon Nol** formed the US-backed **Khmer Republic**.",
+     "who": "arjun"
+    },
+    {
+     "id": "sihanouk",
+     "start": 188.811,
+     "end": 197.899,
+     "cap": "**Ms Patel:** Exiled in **Beijing**, Sihanouk backed his old enemies, the Khmer Rouge. Revered by peasants, he brought thousands of recruits — though the Khmer Rouge kept power.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "allies",
+     "start": 198.199,
+     "end": 206.668,
+     "cap": "**Scroll:** Myth check: early on, **North Vietnam** trained and fought beside the Khmer Rouge, while **China** sent weapons and hosted Sihanouk.",
+     "who": "scroll"
+    },
+    {
+     "id": "lonnol",
+     "start": 206.968,
+     "end": 217.912,
+     "cap": "**Arjun:** Meanwhile **Lon Nol's** regime was corrupt and weak: officers claimed pay for **phantom soldiers**, prices soared, and Lon Nol suffered a stroke in **1971**.",
+     "who": "arjun"
+    },
+    {
+     "id": "link",
+     "start": 218.212,
+     "end": 227.705,
+     "cap": "**Ms Patel:** Hook: **Some Wars Bring Lasting Ordeals** — **Sihanouk**, **War** spillover, **Bombing**, **Lon Nol**, and **Outside** support. No single factor worked alone; each fed the others.",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "power",
+   "title": "Capture & rule by Angkar, 1975",
+   "short": "1975 & Angkar",
+   "card": true,
+   "start": 228.605,
+   "end": 313.98,
+   "lines": [
+    {
+     "id": "april17",
+     "start": 230.405,
+     "end": 242.501,
+     "cap": "**Tick:** Lon Nol fled on **1 April 1975**. On **17 April 1975**, young Khmer Rouge soldiers in black entered **Phnom Penh**. Some cheered, hoping the war was over.",
+     "who": "tick"
+    },
+    {
+     "id": "evac",
+     "start": 242.801,
+     "end": 253.489,
+     "cap": "**Ms Patel:** Within hours, soldiers forced over **2 million** residents — even hospital patients — into the countryside, claiming US bombs would hit for three days. Many elderly and ill died.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "whyevac",
+     "start": 253.789,
+     "end": 265.672,
+     "cap": "**Arjun:** Food claims and blocking opposition mattered, yet historians stress **ideology**: the regime saw cities as corrupt and capitalist, aiming to remake society through farm labour.",
+     "who": "arjun"
+    },
+    {
+     "id": "dk",
+     "start": 265.972,
+     "end": 276.34,
+     "cap": "**Tick:** In **January 1976**, Cambodia became **Democratic Kampuchea**. Sihanouk resigned as figurehead under house arrest, and **Pol Pot** became Prime Minister.",
+     "who": "tick"
+    },
+    {
+     "id": "angkar",
+     "start": 276.64,
+     "end": 288.693,
+     "cap": "**Scroll:** People had to obey **Angkar** — **the Organisation** — without knowing its leaders. Few knew Pol Pot was Saloth Sar; the Party stayed secret until **September 1977**.",
+     "who": "scroll"
+    },
+    {
+     "id": "brothers",
+     "start": 288.993,
+     "end": 301.004,
+     "cap": "**Arjun:** Code names hid them: **Pol Pot** was **Brother Number One**, **Nuon Chea** **Brother Number Two**, with **Ieng Sary** and **Khieu Samphan**. Unlike Hitler, secrecy made Angkar seem everywhere.",
+     "who": "arjun"
+    },
+    {
+     "id": "influences",
+     "start": 301.304,
+     "end": 313.08,
+     "cap": "**Ms Patel:** Three influences: **Maoism** — a **Super Great Leap Forward** after meeting Mao in 1975 — **extreme nationalism** against Vietnam, and total **self-reliance**, backed mainly by China.",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "yearzero",
+   "title": "Year Zero: a society torn apart",
+   "short": "Year Zero",
+   "card": true,
+   "start": 313.98,
+   "end": 404.668,
+   "lines": [
+    {
+     "id": "aim",
+     "start": 315.78,
+     "end": 323.332,
+     "cap": "**Ms Patel:** Historians call this **Year Zero** — restarting history as a classless, **agrarian** society based purely on peasant rice farming.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "mmpsr",
+     "start": 323.632,
+     "end": 333.957,
+     "cap": "**Arjun:** Remember **M-M-P-S-R** for five doors shut: **Money** and **Markets** — the national bank was blown up — plus **Private property**, **Schools**, and **Religion** abolished.",
+     "who": "arjun"
+    },
+    {
+     "id": "relfam",
+     "start": 334.257,
+     "end": 347.121,
+     "cap": "**Scroll:** Monks were forced from their orders, and Islam — faith of the **Cham** minority — was banned. Families ate in communal canteens, youth groups watched adults, and Angkar arranged marriages.",
+     "who": "scroll"
+    },
+    {
+     "id": "coops",
+     "start": 347.421,
+     "end": 357.661,
+     "cap": "**Tick:** Everyone worked in **cooperatives** — collective farms — digging canals for **3 tonnes per hectare**, roughly **three times** normal yields, with tiny rations and almost no medicine.",
+     "who": "tick"
+    },
+    {
+     "id": "classes",
+     "start": 357.961,
+     "end": 368.244,
+     "cap": "**Ms Patel:** **Base** or **Old people** from pre-1975 zones got more trust and food; **New people** — city dwellers forced out on 17 April — faced constant suspicion.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "targets",
+     "start": 368.544,
+     "end": 382.005,
+     "cap": "**Arjun:** Targets included officials, soldiers, educated teachers and doctors — survivors hid reading or French — monks, ethnic **Vietnamese**, **Cham** Muslims, **Chinese Cambodians**, and Khmer Rouge members.",
+     "who": "arjun"
+    },
+    {
+     "id": "slogan",
+     "start": 382.305,
+     "end": 393.164,
+     "cap": "**Scroll:** Survivors remember this chilling Khmer Rouge slogan: “To keep you is no gain; to lose you is no loss.” Utopian ambition and total control went together.",
+     "who": "scroll"
+    },
+    {
+     "id": "purges",
+     "start": 393.464,
+     "end": 403.768,
+     "cap": "**Ms Patel:** Impossible targets failed. Instead of blaming the plan, leaders blamed hidden enemies — driving wider **purges**, violent removals of anyone suspected of disloyalty.",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "fall",
+   "title": "Genocide and the fall, 1975–79",
+   "short": "Genocide & Fall",
+   "card": true,
+   "start": 404.668,
+   "end": 507.729,
+   "lines": [
+    {
+     "id": "toll",
+     "start": 406.468,
+     "end": 417.412,
+     "cap": "**Ms Patel:** From **1975 to 1979**, historians estimate **1.5 to 2 million** of about **8 million** died — roughly a fifth to a quarter. Exact numbers are unknown.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "causesd",
+     "start": 417.712,
+     "end": 426.608,
+     "cap": "**Arjun:** Executions were widespread, yet most estimates suggest **even more** died of **starvation**, **overwork**, and untreated diseases like malaria.",
+     "who": "arjun"
+    },
+    {
+     "id": "s21",
+     "start": 426.908,
+     "end": 440.967,
+     "cap": "**Scroll:** Former high school **Tuol Sleng** became secret prison **S-21**, run by **Kaing Guek Eav**, called **Duch**. Around **12,000 to 20,000** were held — many Khmer Rouge — and only a handful survived.",
+     "who": "scroll"
+    },
+    {
+     "id": "fields",
+     "start": 441.267,
+     "end": 450.867,
+     "cap": "**Ms Patel:** Most S-21 prisoners were killed **15 kilometres** away at **Choeung Ek**, one of hundreds of sites — with around **20,000 mass graves** — called the **killing fields**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "genocide",
+     "start": 451.167,
+     "end": 463.668,
+     "cap": "**Arjun:** **Genocide** means acts intended to destroy, in whole or in part, a national, ethnic, racial, or religious group — later legally proven against **Vietnamese** and **Cham** minorities.",
+     "who": "arjun"
+    },
+    {
+     "id": "invade",
+     "start": 463.968,
+     "end": 479.84,
+     "cap": "**Tick:** From **1977**, Khmer Rouge border raids killed Vietnamese civilians. On **25 December 1978**, **Vietnam** invaded with **150,000 troops** and defectors, taking Phnom Penh on **7 January 1979**.",
+     "who": "tick"
+    },
+    {
+     "id": "weak",
+     "start": 480.14,
+     "end": 490.167,
+     "cap": "**Ms Patel:** The regime fell in two weeks: its **1978 Eastern Zone purges** drove officers like **Heng Samrin** to Vietnam, while hunger and terror broke loyalty to Angkar.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "after",
+     "start": 490.467,
+     "end": 506.829,
+     "cap": "**Scroll:** Retreating to the Thai border, they kept Cambodia's **UN seat** because **China**, the **USA**, and **ASEAN** — including **Singapore** — opposed Vietnam. After **1991 Paris Peace**, **Pol Pot** died in **April 1998**, untried.",
+     "who": "scroll"
+    }
+   ]
+  },
+  {
+   "id": "justice",
+   "title": "Justice, memory & comparisons",
+   "short": "Justice & Memory",
+   "card": true,
+   "start": 507.729,
+   "end": 610.513,
+   "lines": [
+    {
+     "id": "purpose",
+     "start": 509.529,
+     "end": 520.004,
+     "cap": "**Ms Patel:** Justice serves four aims: **punishment**, **truth**, **recognition**, and **deterrence**. One survivor view states: “A verdict, even a late one, is the official record that this happened to us.”",
+     "who": "ms_patel"
+    },
+    {
+     "id": "eccc",
+     "start": 520.304,
+     "end": 533.147,
+     "cap": "**Tick:** In **2003**, Cambodia and the UN agreed on the **ECCC** — **Extraordinary Chambers in the Courts of Cambodia** — a hybrid Cambodian and international court starting in **2006**.",
+     "who": "tick"
+    },
+    {
+     "id": "verdicts",
+     "start": 533.447,
+     "end": 548.871,
+     "cap": "**Scroll:** **Duch** was convicted in **2010** (life in **2012**). **Nuon Chea** and **Khieu Samphan** were convicted in **2014**, and of **genocide** on **16 November 2018** — life. **Ieng Sary** died in **2013**.",
+     "who": "scroll"
+    },
+    {
+     "id": "weigh",
+     "start": 549.171,
+     "end": 561.075,
+     "cap": "**Arjun:** Critics note only **three** convictions after huge cost. Supporters highlight thousands of survivors joining as **civil parties** — formal victim participants — building a permanent record.",
+     "who": "arjun"
+    },
+    {
+     "id": "memory",
+     "start": 561.375,
+     "end": 572.596,
+     "cap": "**Ms Patel:** **Tuol Sleng** is a genocide museum, **Choeung Ek** a memorial visited by many from Singapore, the **Documentation Center** archives evidence, and schools teach this since **2009**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "voices",
+     "start": 572.896,
+     "end": 582.56,
+     "cap": "**Scroll:** Survivors like painter **Vann Nath** and writer **Loung Ung** — **First They Killed My Father** — ensure victims are remembered as people, never just numbers.",
+     "who": "scroll"
+    },
+    {
+     "id": "comp1",
+     "start": 582.86,
+     "end": 595.212,
+     "cap": "**Arjun:** Compare dictators: Hitler, Mao, and Pol Pot all exploited deep **crises** and **weak governments** — Weimar Germany, China's Nationalist regime, and Lon Nol's Khmer Republic.",
+     "who": "arjun"
+    },
+    {
+     "id": "comp2",
+     "start": 595.512,
+     "end": 609.613,
+     "cap": "**Ms Patel:** Use **both**, **whereas**, and **unlike**: **both** rose in crisis, **whereas** Hitler was appointed Chancellor in **January 1933** using public speeches, **unlike** Pol Pot winning civil war in **1975** behind **Angkar**.",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 610.513,
+   "end": 688.039,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 612.313,
+     "end": 615.471,
+     "cap": "**Ms Patel:** Before the bell — three memory hooks and six exam traps.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 615.771,
+     "end": 624.795,
+     "cap": "**Arjun:** **Some Wars Bring Lasting Ordeals**; **'70 Coup, '75 Capture, '79 Collapse**; and **M-M-P-S-R** for Year Zero!",
+     "who": "arjun"
+    },
+    {
+     "id": "t1",
+     "start": 625.095,
+     "end": 634.801,
+     "cap": "**Tick:** Trap 1: narrating 1970 to 1975 instead of explaining **why**, or blaming US bombing alone. Use **because** and link all five factors.",
+     "who": "tick"
+    },
+    {
+     "id": "t2",
+     "start": 635.101,
+     "end": 647.219,
+     "cap": "**Scroll:** Trap 2: giving an exact death toll, or naming executions alone. Write **historians estimate 1.5 to 2 million**, including starvation, overwork, and disease.",
+     "who": "scroll"
+    },
+    {
+     "id": "t3",
+     "start": 647.519,
+     "end": 656.201,
+     "cap": "**Arjun:** Trap 3: mixing up **Lon Nol** (1970 coup) with **Pol Pot** (Khmer Rouge), or forgetting **Sihanouk backed** the Khmer Rouge!",
+     "who": "arjun"
+    },
+    {
+     "id": "t4",
+     "start": 656.501,
+     "end": 668.085,
+     "cap": "**Tick:** Trap 4: confusing **1975** (Khmer Rouge take Phnom Penh) with **1979** (Vietnam takes it) — or saying Pol Pot faced trial. He died **1998** untried.",
+     "who": "tick"
+    },
+    {
+     "id": "t5",
+     "start": 668.385,
+     "end": 676.705,
+     "cap": "**Ms Patel:** Trap 5: describing Hitler and Pol Pot separately. Connect them with **both**, **whereas**, and **unlike** — remembering Pol Pot hid behind **Angkar**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "t6",
+     "start": 677.005,
+     "end": 687.139,
+     "cap": "**Quill:** Trap 6: using graphic shock detail instead of **precise historical evidence**. Examiners reward accuracy and explanation, not shock!",
+     "who": "quill"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 688.039,
+   "end": 810.107,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 689.839,
+     "end": 694.873,
+     "cap": "**Arjun:** Five quick-fire questions! Say each answer out loud before the ring finishes.",
+     "who": "arjun"
+    },
+    {
+     "id": "q1",
+     "start": 695.173,
+     "end": 702.0,
+     "cap": "**Tick:** Question 1: Name the three headline events for **1970**, **1975**, and **1979**!",
+     "who": "tick"
+    },
+    {
+     "id": "a1",
+     "start": 706.3,
+     "end": 714.876,
+     "cap": "**Tick:** **1970**: Lon Nol's coup. **1975**: Khmer Rouge capture Phnom Penh. **1979**: Vietnam captures Phnom Penh!",
+     "who": "tick"
+    },
+    {
+     "id": "q2",
+     "start": 715.176,
+     "end": 719.912,
+     "cap": "**Scroll:** Question 2: What was **Angkar**, and what code name did Pol Pot use?",
+     "who": "scroll"
+    },
+    {
+     "id": "a2",
+     "start": 724.212,
+     "end": 729.524,
+     "cap": "**Scroll:** **The Organisation** — the secret leadership — and Pol Pot was **Brother Number One**!",
+     "who": "scroll"
+    },
+    {
+     "id": "q3",
+     "start": 729.824,
+     "end": 736.011,
+     "cap": "**Arjun:** Question 3: What does **M-M-P-S-R** stand for under **Year Zero**, and who were the **New people**?",
+     "who": "arjun"
+    },
+    {
+     "id": "a3",
+     "start": 740.311,
+     "end": 747.735,
+     "cap": "**Arjun:** **Money, Markets, Property, Schools, Religion** — and **New people** were city dwellers forced out in 1975!",
+     "who": "arjun"
+    },
+    {
+     "id": "q4",
+     "start": 748.035,
+     "end": 754.712,
+     "cap": "**Ms Patel:** Question 4: What was **S-21**, and what is the estimated death toll from 1975 to 1979?",
+     "who": "ms_patel"
+    },
+    {
+     "id": "a4",
+     "start": 759.012,
+     "end": 766.799,
+     "cap": "**Ms Patel:** Secret prison in former high school **Tuol Sleng** (run by **Duch**), and historians estimate **1.5 to 2 million** died!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "q5",
+     "start": 767.099,
+     "end": 773.221,
+     "cap": "**Quill:** Question 5: Who did the **ECCC** convict of **genocide** in **November 2018**?",
+     "who": "quill"
+    },
+    {
+     "id": "a5",
+     "start": 777.521,
+     "end": 784.028,
+     "cap": "**Scroll:** **Nuon Chea** (Brother Number Two) and **Khieu Samphan** (head of state) — both given life sentences!",
+     "who": "scroll"
+    },
+    {
+     "id": "outro",
+     "start": 784.328,
+     "end": 789.704,
+     "cap": "**Ms Patel:** Thoughtful, careful work today. Head to **Practise** to lock in your dates, terms, and comparisons.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 790.004,
+     "end": 802.057,
+     "cap": "**Quill:** Behold my fixed flashcards: **'70 Coup, '75 Capture, '79 Collapse**, **estimated 1.5 to 2 million**, and the word **whereas** underlined twice!",
+     "who": "quill"
+    },
+    {
+     "id": "sting2",
+     "start": 802.357,
+     "end": 808.907,
+     "cap": "**Scroll:** Accurate, respectful, and properly checked, Quill — stamped **Approved**! Tick has even stopped rattling.",
+     "who": "scroll"
+    }
+   ]
+  }
+ ],
+ "total": 810.107
+}

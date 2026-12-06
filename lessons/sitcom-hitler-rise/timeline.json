@@ -1,0 +1,650 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Hitler's Rise to Power",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 66.58,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.189,
+     "cap": "Room H2, Raffles Quay Academy, Singapore. Quill unveils a revision display.",
+     "who": "narr"
+    },
+    {
+     "id": "board",
+     "start": 6.489,
+     "end": 16.772,
+     "cap": "**Quill:** Behold my **Hitler board**! Won **over 50%**, seized power in **1923**, and became **Führer** on **30 Jan 1933**!",
+     "who": "quill"
+    },
+    {
+     "id": "nomaj",
+     "start": 17.072,
+     "end": 25.627,
+     "cap": "**Arjun:** Three myths, Quill! Nazis **never won a majority** in a free election — peak **about 37%** in **July 1932**!",
+     "who": "arjun"
+    },
+    {
+     "id": "dates",
+     "start": 25.927,
+     "end": 35.676,
+     "cap": "**Tick:** The **1923 Munich Putsch failed**! Hitler was **appointed Chancellor** in **Jan 1933**, and became **Führer** in **Aug 1934**!",
+     "who": "tick"
+    },
+    {
+     "id": "scroll",
+     "start": 35.976,
+     "end": 44.808,
+     "cap": "**Scroll:** In **1928** the Nazis held **12 seats**. Five years later Hitler was Chancellor — eighteen months later, dictator.",
+     "who": "scroll"
+    },
+    {
+     "id": "patel",
+     "start": 45.108,
+     "end": 51.871,
+     "cap": "**Ms Patel:** Today asks how **crisis**, **weak government**, and **leadership** put Hitler in power — and, soberly, what his dictatorship did.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "road",
+     "start": 52.171,
+     "end": 60.107,
+     "cap": "**Arjun:** Early Nazis, Depression votes, the 1933 deal, steps to dictatorship, the police state, and judging causes.",
+     "who": "arjun"
+    },
+    {
+     "id": "title",
+     "start": 60.407,
+     "end": 64.78,
+     "cap": "**ARCHIVE FEVER** — Episode 7: Hitler's Rise to Power.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "early",
+   "title": "The early Nazi Party, 1919–28",
+   "short": "1919–28",
+   "card": true,
+   "start": 66.58,
+   "end": 151.807,
+   "lines": [
+    {
+     "id": "roots",
+     "start": 68.38,
+     "end": 79.516,
+     "cap": "**Ms Patel:** Born in Austria (**1889**), WW1 soldier **Hitler** hated Versailles. In **Sept 1919**, he joined Anton Drexler's **German Workers' Party (DAP)**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "nsdap",
+     "start": 79.816,
+     "end": 90.099,
+     "cap": "**Tick:** **Feb 1920**: renamed **NSDAP** (Nazis) with **25 Points**. By **1921** Hitler led it and formed the **SA** ('Brownshirts'), its private army.",
+     "who": "tick"
+    },
+    {
+     "id": "quote",
+     "start": 90.399,
+     "end": 103.54,
+     "cap": "**Scroll:** Point 1 (**Feb 1920**): “We demand the union of all Germans to form a Greater Germany.” Goals: overturn Versailles, **Lebensraum** ('living space' east), and dictatorship.",
+     "who": "scroll"
+    },
+    {
+     "id": "racism",
+     "start": 103.84,
+     "end": 116.533,
+     "cap": "**Ms Patel:** Nazi **antisemitism** — hatred of Jewish people — claimed an 'Aryan' master race. **False lies**: no master race exists; ~**100,000** Jewish Germans fought for Germany in WW1.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "putsch",
+     "start": 116.833,
+     "end": 126.135,
+     "cap": "**Tick:** **Nov 1923**: **Munich Putsch** — a **putsch** seizes power by force. Police fired, killing **16 Nazis** and **4 police**; the army stayed loyal.",
+     "who": "tick"
+    },
+    {
+     "id": "trial",
+     "start": 126.435,
+     "end": 134.584,
+     "cap": "**Arjun:** Violence failed — yet Hitler's **1924 trial** brought national fame, and in prison he wrote **Mein Kampf** ('My Struggle').",
+     "who": "arjun"
+    },
+    {
+     "id": "legal",
+     "start": 134.884,
+     "end": 143.439,
+     "cap": "**Ms Patel:** Refounding the party in **1925**, Hitler changed method, not aims: win **legally** via elections, then destroy democracy from within.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "fringe",
+     "start": 143.739,
+     "end": 150.907,
+     "cap": "**Scroll:** During recovery they stayed fringe: in **May 1928**, just **12 seats** — **2.6%**!",
+     "who": "scroll"
+    }
+   ]
+  },
+  {
+   "id": "votes",
+   "title": "Why did Germans vote Nazi?",
+   "short": "1928–33 Votes",
+   "card": true,
+   "start": 151.807,
+   "end": 244.628,
+   "lines": [
+    {
+     "id": "crash",
+     "start": 153.607,
+     "end": 164.231,
+     "cap": "**Tick:** **Oct 1929**: the **Wall Street Crash** sparked the **Great Depression**. US loans were recalled; by **1932** about **6 million** Germans were jobless!",
+     "who": "tick"
+    },
+    {
+     "id": "chart",
+     "start": 164.531,
+     "end": 178.675,
+     "cap": "**Ms Patel:** **Reichstag** (parliament) Nazi seats soared: **12** (1928), **107** (1930), **230** (Jul 1932), dipping to **196** (Nov), then **288** (Mar 1933).",
+     "who": "ms_patel"
+    },
+    {
+     "id": "nomaj",
+     "start": 178.975,
+     "end": 189.364,
+     "cap": "**Arjun:** Check that **50% line**! Peak free vote was **37.3%** (43.9% in March 1933 amid arrests) — Nazis **never won a majority**!",
+     "who": "arjun"
+    },
+    {
+     "id": "goebbels",
+     "start": 189.664,
+     "end": 202.912,
+     "cap": "**Scroll:** **Propaganda** — one-sided persuasion — drove votes. From **1930**, **Joseph Goebbels** ran posters, rallies, films, loudspeaker vans, and 1932 **'Hitler over Germany'** flights.",
+     "who": "scroll"
+    },
+    {
+     "id": "promises",
+     "start": 203.212,
+     "end": 212.279,
+     "cap": "**Ms Patel:** Tailored promises: work for the jobless, help for farmers and shopkeepers, order for business, pride for youth — plus Hitler's speeches and marching **SA** columns.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "fear",
+     "start": 212.579,
+     "end": 225.016,
+     "cap": "**Arjun:** **Fear of Communism**: **KPD** reached **100 seats** (Nov 1932). Many jobless workers backed Communists; Nazis peaked among Protestant middle-class and rural voters.",
+     "who": "arjun"
+    },
+    {
+     "id": "poster",
+     "start": 225.316,
+     "end": 233.231,
+     "cap": "**Scroll:** Source check! A **1932 Nazi poster** shows exhausted, jobless Germans beneath: “Our last hope: Hitler”.",
+     "who": "scroll"
+    },
+    {
+     "id": "infer",
+     "start": 233.531,
+     "end": 243.728,
+     "cap": "**Arjun:** **Infer** what it suggests: the exhausted crowd and 'last hope' suggest Depression despair after Weimar parties failed — backed by **6 million** jobless!",
+     "who": "arjun"
+    }
+   ]
+  },
+  {
+   "id": "chancellor",
+   "title": "How Hitler became Chancellor",
+   "short": "Jan 1933",
+   "card": true,
+   "start": 244.628,
+   "end": 329.129,
+   "lines": [
+    {
+     "id": "appoint",
+     "start": 246.428,
+     "end": 255.665,
+     "cap": "**Ms Patel:** Hitler was **not** elected Chancellor and did not seize power in 1933. President **Paul von Hindenburg** (85) **appointed** him legally.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "art48",
+     "start": 255.965,
+     "end": 265.864,
+     "cap": "**Tick:** From **1930**, no coalition held a majority. Chancellors ruled via Hindenburg's **Article 48** decrees, leaving power with his tiny circle.",
+     "who": "tick"
+    },
+    {
+     "id": "three",
+     "start": 266.164,
+     "end": 278.644,
+     "cap": "**Arjun:** Three chancellors failed: **Brüning** ('Hunger Chancellor', 1930–32), **Franz von Papen** (1932), and general **Kurt von Schleicher** (Dec 1932–Jan 1933).",
+     "who": "arjun"
+    },
+    {
+     "id": "refuse",
+     "start": 278.944,
+     "end": 289.461,
+     "cap": "**Scroll:** In **Aug 1932**, Hindenburg refused Hitler. In **November**, Nazis lost **34 seats** and **two million votes** — their rise seemed to stall!",
+     "who": "scroll"
+    },
+    {
+     "id": "deal",
+     "start": 289.761,
+     "end": 299.681,
+     "cap": "**Tick:** Then **backstairs intrigue** — secret insider deals — saved Hitler! Seeking revenge on Schleicher, **Papen** met Hitler secretly on **4 Jan 1933** in Cologne.",
+     "who": "tick"
+    },
+    {
+     "id": "cabinet",
+     "start": 299.981,
+     "end": 309.88,
+     "cap": "**Ms Patel:** Papen and Hindenburg's son **Oskar** won Hindenburg over: Hitler Chancellor, **Papen** Vice-Chancellor, and **only three Nazis** in cabinet — **Hitler, Frick, Göring**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "quote",
+     "start": 310.18,
+     "end": 319.503,
+     "cap": "**Scroll:** Appointed **30 Jan 1933**. Papen boasted: “In two months we'll have pushed Hitler so far into a corner that he'll squeak.”",
+     "who": "scroll"
+    },
+    {
+     "id": "misjudge",
+     "start": 319.803,
+     "end": 328.229,
+     "cap": "**Arjun:** Fatal miscalculation! Conservatives thought they had 'boxed in' Hitler for his votes — instead, weak government handed him the state.",
+     "who": "arjun"
+    }
+   ]
+  },
+  {
+   "id": "dictator",
+   "title": "From Chancellor to Führer",
+   "short": "1933–34 Steps",
+   "card": true,
+   "start": 329.129,
+   "end": 425.387,
+   "lines": [
+    {
+     "id": "checks",
+     "start": 330.929,
+     "end": 341.34,
+     "cap": "**Ms Patel:** On **30 Jan 1933** Hitler was **not** dictator yet: only 3 Nazis in cabinet, no majority, Hindenburg could sack him, and the army distrusted the SA.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "legalrev",
+     "start": 341.64,
+     "end": 349.683,
+     "cap": "**Arjun:** In **eighteen months** he removed every check via a **'legal revolution'** backed by terror — looking lawful so officials obeyed!",
+     "who": "arjun"
+    },
+    {
+     "id": "fire",
+     "start": 349.983,
+     "end": 360.308,
+     "cap": "**Tick:** Step 1: **27 Feb 1933**, **Reichstag Fire**! **Marinus van der Lubbe** was arrested; Hindenburg's decree suspended civil rights and jailed Communists.",
+     "who": "tick"
+    },
+    {
+     "id": "mar5",
+     "start": 360.608,
+     "end": 370.976,
+     "cap": "**Scroll:** Step 2: **5 March** election. Amid arrests, Nazis won **288 seats** (**43.9%**) — still needing nationalist allies.",
+     "who": "scroll"
+    },
+    {
+     "id": "enabling",
+     "start": 371.276,
+     "end": 383.031,
+     "cap": "**Ms Patel:** Step 3: **Enabling Act** (**23 Mar 1933**): cabinet makes laws without parliament! With 81 Communists barred and SA surrounding deputies, it passed **444 to 94**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "wels",
+     "start": 383.331,
+     "end": 393.016,
+     "cap": "**Scroll:** Only the **Social Democrats (SPD)** opposed it. Leader **Otto Wels** declared: “Freedom and life can be taken from us, but not our honour.”",
+     "who": "scroll"
+    },
+    {
+     "id": "unions",
+     "start": 393.316,
+     "end": 401.316,
+     "cap": "**Tick:** Step 4: **2 May**, trade unions shut down. Step 5: **14 July 1933**, all other parties banned — a **one-party state**!",
+     "who": "tick"
+    },
+    {
+     "id": "knives",
+     "start": 401.616,
+     "end": 412.283,
+     "cap": "**Arjun:** Step 6: **30 June 1934**, **Night of the Long Knives**! Hitler's **SS** murdered SA chief **Ernst Röhm**, SA leaders, and **Schleicher** — winning army backing.",
+     "who": "arjun"
+    },
+    {
+     "id": "fuhrer",
+     "start": 412.583,
+     "end": 424.487,
+     "cap": "**Ms Patel:** Step 7: **2 Aug 1934**, **Hindenburg died**. Hitler became **Führer** ('Leader') with personal army oaths — why Germany's **1949 Basic Law** and Singapore's two-thirds rule guard rights.",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "control",
+   "title": "Terror, propaganda & persecution",
+   "short": "Police State",
+   "card": true,
+   "start": 425.387,
+   "end": 523.009,
+   "lines": [
+    {
+     "id": "both",
+     "start": 427.187,
+     "end": 434.355,
+     "cap": "**Ms Patel:** The Nazis controlled Germany through two linked weapons: **terror** for anyone resisting, and **propaganda** to win over everyone else.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "terror",
+     "start": 434.655,
+     "end": 446.793,
+     "cap": "**Arjun:** **Terror**: Heinrich **Himmler's** elite **SS** (not Röhm's SA!), the **Gestapo**, secret police arresting via tip-offs, and **concentration camps** like **Dachau** (March 1933).",
+     "who": "arjun"
+    },
+    {
+     "id": "prop",
+     "start": 447.093,
+     "end": 459.893,
+     "cap": "**Scroll:** **Propaganda**: Minister **Joseph Goebbels** (March 1933) controlled press, radio, and film — using cheap radios, Nuremberg rallies, and the **1936 Berlin Olympics**.",
+     "who": "scroll"
+    },
+    {
+     "id": "books",
+     "start": 460.193,
+     "end": 470.54,
+     "cap": "**Ms Patel:** Each strengthened the other: terror silenced critics so propaganda went unchallenged. On **10 May 1933**, Nazi students **burned books** — both fear and censorship.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "youth",
+     "start": 470.84,
+     "end": 479.715,
+     "cap": "**Tick:** Young people joined the **Hitler Youth** and League of German Girls, while schools taught false 'race science' — **pseudoscience**, racist lies dressed as science.",
+     "who": "tick"
+    },
+    {
+     "id": "persec1",
+     "start": 480.015,
+     "end": 489.38,
+     "cap": "**Ms Patel:** Persecution of **Jewish people** escalated step by step. First, **1 April 1933**: a shop boycott, and Jewish civil servants soon dismissed.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "persec2",
+     "start": 489.68,
+     "end": 500.859,
+     "cap": "**Scroll:** Second, **September 1935**: the **Nuremberg Laws** stripped Jewish people of German citizenship and banned marriage between Jewish and non-Jewish Germans.",
+     "who": "scroll"
+    },
+    {
+     "id": "kristall",
+     "start": 501.159,
+     "end": 512.892,
+     "cap": "**Arjun:** Third, **9–10 Nov 1938**, **Kristallnacht** ('Night of Broken Glass'): synagogues burned, **at least 91** killed and **~30,000** Jewish men sent to camps.",
+     "who": "arjun"
+    },
+    {
+     "id": "holocaust",
+     "start": 513.192,
+     "end": 522.109,
+     "cap": "**Ms Patel:** In WW2 came the **Holocaust**: murder of **~6 million** Jewish people, plus Roma, Sinti, and disabled people — lives like **Anne Frank** (1929–45).",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "judgement",
+   "title": "Why did Hitler come to power?",
+   "short": "Judgement",
+   "card": true,
+   "start": 523.009,
+   "end": 595.605,
+   "lines": [
+    {
+     "id": "enquiry",
+     "start": 524.809,
+     "end": 534.708,
+     "cap": "**Ms Patel:** Our Term 2 enquiry asks: **under what circumstances did dictatorships come to power?** Historians weigh long-term roots, crisis, Nazi strengths, and the trigger.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "three",
+     "start": 535.008,
+     "end": 546.187,
+     "cap": "**Arjun:** Three linked conditions combined: **Crisis** (Depression, 6m jobless), **Weak government** (Article 48), and **Charismatic leadership** (Hitler, Goebbels, SA).",
+     "who": "arjun"
+    },
+    {
+     "id": "fivews",
+     "start": 546.487,
+     "end": 554.913,
+     "cap": "**Tick:** Remember the **Five Ws**: **Weimar weaknesses**, **Wall Street**, **Words**, **Worry** about Communism, and **Wheeler-dealing** by Papen and Hindenburg!",
+     "who": "tick"
+    },
+    {
+     "id": "counter",
+     "start": 555.213,
+     "end": 564.621,
+     "cap": "**Scroll:** Try a **counterfactual** — imagine a cause never happened. Without the **Depression**, Nazis stayed on the fringe at **12 seats** in 1928!",
+     "who": "scroll"
+    },
+    {
+     "id": "against",
+     "start": 564.921,
+     "end": 574.841,
+     "cap": "**Arjun:** Yet test the other side! Britain and the USA stayed democratic — and without the **Jan 1933 deal** while votes fell, Hitler might never have ruled!",
+     "who": "arjun"
+    },
+    {
+     "id": "essay",
+     "start": 575.141,
+     "end": 583.931,
+     "cap": "**Ms Patel:** For 8-mark **'How far'** essays: argue **for** Depression (12 to 230 seats), **against** (Britain, USA, elites' deal), **link**, then judge!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "verdict",
+     "start": 584.231,
+     "end": 594.705,
+     "cap": "**Scroll:** Overall, the **Depression** made every factor matter — crisis plus propaganda won votes, weak government opened the door. Watch for this in Mao and Pol Pot!",
+     "who": "scroll"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 595.605,
+   "end": 672.747,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 597.405,
+     "end": 600.968,
+     "cap": "**Ms Patel:** Before the bell — three memory hooks and six classic exam traps!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 601.268,
+     "end": 611.359,
+     "cap": "**Arjun:** Seats: **A dozen, a hundred, the largest, the dip, the high**! Steps: **Fat Elephants Eat Ugly Purple Nuts Hungrily**! Causes: the **Five Ws**!",
+     "who": "arjun"
+    },
+    {
+     "id": "t1",
+     "start": 611.659,
+     "end": 622.709,
+     "cap": "**Tick:** Trap 1: **1923** vs **1933**! Putsch **failed**; Hitler was **appointed Chancellor** on **30 Jan 1933** (peak ~37%) and became **Führer** in **Aug 1934**!",
+     "who": "tick"
+    },
+    {
+     "id": "t2",
+     "start": 623.009,
+     "end": 634.593,
+     "cap": "**Scroll:** Trap 2: wrong order! Keep it strict: **Reichstag Fire** (Feb 33) → **Enabling Act** (Mar) → **Long Knives** (Jun 34) → **Hindenburg dies** (Aug)!",
+     "who": "scroll"
+    },
+    {
+     "id": "t3",
+     "start": 634.893,
+     "end": 643.0,
+     "cap": "**Arjun:** Trap 3: confusing **SA** and **SS**! **SA** were Röhm's Brownshirts, purged in 1934 — **SS** were Himmler's elite!",
+     "who": "arjun"
+    },
+    {
+     "id": "t4",
+     "start": 643.3,
+     "end": 653.924,
+     "cap": "**Ms Patel:** Trap 4: 'the unemployed elected Hitler' — many backed Communists, Nazis peaked among middle-class Protestants, and seats **fell** to **196** in Nov 1932!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "t5",
+     "start": 654.224,
+     "end": 664.635,
+     "cap": "**Quill:** Trap 5: trusting propaganda at face value! Check **purpose (NOP)** on posters or rallies, and cite Goebbels, flights, rallies, and radio!",
+     "who": "quill"
+    },
+    {
+     "id": "t6",
+     "start": 664.935,
+     "end": 671.847,
+     "cap": "**Ms Patel:** Trap 6: one-sided 'how far' essays or unlinked lists — weigh **both sides**, **link** factors, and give a clear judgement!",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 672.747,
+   "end": 804.671,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 674.547,
+     "end": 679.581,
+     "cap": "**Arjun:** Five quick-fire questions! Say each answer out loud before the ring finishes.",
+     "who": "arjun"
+    },
+    {
+     "id": "q1",
+     "start": 679.881,
+     "end": 686.409,
+     "cap": "**Tick:** Question 1: Why did Hitler change tactics after **1923**, and what was his peak free-election share?",
+     "who": "tick"
+    },
+    {
+     "id": "a1",
+     "start": 690.709,
+     "end": 698.176,
+     "cap": "**Tick:** Force failed, so he pursued **legal elections** — peak **about 37%** (230 seats), **never a majority**!",
+     "who": "tick"
+    },
+    {
+     "id": "q2",
+     "start": 698.476,
+     "end": 706.54,
+     "cap": "**Scroll:** Question 2: Who appointed Hitler Chancellor on **30 Jan 1933**, and who became Vice-Chancellor?",
+     "who": "scroll"
+    },
+    {
+     "id": "a2",
+     "start": 710.84,
+     "end": 718.733,
+     "cap": "**Scroll:** President **Paul von Hindenburg**, persuaded by Vice-Chancellor **Franz von Papen** — only **3 Nazis** in cabinet!",
+     "who": "scroll"
+    },
+    {
+     "id": "q3",
+     "start": 719.033,
+     "end": 726.628,
+     "cap": "**Arjun:** Question 3: What did the **Enabling Act (23 Mar 1933)** allow, and which party opposed it?",
+     "who": "arjun"
+    },
+    {
+     "id": "a3",
+     "start": 730.928,
+     "end": 739.227,
+     "cap": "**Ms Patel:** Cabinet could **make laws without parliament** — passed **444 to 94**, with only the **Social Democrats (SPD)** opposing!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "q4",
+     "start": 739.527,
+     "end": 746.524,
+     "cap": "**Ms Patel:** Question 4: Who were targeted in the **Night of the Long Knives (1934)**, and what happened on **2 Aug 1934**?",
+     "who": "ms_patel"
+    },
+    {
+     "id": "a4",
+     "start": 750.824,
+     "end": 759.379,
+     "cap": "**Arjun:** **Röhm**, **SA** leaders, and **Schleicher**! On **2 August**, **Hindenburg died**, Hitler became **Führer**, and soldiers swore personal oaths!",
+     "who": "arjun"
+    },
+    {
+     "id": "q5",
+     "start": 759.679,
+     "end": 767.764,
+     "cap": "**Quill:** Question 5: Name the **two weapons** controlling Germany — and the **1935** laws targeting Jewish Germans!",
+     "who": "quill"
+    },
+    {
+     "id": "a5",
+     "start": 772.064,
+     "end": 780.725,
+     "cap": "**Scroll:** **Terror** (SS, Gestapo, Dachau) and **propaganda** (Goebbels, radio, rallies) — and the **Nuremberg Laws**, stripping citizenship!",
+     "who": "scroll"
+    },
+    {
+     "id": "outro",
+     "start": 781.025,
+     "end": 785.463,
+     "cap": "**Ms Patel:** Brilliant work! Head to **Practise** for the Quick check and Hitler's Rise to Power drills.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 785.763,
+     "end": 796.621,
+     "cap": "**Quill:** Wait! My fixed board: peak **37.3%**, **appointed** 30 Jan 1933, and all seven **1933–34** steps in order!",
+     "who": "quill"
+    },
+    {
+     "id": "sting2",
+     "start": 796.921,
+     "end": 803.471,
+     "cap": "**Tick:** Spotless dates, Quill — stamped **Fact-Checked**! Though Scroll says Otto Wels's speech still needs a provenance label.",
+     "who": "tick"
+    }
+   ]
+  }
+ ],
+ "total": 804.671
+}

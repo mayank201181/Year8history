@@ -1,0 +1,615 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "How Did Monarchs Gain and Keep Power?",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 70.249,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.04,
+     "cap": "Room H2, Raffles Quay Academy, Singapore. Term 1 big-picture revision.",
+     "who": "narr"
+    },
+    {
+     "id": "machine",
+     "start": 6.34,
+     "end": 15.428,
+     "cap": "**Quill:** Behold my **One-Ticket Crown Machine**! Press one button — a sword, royal blood, or claiming God picked you — and rule twenty years!",
+     "who": "quill"
+    },
+    {
+     "id": "sword",
+     "start": 15.728,
+     "end": 24.325,
+     "cap": "**Arjun:** Wrong, Quill! William won **Hastings in 1066** by the sword, yet still rushed to be crowned and fought years of revolts.",
+     "who": "arjun"
+    },
+    {
+     "id": "blood",
+     "start": 24.625,
+     "end": 33.735,
+     "cap": "**Tick:** Blood alone fails too! **Edgar Ætheling** had royal blood in **1066** with zero army — and in **1199**, **John** beat his nephew **Arthur**!",
+     "who": "tick"
+    },
+    {
+     "id": "god",
+     "start": 34.035,
+     "end": 45.619,
+     "cap": "**Scroll:** Even sacred kings faced limits: barons forced John into **Magna Carta (1215)**, and taxpayers made **Henry VIII** drop a tax in **1525**!",
+     "who": "scroll"
+    },
+    {
+     "id": "patel",
+     "start": 45.919,
+     "end": 53.876,
+     "cap": "**Ms Patel:** Welcome to our big enquiry: **Under what circumstances did kings rise to power?** — comparing **William I**, **John**, and **Henry VIII**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "roadmap",
+     "start": 54.176,
+     "end": 63.093,
+     "cap": "**Arjun:** Legitimacy, six tools of control, limits on power, three kings, monarchy across Asia, and your enquiry essay — let us go!",
+     "who": "arjun"
+    },
+    {
+     "id": "title",
+     "start": 63.393,
+     "end": 68.449,
+     "cap": "**ARCHIVE FEVER** — Episode 5: How Did Monarchs Gain and Keep Power?",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "legitimacy",
+   "title": "Claims to the throne",
+   "short": "Legitimacy",
+   "card": true,
+   "start": 70.249,
+   "end": 163.007,
+   "lines": [
+    {
+     "id": "def",
+     "start": 72.049,
+     "end": 79.217,
+     "cap": "**Ms Patel:** Every king needed **legitimacy** — being accepted as the rightful ruler — plus **power**, the force and money to make people obey.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "why",
+     "start": 79.517,
+     "end": 88.093,
+     "cap": "**Arjun:** With no police force or standing army, legitimacy turned obedience into duty — far cheaper and safer than endless fighting!",
+     "who": "arjun"
+    },
+    {
+     "id": "five",
+     "start": 88.393,
+     "end": 99.039,
+     "cap": "**Scroll:** Five sources of legitimacy: **Born, Chosen, Conquered, Crowned — by God's will**! Blood, being chosen, conquest, Church coronation, and Divine Right.",
+     "who": "scroll"
+    },
+    {
+     "id": "primo",
+     "start": 99.339,
+     "end": 109.749,
+     "cap": "**Tick:** **Primogeniture** meant the eldest son inherited — yet rules were flexible! In January **1066**, the **Witan** — the Anglo-Saxon council — chose **Harold Godwinson**.",
+     "who": "tick"
+    },
+    {
+     "id": "john",
+     "start": 110.049,
+     "end": 121.719,
+     "cap": "**Arjun:** In **1199**, strict primogeniture pointed to John's nephew **Arthur of Brittany**, backed by **Philip II** of France — yet John was an adult on the spot, and accepted!",
+     "who": "arjun"
+    },
+    {
+     "id": "stack",
+     "start": 122.019,
+     "end": 141.773,
+     "cap": "**Scroll:** Kings stacked claims against the **usurper** label — an unlawful taker. William claimed Edward's promise, Harold's **1064** oath, papal backing, won **Hastings**, and was crowned on **Christmas Day 1066** in **Westminster Abbey** by Archbishop **Ealdred**, after submission at **Berkhamsted**!",
+     "who": "scroll"
+    },
+    {
+     "id": "divine",
+     "start": 142.073,
+     "end": 151.567,
+     "cap": "**Ms Patel:** Myth check: the **Divine Right of Kings** — answering to God alone — was an **idea**, not a medieval law, set out around **1600** by **James VI and I**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "anoint",
+     "start": 151.867,
+     "end": 162.107,
+     "cap": "**Tick:** Yet **anointing** with holy oil to mark a king sacred endured: **King Charles III** received that same Westminster Abbey ceremony on **6 May 2023**!",
+     "who": "tick"
+    }
+   ]
+  },
+  {
+   "id": "tools",
+   "title": "Six pillars of royal control",
+   "short": "Tools of control",
+   "card": true,
+   "start": 163.007,
+   "end": 258.217,
+   "lines": [
+    {
+     "id": "temple",
+     "start": 164.807,
+     "end": 174.129,
+     "cap": "**Ms Patel:** Picture royal power as a temple on six pillars over legitimacy: **Can Lords Lose The Crown, Please?** — Castles, Land, Law, Taxes, Church, Propaganda!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "force",
+     "start": 174.429,
+     "end": 186.867,
+     "cap": "**Quill:** Pillar one: **armies and castles**! William built motte-and-bailey castles and the **Tower of London**, John hired mercenaries, and Henry VIII built a navy and coastal forts.",
+     "who": "quill"
+    },
+    {
+     "id": "lawtax",
+     "start": 187.167,
+     "end": 198.9,
+     "cap": "**Tick:** Pillars three and four: **law** and **taxes**! William kept shire courts, added Forest laws, and ordered the **Domesday survey** at Christmas **1085** — carried out in **1086** — for the geld tax.",
+     "who": "tick"
+    },
+    {
+     "id": "patronage",
+     "start": 199.2,
+     "end": 207.157,
+     "cap": "**Ms Patel:** Pillar two was the glue: **patronage** — rewarding loyal supporters with land, offices, and favours so their wealth depended on the king surviving.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "pat_ex",
+     "start": 207.457,
+     "end": 218.487,
+     "cap": "**Arjun:** William granted English estates to Norman barons for knight service; after **1536**, Henry VIII sold monastery lands so landowners backed the Reformation!",
+     "who": "arjun"
+    },
+    {
+     "id": "backfire",
+     "start": 218.787,
+     "end": 231.032,
+     "cap": "**Scroll:** John let tools backfire: he charged record **scutage** and fines, sold justice, and took land and hostages from distrusted barons — sparking revolt by **1215**!",
+     "who": "scroll"
+    },
+    {
+     "id": "church",
+     "start": 231.332,
+     "end": 242.809,
+     "cap": "**Ms Patel:** Pillar five: **the Church**! William installed Archbishop **Lanfranc**, John submitted to the Pope in **1213**, and Henry VIII passed the **Act of Supremacy** and **Treason Act** in **1534**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "prop",
+     "start": 243.109,
+     "end": 257.317,
+     "cap": "**Quill:** Pillar six: **propaganda** — images and ceremonies shaping belief! William's **Great Seal**, the **Bayeux Tapestry**, Domesday listing land 'in the time of King Edward', and **Holbein's** Henry VIII portraits!",
+     "who": "quill"
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Limits on royal power",
+   "short": "Limits on power",
+   "card": true,
+   "start": 258.217,
+   "end": 361.151,
+   "lines": [
+    {
+     "id": "bargain",
+     "start": 260.017,
+     "end": 268.508,
+     "cap": "**Ms Patel:** No monarch had total power. Kingship was a **bargain** — loyalty for protection and justice — checked by five limits: **Big Popes Rarely Make Peace**!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "barons",
+     "start": 268.808,
+     "end": 281.203,
+     "cap": "**Tick:** **Barons, Popes, Rebellions, Magna Carta, Parliament**! William faced his earls in **1075**, and after John lost **Normandy (1204)** and **Bouvines (1214)**, united barons cornered him!",
+     "who": "tick"
+    },
+    {
+     "id": "pope",
+     "start": 281.503,
+     "end": 293.577,
+     "cap": "**Scroll:** Pope **Innocent III** imposed an **interdict** — banning most church services (**1208–14**) — and **excommunicated** John in **1209**, expelling him from the Church.",
+     "who": "scroll"
+    },
+    {
+     "id": "excomm",
+     "start": 293.877,
+     "end": 303.499,
+     "cap": "**Arjun:** Watch the myth! Excommunication did **not** cost John his throne — he remained king! Barons in **1215**, not the Pope, forced written limits.",
+     "who": "arjun"
+    },
+    {
+     "id": "revolt",
+     "start": 303.799,
+     "end": 319.884,
+     "cap": "**Ms Patel:** **Rebellion** tested strong kings. William answered northern revolts with the **Harrying of the North (1069–70)**, where many thousands died, mostly from famine; Henry VIII faced around **30,000** protesters in **1536**'s **Pilgrimage of Grace**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "magna",
+     "start": 320.184,
+     "end": 334.307,
+     "cap": "**Scroll:** On **15 June 1215** at **Runnymede**, Magna Carta clause 39 promised: “No free man shall be seized or imprisoned … except by the lawful judgement of his equals or by the law of the land.”",
+     "who": "scroll"
+    },
+    {
+     "id": "amicable",
+     "start": 334.607,
+     "end": 347.172,
+     "cap": "**Arjun:** Did Henry VIII never back down? False! In **1525**, he demanded the **Amicable Grant** without **Parliament** — the assembly of Lords and Commons — and refusal forced him to abandon it!",
+     "who": "arjun"
+    },
+    {
+     "id": "parl",
+     "start": 347.472,
+     "end": 360.251,
+     "cap": "**Ms Patel:** So Henry broke with Rome **through** Parliament: the **1534 Act of Supremacy** and Treason Act, executing **Sir Thomas More (1535)**, boosted Henry short-term while making Parliament essential long-term!",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "compare",
+   "title": "Comparing three kings' rise",
+   "short": "Three kings",
+   "card": true,
+   "start": 361.151,
+   "end": 451.773,
+   "lines": [
+    {
+     "id": "enquiry",
+     "start": 362.951,
+     "end": 368.775,
+     "cap": "**Ms Patel:** Compare all three kings on day one to answer: **Under what circumstances did kings rise to power?**",
+     "who": "ms_patel"
+    },
+    {
+     "id": "william",
+     "start": 369.075,
+     "end": 387.016,
+     "cap": "**Quill:** **William I (1066)**: crisis plus conquest! Weak blood link via great-aunt Emma, victory at **Hastings (14 October 1066)**, papal banner, and multi-stage luck — wind, **Hardrada**, Harold killed — giving **low** security!",
+     "who": "quill"
+    },
+    {
+     "id": "john",
+     "start": 387.316,
+     "end": 405.897,
+     "cap": "**Scroll:** **John (1199)**: disputed inheritance! **Richard I** died without a son; backed by **Eleanor of Aquitaine**, **William Marshal**, and Archbishop **Hubert Walter** (crowned **27 May 1199**), John stayed **shaky** until his rival disappeared in **1203**.",
+     "who": "scroll"
+    },
+    {
+     "id": "henry",
+     "start": 406.197,
+     "end": 421.323,
+     "cap": "**Arjun:** **Henry VIII (April 1509)**: peaceful inheritance aged **17**, rich treasury, **high** security — built on **Henry VII** winning **Bosworth (22 August 1485)** and marrying **Elizabeth of York**!",
+     "who": "arjun"
+    },
+    {
+     "id": "arthurs",
+     "start": 421.623,
+     "end": 433.548,
+     "cap": "**Tick:** Never mix up the **two Arthurs**! **Arthur of Brittany** was John's 12-year-old rival who vanished in **1203**; **Prince Arthur** was Henry VIII's brother who died in **1502**, making Henry heir!",
+     "who": "tick"
+    },
+    {
+     "id": "table",
+     "start": 433.848,
+     "end": 443.384,
+     "cap": "**Ms Patel:** Notice **continuity** and **change**: all three claimed blood or a promise, were anointed, and had force behind them — yet only William won his own battle and papal banner!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "pattern",
+     "start": 443.684,
+     "end": 450.873,
+     "cap": "**Arjun:** The key pattern: **the weaker the claim, the more force, luck, and allies that a king needed** — and the shakier his start!",
+     "who": "arjun"
+    }
+   ]
+  },
+  {
+   "id": "global",
+   "title": "Monarchy beyond England",
+   "short": "Beyond England",
+   "card": true,
+   "start": 451.773,
+   "end": 556.455,
+   "lines": [
+    {
+     "id": "world",
+     "start": 453.573,
+     "end": 462.533,
+     "cap": "**Ms Patel:** English monarchy was not unique! Across China, the Malay world, and Mughal India, rulers used the same three blocks: **sacred approval**, **lineage**, and **force**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "mandate",
+     "start": 462.833,
+     "end": 477.809,
+     "cap": "**Tick:** In **China**, the **Zhou** overthrew the Shang around **1046 BC** claiming the **Mandate of Heaven** — Heaven rewards a virtuous ruler and removes a cruel one through floods, famine, and revolt, driving a **dynastic cycle** until **1912**!",
+     "who": "tick"
+    },
+    {
+     "id": "diff",
+     "start": 478.109,
+     "end": 489.821,
+     "cap": "**Arjun:** Compared with England: both claimed a higher power, yet the Mandate was openly **conditional** — a successful rebel could be legitimate, while English anointed kings were sacred for life!",
+     "who": "arjun"
+    },
+    {
+     "id": "singapura",
+     "start": 490.121,
+     "end": 505.759,
+     "cap": "**Quill:** In the **Sejarah Melayu** (Malay Annals, early **1600s**), prince **Sang Nila Utama** sails from Palembang to **Temasek**, throws his crown into a storm, sees a lion, and names it **Singapura** — lion city!",
+     "who": "quill"
+    },
+    {
+     "id": "legend",
+     "start": 506.059,
+     "end": 524.299,
+     "cap": "**Scroll:** Check the provenance: that is a **legend, not fact** — lions never lived in Singapore and **1299** is unconfirmed. Yet it reveals Malay claims to sacred lineage from **Alexander the Great**, while **Fort Canning** proves Temasek was a busy **1300s** port!",
+     "who": "scroll"
+    },
+    {
+     "id": "malacca",
+     "start": 524.599,
+     "end": 537.356,
+     "cap": "**Ms Patel:** Around **1400**, **Parameswara** founded the **Malacca Sultanate** — a Muslim state combining **daulat** (sacred sovereignty), Islam, trade wealth, and Ming recognition, until **Portugal** captured it in **1511**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "akbar",
+     "start": 537.656,
+     "end": 555.555,
+     "cap": "**Scroll:** Mughal emperor **Akbar** ruled from **1556** aged **13** after **Panipat**, allied with Hindu **Rajputs**, ended the **jizya** tax (**1564**), backed **sulh-i kul** (peace with all), while **Abu'l-Fazl** called royalty “a light emanating from God”.",
+     "who": "scroll"
+    }
+   ]
+  },
+  {
+   "id": "essay",
+   "title": "Writing the enquiry essay",
+   "short": "Enquiry essay",
+   "card": true,
+   "start": 556.455,
+   "end": 625.785,
+   "lines": [
+    {
+     "id": "openings",
+     "start": 558.255,
+     "end": 567.641,
+     "cap": "**Arjun:** For **Under what circumstances did kings rise to power?**, skip William's life story! Answer immediately and plan **by factors, not by kings**!",
+     "who": "arjun"
+    },
+    {
+     "id": "factors",
+     "start": 567.941,
+     "end": 575.685,
+     "cap": "**Ms Patel:** Build **four factor paragraphs**: **Inheritance**, **Force**, **Crisis and luck**, and **Church support** — using evidence from **at least two kings** in each!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "peel",
+     "start": 575.985,
+     "end": 586.801,
+     "cap": "**Scroll:** Write every paragraph in **PEEL**: **Point**, **Evidence** from our kings, **Explain** how it won the throne, and **Link** back to the question — and to another factor!",
+     "who": "scroll"
+    },
+    {
+     "id": "links",
+     "start": 587.101,
+     "end": 597.96,
+     "cap": "**Tick:** Top essays **link factors**: the **1066** crisis opened the door and force walked through it — while **Bosworth (1485)** created Henry VIII's peaceful inheritance!",
+     "who": "tick"
+    },
+    {
+     "id": "judge",
+     "start": 598.26,
+     "end": 609.78,
+     "cap": "**Ms Patel:** Finish with a **substantiated judgement** — never 'all factors were important'! Pick the biggest factor, prove it with a **criterion** like day-one security, and answer the strongest **counter-argument**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "church_ex",
+     "start": 610.08,
+     "end": 624.885,
+     "cap": "**Arjun:** Test 'Was the Church the key?': all three were anointed, yet **John** stayed king while excommunicated and **Henry VIII** broke with Rome in **1534** — so the Church **confirmed** legitimacy rather than creating it alone!",
+     "who": "arjun"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 625.785,
+   "end": 696.036,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 627.585,
+     "end": 631.148,
+     "cap": "**Ms Patel:** Before the bell — **three memory hooks** and **six classic exam traps**!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 631.448,
+     "end": 639.853,
+     "cap": "**Arjun:** **Born, Chosen, Conquered, Crowned — by God's will**; **Can Lords Lose The Crown, Please?**; and **Big Popes Rarely Make Peace**!",
+     "who": "arjun"
+    },
+    {
+     "id": "t1",
+     "start": 640.153,
+     "end": 648.111,
+     "cap": "**Quill:** Trap 1: writing three mini-stories or narrating William at Pevensey instead of comparing **factor by factor** with **PEEL**!",
+     "who": "quill"
+    },
+    {
+     "id": "t2",
+     "start": 648.411,
+     "end": 657.456,
+     "cap": "**Scroll:** Trap 2: saying 'the Church mattered' with no evidence — cite the **papal banner**, **Hubert Walter**, or the **1534 Act of Supremacy**!",
+     "who": "scroll"
+    },
+    {
+     "id": "t3",
+     "start": 657.756,
+     "end": 663.943,
+     "cap": "**Ms Patel:** Trap 3: concluding 'all factors were important' — give a **substantiated judgement** with a clear **criterion**!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "t4",
+     "start": 664.243,
+     "end": 672.221,
+     "cap": "**Tick:** Trap 4: confusing **Arthur of Brittany** (John's nephew, **1203**) with **Prince Arthur** (Henry VIII's brother, **1502**)!",
+     "who": "tick"
+    },
+    {
+     "id": "t5",
+     "start": 672.521,
+     "end": 683.572,
+     "cap": "**Arjun:** Trap 5: treating **Sang Nila Utama** (**1299**) as fact — or claiming Henry VIII never backed down, forgetting the **1525 Amicable Grant**!",
+     "who": "arjun"
+    },
+    {
+     "id": "t6",
+     "start": 683.872,
+     "end": 695.136,
+     "cap": "**Tick:** Trap 6: date slips — **Magna Carta 1215** (not 1216), **Act of Supremacy 1534** (not 1536), **Bosworth 1485** (not 1509)!",
+     "who": "tick"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 696.036,
+   "end": 808.952,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 697.836,
+     "end": 702.871,
+     "cap": "**Arjun:** Five quick-fire questions! Say each answer out loud before the ring finishes.",
+     "who": "arjun"
+    },
+    {
+     "id": "q1",
+     "start": 703.171,
+     "end": 708.056,
+     "cap": "**Ms Patel:** Question 1: What is **legitimacy**, and what is the custom that the eldest son inherits?",
+     "who": "ms_patel"
+    },
+    {
+     "id": "a1",
+     "start": 712.356,
+     "end": 717.583,
+     "cap": "**Ms Patel:** **Legitimacy** is being accepted as the rightful ruler, and the custom is **primogeniture**!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "q2",
+     "start": 717.883,
+     "end": 723.6,
+     "cap": "**Scroll:** Question 2: Define **patronage**, and give the year the **Domesday survey** was carried out!",
+     "who": "scroll"
+    },
+    {
+     "id": "a2",
+     "start": 727.9,
+     "end": 735.175,
+     "cap": "**Scroll:** Rewarding loyal followers with land, offices, and favours — and Domesday was carried out in **1086**!",
+     "who": "scroll"
+    },
+    {
+     "id": "q3",
+     "start": 735.475,
+     "end": 741.747,
+     "cap": "**Tick:** Question 3: Give the year of **Magna Carta** and the **1525** tax Henry VIII had to drop!",
+     "who": "tick"
+    },
+    {
+     "id": "a3",
+     "start": 746.047,
+     "end": 751.7,
+     "cap": "**Tick:** **1215** for Magna Carta at Runnymede, and the **Amicable Grant** in **1525**!",
+     "who": "tick"
+    },
+    {
+     "id": "q4",
+     "start": 752.0,
+     "end": 757.653,
+     "cap": "**Arjun:** Question 4: How did China's **Mandate of Heaven** differ from English anointed kingship?",
+     "who": "arjun"
+    },
+    {
+     "id": "a4",
+     "start": 761.953,
+     "end": 770.721,
+     "cap": "**Arjun:** The Mandate was **conditional** — a bad ruler could lose it and a rebel become legitimate, while English anointed kings were sacred for life!",
+     "who": "arjun"
+    },
+    {
+     "id": "q5",
+     "start": 771.021,
+     "end": 776.44,
+     "cap": "**Quill:** Question 5: What does **PEEL** stand for, and what makes a **substantiated judgement**?",
+     "who": "quill"
+    },
+    {
+     "id": "a5",
+     "start": 780.74,
+     "end": 786.287,
+     "cap": "**Ms Patel:** **Point, Evidence, Explain, Link** — plus naming the key factor with evidence and a clear **criterion**!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "outro",
+     "start": 786.587,
+     "end": 790.683,
+     "cap": "**Ms Patel:** Brilliant work! Now head to **Practise** for the Quick check and comparative drills.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 790.983,
+     "end": 800.22,
+     "cap": "**Quill:** Wait! Behold my upgraded **Five-Ticket, Six-Pillar Royal Blueprint** — with a Magna Carta check and a giant 'Two Arthurs' warning sticker!",
+     "who": "quill"
+    },
+    {
+     "id": "sting2",
+     "start": 800.52,
+     "end": 807.752,
+     "cap": "**Scroll:** Stamped **ROYAL STANDARD!** with my wax seal — though Tick is still checking you wrote **1485** on Bosworth.",
+     "who": "scroll"
+    }
+   ]
+  }
+ ],
+ "total": 808.952
+}

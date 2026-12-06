@@ -1,0 +1,629 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Historian's Toolkit",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 62.932,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.296,
+     "cap": "Room H2, Raffles Quay Academy, Singapore. Ten minutes before Year 8 History.",
+     "who": "narr"
+    },
+    {
+     "id": "poster",
+     "start": 6.596,
+     "end": 17.199,
+     "cap": "**Quill:** Behold my History poster! A **1066 Norman knight** checking his wristwatch, **1900** in the 20th century, and Marie Antoinette's cake quote!",
+     "who": "quill"
+    },
+    {
+     "id": "anach",
+     "start": 17.499,
+     "end": 25.179,
+     "cap": "**Arjun:** Three disasters, Quill! A wristwatch in 1066 is an **anachronism** — something in the wrong time period!",
+     "who": "arjun"
+    },
+    {
+     "id": "tick",
+     "start": 25.479,
+     "end": 31.857,
+     "cap": "**Tick:** My springs are rattling! **1900** closes the **19th century**, because there was **no year 0**!",
+     "who": "tick"
+    },
+    {
+     "id": "scroll",
+     "start": 32.157,
+     "end": 38.429,
+     "cap": "**Scroll:** And no reliable source proves Marie Antoinette said 'Let them eat cake'! Check your **provenance**!",
+     "who": "scroll"
+    },
+    {
+     "id": "patel",
+     "start": 38.729,
+     "end": 47.561,
+     "cap": "**Ms Patel:** Every topic this year — 1066, Magna Carta, Henry VIII, France, suffragettes, Hitler, Mao, and Singapore — uses **The Historian's Toolkit**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "roadmap",
+     "start": 47.861,
+     "end": 56.651,
+     "cap": "**Arjun:** Chronology, sources, usefulness, interpretations, causes, and significance — learn these tools once and every topic gets easier.",
+     "who": "arjun"
+    },
+    {
+     "id": "title",
+     "start": 56.951,
+     "end": 61.132,
+     "cap": "**ARCHIVE FEVER** — Episode 1: The Historian's Toolkit.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "chronology",
+   "title": "Chronology, centuries & periods",
+   "short": "Chronology",
+   "card": true,
+   "start": 62.932,
+   "end": 175.273,
+   "lines": [
+    {
+     "id": "def",
+     "start": 64.732,
+     "end": 71.047,
+     "cap": "**Tick:** **Chronology** puts events in order and shows how far apart they are — cause always comes before effect!",
+     "who": "tick"
+    },
+    {
+     "id": "bcad",
+     "start": 71.347,
+     "end": 85.555,
+     "cap": "**Ms Patel:** **BC** (Before Christ) counts backwards; **AD** (Anno Domini, 'in the year of the Lord') counts forwards. **BCE** and **CE** (Before the Common Era, Common Era) match them — so Caesar's raid in **55 BC** came before **54 BC**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "cent",
+     "start": 85.855,
+     "end": 99.743,
+     "cap": "**Tick:** For most years, **add one to the hundreds**! **1066** is the **11th century**, the **1600s** sit in the **17th**, and **1789** is the **18th**. The **1920s** means 1920–1929.",
+     "who": "tick"
+    },
+    {
+     "id": "zero",
+     "start": 100.043,
+     "end": 114.741,
+     "cap": "**Arjun:** Watch the trap: there was **no year 0**, so the 1st century ran **1–100**. Years ending **00** close the old century — **1900** ends the **19th**, and the 20th ran **1901–2000**!",
+     "who": "arjun"
+    },
+    {
+     "id": "order",
+     "start": 115.041,
+     "end": 131.041,
+     "cap": "**Ms Patel:** Order five course milestones: Hastings (**1066**, 11th), Magna Carta (**1215**, 13th), Act of Supremacy (**1534**, 16th), the Bastille (**1789**, 18th), and Singapore independence (**1965**, 20th).",
+     "who": "ms_patel"
+    },
+    {
+     "id": "gap",
+     "start": 131.341,
+     "end": 144.184,
+     "cap": "**Arjun:** Gap check: subtract the smaller AD date from the larger — **1215 − 1066 = 149 years** after Hastings! Both sit in the **medieval** period.",
+     "who": "arjun"
+    },
+    {
+     "id": "periods",
+     "start": 144.484,
+     "end": 165.497,
+     "cap": "**Scroll:** Rough European **periods**: **Ancient** (to c. AD 500), **Medieval** (c. 500–1500), **Early modern** (c. 1500–1750), **Modern** (1750 onwards). Singapore marks **Temasek** (14th century), **1819**, **1942–45**, and **1965**.",
+     "who": "scroll"
+    },
+    {
+     "id": "anach",
+     "start": 165.797,
+     "end": 174.373,
+     "cap": "**Quill:** And spotting an **anachronism** — a Norman knight with a gun, or Henry VIII checking a wristwatch — catches a fake source fast!",
+     "who": "quill"
+    }
+   ]
+  },
+  {
+   "id": "sources",
+   "title": "Primary sources, inference & NOP",
+   "short": "Sources & NOP",
+   "card": true,
+   "start": 175.273,
+   "end": 259.071,
+   "lines": [
+    {
+     "id": "def",
+     "start": 177.073,
+     "end": 184.519,
+     "cap": "**Scroll:** A **source** is anything left from the past: a chronicle, law, letter, poster, photo, coin, building, or speech.",
+     "who": "scroll"
+    },
+    {
+     "id": "prisec",
+     "start": 184.819,
+     "end": 196.936,
+     "cap": "**Ms Patel:** A **primary source** comes from the time — like the **Bayeux Tapestry**, stitched 10–15 years after 1066, probably for Bishop Odo. A **secondary source** comes later, like a **2015 textbook**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "trap",
+     "start": 197.236,
+     "end": 206.004,
+     "cap": "**Arjun:** Myth alert! **Primary does not mean true**. The Bayeux Tapestry shows the Norman side, while a textbook compares many sources for balance.",
+     "who": "arjun"
+    },
+    {
+     "id": "infer",
+     "start": 206.304,
+     "end": 212.085,
+     "cap": "**Ms Patel:** **Inference** means reading between the lines — working out what a source suggests beyond its direct words.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "quote",
+     "start": 212.385,
+     "end": 229.601,
+     "cap": "**Scroll:** The **Anglo-Saxon Chronicle (1085)** on William I's Domesday survey: “…nor indeed (it is a shame to relate, but it seemed no shame to him to do) one ox nor one cow nor one pig which was there left out, and not put down in his record.”",
+     "who": "scroll"
+    },
+    {
+     "id": "model",
+     "start": 229.901,
+     "end": 239.224,
+     "cap": "**Arjun:** Frame it: **This suggests… because it says…** Tight control because not even 'one pig' was left out; English resentment because it is 'a shame to relate'.",
+     "who": "arjun"
+    },
+    {
+     "id": "nop",
+     "start": 239.524,
+     "end": 250.639,
+     "cap": "**Scroll:** **Content** is what it says; **provenance** is where it came from. Test provenance with **NOP**: **Nature** (what kind), **Origin** (who, when, where), and **Purpose** (why, for whom).",
+     "who": "scroll"
+    },
+    {
+     "id": "corrob",
+     "start": 250.939,
+     "end": 258.171,
+     "cap": "**Ms Patel:** **Corroboration** means cross-referencing sources. If a Norman and an English chronicle agree, the claim is far more trustworthy!",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "utility",
+   "title": "Usefulness vs reliability",
+   "short": "Utility",
+   "card": true,
+   "start": 259.071,
+   "end": 340.008,
+   "lines": [
+    {
+     "id": "poster",
+     "start": 260.871,
+     "end": 269.084,
+     "cap": "**Ms Patel:** Look at this **1932 Nazi election poster** from the Great Depression: tired, poor-looking Germans beneath **“Our last hope: Hitler”**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "wrong",
+     "start": 269.384,
+     "end": 274.995,
+     "cap": "**Quill:** Nazi **propaganda**! Pure **bias**! Bin it immediately — it's completely useless!",
+     "who": "quill"
+    },
+    {
+     "id": "dist",
+     "start": 275.295,
+     "end": 284.617,
+     "cap": "**Arjun:** Stop! **Reliability** asks if we can trust it; **utility** asks how useful it is for a **particular** enquiry. Always ask: **useful FOR what?**",
+     "who": "arjun"
+    },
+    {
+     "id": "vocab",
+     "start": 284.917,
+     "end": 295.477,
+     "cap": "**Ms Patel:** **Bias** is one-sided, **exaggeration** stretches facts, and **propaganda** aims to persuade. Unreliable about Hitler — yet **very useful** for Nazi methods and who they targeted!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "three",
+     "start": 295.777,
+     "end": 311.095,
+     "cap": "**Scroll:** Judge utility with **Content** + **Provenance (NOP)** + **Own knowledge**: by 1932 about **six million** Germans were unemployed, and the Nazis won about **37%** in July 1932.",
+     "who": "scroll"
+    },
+    {
+     "id": "limit",
+     "start": 311.395,
+     "end": 323.747,
+     "cap": "**Arjun:** Add a limitation and **judgement**: it cannot prove voters believed it, and leaves out weak Weimar governments or fear of communism — great for Nazi methods, only partly useful alone.",
+     "who": "arjun"
+    },
+    {
+     "id": "table",
+     "start": 324.047,
+     "end": 339.108,
+     "cap": "**Ms Patel:** Same for **Holbein's** flattering Henry VIII portraits, **suffragette papers**, and **Churchill's memoirs** on 1942 Singapore. And watch myths: a line like 'Let them eat cake' appeared in **Rousseau's Confessions** while Marie Antoinette was still a child!",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "interpret",
+   "title": "Why historians disagree",
+   "short": "Interpretations",
+   "card": true,
+   "start": 340.008,
+   "end": 428.305,
+   "lines": [
+    {
+     "id": "def",
+     "start": 341.808,
+     "end": 352.197,
+     "cap": "**Scroll:** A **source** comes from the past. An **interpretation** is a later account built from sources — a book, documentary, museum display, film, or statue.",
+     "who": "scroll"
+    },
+    {
+     "id": "john1",
+     "start": 352.497,
+     "end": 367.004,
+     "cap": "**Quill:** Take **King John** (1199–1216)! St Albans monk **Matthew Paris** wrote in the mid-1200s: “Foul as it is, Hell itself is made fouler by the presence of John.” Pure villain!",
+     "who": "quill"
+    },
+    {
+     "id": "john2",
+     "start": 367.304,
+     "end": 377.928,
+     "cap": "**Arjun:** Yet **W. L. Warren** (1961) read royal government records and saw a **hard-working, capable administrator** with serious flaws. Why the clash?",
+     "who": "arjun"
+    },
+    {
+     "id": "why",
+     "start": 378.228,
+     "end": 385.759,
+     "cap": "**Ms Patel:** Four reasons interpretations differ: **evidence available**, **focus**, **when written** (context), and the author's **values and purpose**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "model",
+     "start": 386.059,
+     "end": 399.349,
+     "cap": "**Scroll:** Paris wrote after John's Church quarrel and **1208 Interdict**, using rumours to teach a moral lesson. Modern historians read royal records for balance — disagreement does not mean lying!",
+     "who": "scroll"
+    },
+    {
+     "id": "other",
+     "start": 399.649,
+     "end": 419.105,
+     "cap": "**Arjun:** Spot debates all year: Hitler's mass votes versus the 1933 deal; French Revolution class versus ideas; suffragette militancy; and **Singapore's 2019 Bicentennial** placing **1819** inside a **700-year** story from **Temasek (1299)**.",
+     "who": "arjun"
+    },
+    {
+     "id": "eval",
+     "start": 419.405,
+     "end": 427.405,
+     "cap": "**Ms Patel:** To evaluate an interpretation: spot its claim, test evidence **for and against**, check how it was made, and judge **how far** it convinces.",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "causation",
+   "title": "Causation & consequence",
+   "short": "Causation",
+   "card": true,
+   "start": 428.305,
+   "end": 530.961,
+   "lines": [
+    {
+     "id": "fire",
+     "start": 430.105,
+     "end": 437.529,
+     "cap": "**Ms Patel:** Big events act like a fire: **long-term** causes are the fuel, **short-term** pressures are the heat, and the **trigger** is the final spark!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "hitler",
+     "start": 437.829,
+     "end": 455.92,
+     "cap": "**Tick:** **Hitler as Chancellor (30 Jan 1933)**! Long-term (1919–23): **Versailles**, weak coalitions, hyperinflation. Short-term (1929–32): **Wall Street Crash**, about 6 million unemployed, propaganda, SA violence. Trigger: **von Papen** persuading **Hindenburg**!",
+     "who": "tick"
+    },
+    {
+     "id": "link",
+     "start": 456.22,
+     "end": 465.841,
+     "cap": "**Arjun:** **Link** causes, don't just list them! Crash caused unemployment, **which boosted** Nazi promises, **which won** seats, **which led** advisers to back Hitler.",
+     "who": "arjun"
+    },
+    {
+     "id": "rank",
+     "start": 466.141,
+     "end": 476.915,
+     "cap": "**Ms Patel:** Rank causes by testing: was it **necessary**, did it **shape other causes**, or hit the **decisive moment**? In 1928, pre-Crash, Nazis won only **2.6%**!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "cats",
+     "start": 477.215,
+     "end": 491.039,
+     "cap": "**Quill:** Sort categories with **Please Eat Some Ripe Mangoes Indoors**: **Political, Economic, Social, Religious, Military, Individuals** — just like Henry VIII's **1534** Break with Rome!",
+     "who": "quill"
+    },
+    {
+     "id": "france",
+     "start": 491.339,
+     "end": 504.8,
+     "cap": "**Tick:** **France 1789**: long-term unfair **estate system**; short-term royal **debt** and **1788** bad harvest; trigger — May 1789 **Estates-General** and **14 July** storming of the **Bastille**!",
+     "who": "tick"
+    },
+    {
+     "id": "conseq",
+     "start": 505.1,
+     "end": 516.983,
+     "cap": "**Scroll:** **Consequences** can be **intended** or **unintended**, **short-term** or **long-term**. Magna Carta (1215) was annulled within weeks, yet inspired rights for centuries!",
+     "who": "scroll"
+    },
+    {
+     "id": "unint",
+     "start": 517.283,
+     "end": 530.061,
+     "cap": "**Ms Patel:** Tragically unintended: **Mao's Great Leap Forward (1958–62)** aimed to industrialise China fast, yet caused a famine where historians estimate **15 to 45 million** people died.",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "signif",
+   "title": "Significance, change & PEEL",
+   "short": "5 Rs & PEEL",
+   "card": true,
+   "start": 530.961,
+   "end": 630.588,
+   "lines": [
+    {
+     "id": "debate",
+     "start": 532.761,
+     "end": 543.001,
+     "cap": "**Arjun:** More **significant** for women's votes: **Emily Wilding Davison** at the **1913** Epsom Derby, or the **1918** Representation of the People Act?",
+     "who": "arjun"
+    },
+    {
+     "id": "crit",
+     "start": 543.301,
+     "end": 554.757,
+     "cap": "**Ms Patel:** Significance uses **criteria**, not just fame! Davison is famously remembered; the **1918 Act** resulted in change, giving about **8.4 million** women over 30 the vote!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "fivers",
+     "start": 555.057,
+     "end": 570.311,
+     "cap": "**Scroll:** **Christine Counsell's 5 Rs** on **Magna Carta (1215)**: **Remarkable**, **Remembered** (reissued 1216, 1217, 1225; 2015 anniversary), **Resonant**, **Resulting in change**, and **Revealing**.",
+     "who": "scroll"
+    },
+    {
+     "id": "res",
+     "start": 570.611,
+     "end": 584.328,
+     "cap": "**Ms Patel:** In **1948**, **Eleanor Roosevelt** hoped the Universal Declaration of Human Rights would become “the international Magna Carta of all men everywhere”. And significance shifts — it mattered more in the **1600s** than the 1220s!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "change",
+     "start": 584.628,
+     "end": 593.097,
+     "cap": "**Tick:** To describe **change**, check **rate**, **extent**, **nature** (progress or regress), and **turning points** — like the **Enabling Act** of March 1933.",
+     "who": "tick"
+    },
+    {
+     "id": "steps",
+     "start": 593.397,
+     "end": 609.568,
+     "cap": "**Arjun:** Women's votes came in two steps: **1918** over 30, then equal votes at 21 in **1928**. And check **continuity**: after France ended monarchy (1792), **Napoleon** became Emperor (1804)!",
+     "who": "arjun"
+    },
+    {
+     "id": "sgcont",
+     "start": 609.868,
+     "end": 618.785,
+     "cap": "**Ms Patel:** In Singapore, **9 August 1965** was a turning point for independence, while our parliament and English common law showed clear **continuity**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "peel",
+     "start": 619.085,
+     "end": 629.688,
+     "cap": "**Scroll:** Write with **PEEL**: **Point**, **Evidence**, **Explain** (where big marks live!), **Link** — and close with a **substantiated judgement**: 'Overall… because…'!",
+     "who": "scroll"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 630.588,
+   "end": 691.601,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 632.388,
+     "end": 636.057,
+     "cap": "**Ms Patel:** Before the bell — five memory hooks and six classic exam traps!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 636.357,
+     "end": 643.291,
+     "cap": "**Arjun:** **Hundreds plus one**; **NOP**; **Please Eat Some Ripe Mangoes Indoors**; the **5 Rs**; and **PEEL**!",
+     "who": "arjun"
+    },
+    {
+     "id": "t1",
+     "start": 643.591,
+     "end": 653.191,
+     "cap": "**Tick:** Trap 1: centuries off by one! **1066** is **11th**, the **1600s** are **17th**, and **1900** closes the **19th** — no year zero!",
+     "who": "tick"
+    },
+    {
+     "id": "t2",
+     "start": 653.491,
+     "end": 661.213,
+     "cap": "**Scroll:** Trap 2: assuming primary means reliable, or copying instead of **inferring** — use 'This suggests… because it says…'.",
+     "who": "scroll"
+    },
+    {
+     "id": "t3",
+     "start": 661.513,
+     "end": 670.175,
+     "cap": "**Arjun:** Trap 3: mixing up reliability and **utility**, or saying 'biased equals useless' — state what it **is** useful for with NOP!",
+     "who": "arjun"
+    },
+    {
+     "id": "t4",
+     "start": 670.475,
+     "end": 676.384,
+     "cap": "**Ms Patel:** Trap 4: listing causes without **linking** them, or calling the **trigger** most important without a criterion!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "t5",
+     "start": 676.684,
+     "end": 685.26,
+     "cap": "**Quill:** Trap 5: assuming disagreeing historians are lying, or thinking **significant** just means famous — use the **5 Rs**!",
+     "who": "quill"
+    },
+    {
+     "id": "t6",
+     "start": 685.56,
+     "end": 690.701,
+     "cap": "**Ms Patel:** Trap 6: forgetting **continuity** after change, or skipping an **Overall… because…** judgement!",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 691.601,
+   "end": 801.083,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 693.401,
+     "end": 698.436,
+     "cap": "**Arjun:** Five quick-fire questions! Say each answer out loud before the ring finishes.",
+     "who": "arjun"
+    },
+    {
+     "id": "q1",
+     "start": 698.736,
+     "end": 704.176,
+     "cap": "**Tick:** Question 1: Which century is **1650** in — and which century is **1900** in?",
+     "who": "tick"
+    },
+    {
+     "id": "a1",
+     "start": 708.476,
+     "end": 715.772,
+     "cap": "**Tick:** **17th century** for 1650 (the 1600s), and **19th century** for **1900** — no year 0!",
+     "who": "tick"
+    },
+    {
+     "id": "q2",
+     "start": 716.072,
+     "end": 719.933,
+     "cap": "**Scroll:** Question 2: What does **NOP** stand for in provenance?",
+     "who": "scroll"
+    },
+    {
+     "id": "a2",
+     "start": 724.233,
+     "end": 728.564,
+     "cap": "**Scroll:** **Nature, Origin, Purpose** — what kind, who and when, and why!",
+     "who": "scroll"
+    },
+    {
+     "id": "q3",
+     "start": 728.864,
+     "end": 736.352,
+     "cap": "**Arjun:** Question 3: Is that **biased** 1932 Nazi poster useless to a historian? Why or why not?",
+     "who": "arjun"
+    },
+    {
+     "id": "a3",
+     "start": 740.652,
+     "end": 746.156,
+     "cap": "**Ms Patel:** **No!** Unreliable about Hitler, yet **very useful** for Nazi propaganda methods and targets!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "q4",
+     "start": 746.456,
+     "end": 750.168,
+     "cap": "**Ms Patel:** Question 4: Name the three time types of cause — and define the **trigger**!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "a4",
+     "start": 754.468,
+     "end": 760.121,
+     "cap": "**Arjun:** **Long-term**, **short-term**, and **trigger** — the final spark setting off built-up conditions!",
+     "who": "arjun"
+    },
+    {
+     "id": "q5",
+     "start": 760.421,
+     "end": 765.712,
+     "cap": "**Quill:** Question 5: Name **three** of Counsell's **5 Rs**, and what **PEEL** stands for!",
+     "who": "quill"
+    },
+    {
+     "id": "a5",
+     "start": 770.012,
+     "end": 777.628,
+     "cap": "**Scroll:** Three of **Remarkable, Remembered, Resonant, Resulting in change, Revealing** — and **Point, Evidence, Explain, Link**!",
+     "who": "scroll"
+    },
+    {
+     "id": "outro",
+     "start": 777.928,
+     "end": 781.747,
+     "cap": "**Ms Patel:** Brilliant work! Now head to **Practise** for the Quick check and toolkit drills.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 782.047,
+     "end": 792.863,
+     "cap": "**Quill:** Wait! Behold my fixed poster: zero wristwatches on Norman knights, the 1600s labelled **17th century**, and a tiny **NOP** checklist!",
+     "who": "quill"
+    },
+    {
+     "id": "sting2",
+     "start": 793.163,
+     "end": 799.883,
+     "cap": "**Scroll:** Marvellous, Quill — stamped **Approved** with my royal wax seal! Though Tick is still double-checking your dates.",
+     "who": "scroll"
+    }
+   ]
+  }
+ ],
+ "total": 801.083
+}

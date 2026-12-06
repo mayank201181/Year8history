@@ -1,0 +1,629 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Votes for Women",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 71.508,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.317,
+     "cap": "Room H2, Raffles Quay Academy, Singapore. Five minutes before Year 8 History.",
+     "who": "narr"
+    },
+    {
+     "id": "banner",
+     "start": 6.617,
+     "end": 19.908,
+     "cap": "**Quill:** Behold my **Votes for Women** banner! Peaceful **Emmeline Pankhurst** leads the **1866** suffragettes, **1918** gives all women equal votes at 21, and only men opposed it!",
+     "who": "quill"
+    },
+    {
+     "id": "mix",
+     "start": 20.208,
+     "end": 29.893,
+     "cap": "**Arjun:** Three myths on one cloth! **Suffragists** were peaceful, **suffragettes** were militant — and Pankhurst started in **1903**, not **1866**!",
+     "who": "arjun"
+    },
+    {
+     "id": "dates",
+     "start": 30.193,
+     "end": 41.287,
+     "cap": "**Tick:** My springs are rattling! **1918** meant women **over 30** with property; equal votes at **21** came in **1928** — and **New Zealand** led in **1893**!",
+     "who": "tick"
+    },
+    {
+     "id": "opp",
+     "start": 41.587,
+     "end": 48.221,
+     "cap": "**Scroll:** And many **women** opposed votes too — from **Queen Victoria** to the **1908** Anti-Suffrage League!",
+     "who": "scroll"
+    },
+    {
+     "id": "patel",
+     "start": 48.521,
+     "end": 57.439,
+     "cap": "**Ms Patel:** In **1900**, zero British women could vote for an MP; by **1928**, all over **21** could. Let's trace how democracy grew!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "roadmap",
+     "start": 57.739,
+     "end": 65.504,
+     "cap": "**Arjun:** Victorian limits, suffragists, suffragettes, opposition, war work, 1918 and 1928 — then why women won!",
+     "who": "arjun"
+    },
+    {
+     "id": "title",
+     "start": 65.804,
+     "end": 69.708,
+     "cap": "**ARCHIVE FEVER** — Episode 12: Votes for Women.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "victorian",
+   "title": "Victorian Britain & separate spheres",
+   "short": "Victorian limits",
+   "card": true,
+   "start": 71.508,
+   "end": 159.572,
+   "lines": [
+    {
+     "id": "terms",
+     "start": 73.308,
+     "end": 81.948,
+     "cap": "**Ms Patel:** **Suffrage** and **franchise** mean the right to vote; the **electorate** is everyone allowed to vote. Picture **1865** mill worker Mrs Ellen Hart.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "spheres",
+     "start": 82.248,
+     "end": 91.208,
+     "cap": "**Scroll:** Victorians believed in **separate spheres**: men in the **public** sphere of work and politics, women in the **private** sphere of home and family.",
+     "who": "scroll"
+    },
+    {
+     "id": "laws",
+     "start": 91.508,
+     "end": 101.343,
+     "cap": "**Arjun:** Wives' wages and property belonged to husbands until the **Married Women's Property Acts** of **1870** (earnings) and **1882** (own property).",
+     "who": "arjun"
+    },
+    {
+     "id": "dived",
+     "start": 101.643,
+     "end": 113.909,
+     "cap": "**Ms Patel:** After **1857**, divorce was far harder for wives until **1923**. Women studied at **Girton College, Cambridge** (**1869**), yet waited until **1948** for full degrees.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "reforms",
+     "start": 114.209,
+     "end": 127.137,
+     "cap": "**Tick:** Men-only **Reform Acts**! **1832** (~**7%** of adults, specifying “male persons”), **1867** (~**16%**), and **1884** (~**29%**) — still excluding about four in ten men!",
+     "who": "tick"
+    },
+    {
+     "id": "local",
+     "start": 127.437,
+     "end": 139.299,
+     "cap": "**Arjun:** Small local gains came first: from **1869**, some single women ratepayers voted in town councils; from **1870**, women voted for and sat on school boards.",
+     "who": "arjun"
+    },
+    {
+     "id": "victoria",
+     "start": 139.599,
+     "end": 150.991,
+     "cap": "**Scroll:** **Queen Victoria (1870)**: “The Queen is most anxious to enlist every one who can speak or write to join in checking this mad, wicked folly of ‘Woman's Rights’…”",
+     "who": "scroll"
+    },
+    {
+     "id": "key",
+     "start": 151.291,
+     "end": 158.672,
+     "cap": "**Ms Patel:** Since only Parliament changed laws on property, divorce, and education, campaigners saw **the vote was the key** to every other right.",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "suffragists",
+   "title": "The suffragists (NUWSS)",
+   "short": "Suffragists",
+   "card": true,
+   "start": 159.572,
+   "end": 240.168,
+   "lines": [
+    {
+     "id": "start",
+     "start": 161.372,
+     "end": 175.025,
+     "cap": "**Tick:** In **1866**, MP **John Stuart Mill** presented a petition from about **1,500** women; in **1867**, MPs rejected changing “man” to “person” by **196 to 73**.",
+     "who": "tick"
+    },
+    {
+     "id": "nuwss",
+     "start": 175.325,
+     "end": 185.373,
+     "cap": "**Ms Patel:** In **1897**, local groups formed the **NUWSS** under **Millicent Fawcett** — peaceful, constitutional **suffragists** wearing **red, white, and green**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "methods",
+     "start": 185.673,
+     "end": 196.34,
+     "cap": "**Scroll:** They used persuasion: petitions, meetings, pamphlets, their paper **The Common Cause** (**1909**), and lobbying — persuading — MPs of every party.",
+     "who": "scroll"
+    },
+    {
+     "id": "marches",
+     "start": 196.64,
+     "end": 207.691,
+     "cap": "**Arjun:** Huge peaceful marches followed: the **February 1907 Mud March** (over **3,000** women in rain) and the **1913 Great Pilgrimage** to Hyde Park.",
+     "who": "arjun"
+    },
+    {
+     "id": "size",
+     "start": 207.991,
+     "end": 218.529,
+     "cap": "**Ms Patel:** From **1912**, their **Election Fighting Fund** backed pro-suffrage Labour candidates. By **1914**, the NUWSS led with around **50,000** members!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "why",
+     "start": 218.829,
+     "end": 228.408,
+     "cap": "**Arjun:** Why stay peaceful? Only male MPs could pass the law; breaking it gave excuses to say no, while calm action proved women responsible.",
+     "who": "arjun"
+    },
+    {
+     "id": "limit",
+     "start": 228.708,
+     "end": 239.268,
+     "cap": "**Quill:** Respectable, yet slow! Newspapers ignored polite petitions — by **1903**, frustrated women felt nearly forty years had won no national vote.",
+     "who": "quill"
+    }
+   ]
+  },
+  {
+   "id": "suffragettes",
+   "title": "The suffragettes (WSPU)",
+   "short": "Suffragettes",
+   "card": true,
+   "start": 240.168,
+   "end": 342.228,
+   "lines": [
+    {
+     "id": "wspu",
+     "start": 241.968,
+     "end": 254.043,
+     "cap": "**Quill:** On **10 October 1903** in Manchester, **Emmeline Pankhurst** with **Christabel** and **Sylvia** founded the women-only **WSPU** — motto: **“Deeds not words”**!",
+     "who": "quill"
+    },
+    {
+     "id": "name",
+     "start": 254.343,
+     "end": 263.964,
+     "cap": "**Ms Patel:** Mocked as **suffragettes** by the Daily Mail (**1906**), they adopted the name under **purple, white, and green**, using **militancy** (law-breaking protest) to force change.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "prison",
+     "start": 264.264,
+     "end": 274.333,
+     "cap": "**Arjun:** In **October 1905**, **Christabel Pankhurst** and **Annie Kenney** heckled a Liberal meeting and **chose prison** over a fine — winning front-page **publicity**!",
+     "who": "arjun"
+    },
+    {
+     "id": "escalate",
+     "start": 274.633,
+     "end": 290.185,
+     "cap": "**Tick:** Militancy escalated! **1905–08**: heckling and **1908** Women's Sunday. **1908–12**: railings and **March 1912** window-smashing. **1912–14**: arson attacks on empty buildings, bombs, post boxes, golf courses, paintings.",
+     "who": "tick"
+    },
+    {
+     "id": "quote",
+     "start": 290.485,
+     "end": 300.683,
+     "cap": "**Scroll:** During her **1908** trial, **Emmeline Pankhurst** declared: “We are here, not because we are law-breakers; we are here in our efforts to become law-makers.”",
+     "who": "scroll"
+    },
+    {
+     "id": "hunger",
+     "start": 300.983,
+     "end": 311.607,
+     "cap": "**Ms Patel:** Over a thousand were jailed. From **1909** (**Marion Wallace Dunlop**), prisoners used **hunger strikes** — refusing food. Painful **force-feeding** by tube sparked public outrage.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "catmouse",
+     "start": 311.907,
+     "end": 319.053,
+     "cap": "**Tick:** Parliament's **April 1913 Cat and Mouse Act** released weak hunger strikers to recover, then re-arrested them!",
+     "who": "tick"
+    },
+    {
+     "id": "davison",
+     "start": 319.353,
+     "end": 330.084,
+     "cap": "**Ms Patel:** On **4 June 1913**, **Emily Wilding Davison** stepped onto the Epsom Derby course, was hit by the King's horse, and died four days later; thousands lined her funeral.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "debate",
+     "start": 330.384,
+     "end": 341.328,
+     "cap": "**Arjun:** Never call it certain suicide! Historians **debate her intentions**: a return ticket and newsreel film suggest she may have tried attaching colours to the horse.",
+     "who": "arjun"
+    }
+   ]
+  },
+  {
+   "id": "opposition",
+   "title": "Opposition to votes for women",
+   "short": "Opposition",
+   "card": true,
+   "start": 342.228,
+   "end": 424.744,
+   "lines": [
+    {
+     "id": "notjustmen",
+     "start": 344.028,
+     "end": 357.596,
+     "cap": "**Scroll:** Women as well as men were **anti-suffragists**! Novelist **Mary Ward** (Mrs Humphry Ward) helped lead the **1908 Women's National Anti-Suffrage League**, merging with men in **1910**.",
+     "who": "scroll"
+    },
+    {
+     "id": "postcard",
+     "start": 357.896,
+     "end": 369.032,
+     "cap": "**Arjun:** Cheap **1908–14** postcards showed a miserable husband in an apron with crying babies while his wife went to a meeting — mocking threats to **separate spheres**!",
+     "who": "arjun"
+    },
+    {
+     "id": "utility",
+     "start": 369.332,
+     "end": 377.225,
+     "cap": "**Ms Patel:** Biased postcards aren't useless! Ask **useful for what?** Unreliable about campaigners, yet **very useful** for showing opponents' fears.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "args1",
+     "start": 377.525,
+     "end": 387.552,
+     "cap": "**Quill:** Opponents argued women belonged at home, were too emotional, didn't fight in wars for empire, and that suffragette violence proved them unfit!",
+     "who": "quill"
+    },
+    {
+     "id": "replies",
+     "start": 387.852,
+     "end": 401.655,
+     "cap": "**Arjun:** Campaigners replied: laws affect homes; women already ran councils and charities; many male voters never fought; men used violence before; and the NUWSS had **50,000** members!",
+     "who": "arjun"
+    },
+    {
+     "id": "asquith",
+     "start": 401.955,
+     "end": 411.363,
+     "cap": "**Ms Patel:** Liberal Prime Minister **H. H. Asquith** (**1908–16**) blocked reform, while Liberals feared property-owning women voters would boost Conservatives.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "concil",
+     "start": 411.663,
+     "end": 423.844,
+     "cap": "**Tick:** Three **Conciliation Bills** (**1910–12**) for about a million property-owning women all failed — **March 1912** lost by **14 votes** after window-smashing, though historians disagree why!",
+     "who": "tick"
+    }
+   ]
+  },
+  {
+   "id": "warvote",
+   "title": "War work & the vote, 1914–1928",
+   "short": "1914–1928",
+   "card": true,
+   "start": 424.744,
+   "end": 530.301,
+   "lines": [
+    {
+     "id": "war1914",
+     "start": 426.544,
+     "end": 439.045,
+     "cap": "**Tick:** **August 1914** — war begins! The **WSPU** halted militancy, prisoners were freed, and the Pankhurst family backed the war; the **NUWSS** ran relief work while campaigning on.",
+     "who": "tick"
+    },
+    {
+     "id": "fawcett",
+     "start": 439.345,
+     "end": 448.327,
+     "cap": "**Scroll:** **Millicent Fawcett (August 1914)**: “Let us show ourselves worthy of citizenship, whether our claim to it be recognised or not.”",
+     "who": "scroll"
+    },
+    {
+     "id": "warwork",
+     "start": 448.627,
+     "end": 460.04,
+     "cap": "**Ms Patel:** Women took vital “men's jobs”: nearly a **million** making **munitions** by **1918**, plus buses, trams, the **Women's Land Army**, nursing, offices, and police — shattering old assumptions.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "rewrite",
+     "start": 460.34,
+     "end": 474.036,
+     "cap": "**Arjun:** Millions of soldiers lost votes under residency rules, forcing a new law! **Lloyd George** replaced Asquith (**Dec 1916**), and **Jan 1917's Speaker's Conference** backed women's votes.",
+     "who": "arjun"
+    },
+    {
+     "id": "act1918",
+     "start": 474.336,
+     "end": 487.947,
+     "cap": "**Tick:** **February 1918 Representation of the People Act**: **all men over 21** (19 if served) gained votes; women needed **over 30** with a property qualification (~**8.4 million** women)!",
+     "who": "tick"
+    },
+    {
+     "id": "compromise",
+     "start": 488.247,
+     "end": 498.977,
+     "cap": "**Ms Patel:** A deliberate compromise! Keeping women **nine years older** kept them near **40%** of **21 million** voters — raising adult suffrage to **74%**, yet **not equality**!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "mps",
+     "start": 499.277,
+     "end": 515.469,
+     "cap": "**Scroll:** **November 1918**: women **over 21** could stand as MPs. **Constance Markievicz** (Sinn Féin) was first elected (Dec 1918) but refused her seat; **Nancy Astor** took hers in **1919**.",
+     "who": "scroll"
+    },
+    {
+     "id": "act1928",
+     "start": 515.769,
+     "end": 529.401,
+     "cap": "**Tick:** **1928 Equal Franchise Act**: women voted at **21**, equal with men (~**29 million** voters, **97%** of adults)! **Emmeline Pankhurst** died in June 1928, weeks before it passed.",
+     "who": "tick"
+    }
+   ]
+  },
+  {
+   "id": "whywon",
+   "title": "Why women won & global view",
+   "short": "Why & global",
+   "card": true,
+   "start": 530.301,
+   "end": 616.38,
+   "lines": [
+    {
+     "id": "weigh",
+     "start": 532.101,
+     "end": 540.507,
+     "cap": "**Ms Patel:** Big essay question: **why** did women win in **1918**? Let's weigh **suffragists**, **suffragettes**, and the **First World War** together on the scales!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "trap",
+     "start": 540.807,
+     "end": 553.351,
+     "cap": "**Arjun:** Even **Asquith** changed his mind in **1917**, yet most young **munitions workers** were **under 30** and couldn't vote in **1918**! War was an **opportunity**, not a simple reward.",
+     "who": "arjun"
+    },
+    {
+     "id": "link",
+     "start": 553.651,
+     "end": 564.424,
+     "cap": "**Ms Patel:** Link the causes! Political change — soldiers' votes under **Lloyd George** — explains **timing**; **suffragist** MP support and **suffragette** publicity explain why women were included.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "interp",
+     "start": 564.724,
+     "end": 577.311,
+     "cap": "**Scroll:** Historians disagree! **Martin Pugh** says post-1912 violence hurt while suffragists and politics mattered more; **June Purvis** says suffragettes' courage kept the cause alive.",
+     "who": "scroll"
+    },
+    {
+     "id": "cont",
+     "start": 577.611,
+     "end": 592.309,
+     "cap": "**Arjun:** **Change and continuity**: **1918** and **1928** transformed **representation** (voice via MPs), yet few women became MPs for decades, and the **Equal Pay Act** waited until **1970**.",
+     "who": "arjun"
+    },
+    {
+     "id": "global",
+     "start": 592.609,
+     "end": 601.847,
+     "cap": "**Tick:** Globally, **New Zealand** led self-governing countries in **1893** — **25 years** before Britain — and the **USA** followed in **1920**!",
+     "who": "tick"
+    },
+    {
+     "id": "singapore",
+     "start": 602.147,
+     "end": 615.48,
+     "cap": "**Ms Patel:** In **Singapore**, women voted alongside men from the first **Legislative Council** election (**1948**), and the **1961 Women's Charter** strengthened marriage rights — including monogamy for non-Muslim marriages.",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 616.38,
+   "end": 693.223,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 618.18,
+     "end": 621.743,
+     "cap": "**Ms Patel:** Before the bell — three memory hooks and six classic exam traps!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 622.043,
+     "end": 633.52,
+     "cap": "**Arjun:** **SuffraGETTEs** tried to **GET** votes by force; **suffraGISTs** gave the **GIST** politely. The **2** in **1928** matches **21**! **Green, White, Violet** — Give Women Votes!",
+     "who": "arjun"
+    },
+    {
+     "id": "t1",
+     "start": 633.82,
+     "end": 646.385,
+     "cap": "**Quill:** Trap 1: mixing up **suffragists** (NUWSS, Fawcett, peaceful, **1866** roots) and **suffragettes** (WSPU, Pankhurst, militant, **1903**).",
+     "who": "quill"
+    },
+    {
+     "id": "t2",
+     "start": 646.685,
+     "end": 658.141,
+     "cap": "**Tick:** Trap 2: saying all women voted in **1918**! State **over 30** with property in **1918**, equal at **21** in **1928**, plus **all men over 21**!",
+     "who": "tick"
+    },
+    {
+     "id": "t3",
+     "start": 658.441,
+     "end": 667.572,
+     "cap": "**Arjun:** Trap 3: calling **1918** a reward for war work — young munitions workers under **30** couldn't vote; war was an **opportunity**!",
+     "who": "arjun"
+    },
+    {
+     "id": "t4",
+     "start": 667.872,
+     "end": 675.659,
+     "cap": "**Ms Patel:** Trap 4: calling **Emily Wilding Davison's** **1913** death certain suicide — explain historians **debate her intentions**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "t5",
+     "start": 675.959,
+     "end": 685.772,
+     "cap": "**Scroll:** Trap 5: thinking only men opposed suffrage, or calling biased postcards useless — women like **Mary Ward** opposed it, and cards show fears!",
+     "who": "scroll"
+    },
+    {
+     "id": "t6",
+     "start": 686.072,
+     "end": 692.323,
+     "cap": "**Ms Patel:** Trap 6: writing one factor in “how far” essays, or listing methods without **why** — weigh, link, and judge!",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 693.223,
+   "end": 822.053,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 695.023,
+     "end": 700.057,
+     "cap": "**Arjun:** Five quick-fire questions! Say each answer out loud before the ring finishes.",
+     "who": "arjun"
+    },
+    {
+     "id": "q1",
+     "start": 700.357,
+     "end": 706.139,
+     "cap": "**Ms Patel:** Question 1: Name the peaceful **suffragist** group and leader, and the militant **suffragette** group and leader!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "a1",
+     "start": 710.439,
+     "end": 719.463,
+     "cap": "**Ms Patel:** **NUWSS** (**1897**, **Millicent Fawcett**) for suffragists; **WSPU** (**1903**, **Emmeline Pankhurst**) for suffragettes!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "q2",
+     "start": 719.763,
+     "end": 724.264,
+     "cap": "**Tick:** Question 2: What did the **1913 Cat and Mouse Act** do, and why?",
+     "who": "tick"
+    },
+    {
+     "id": "a2",
+     "start": 728.564,
+     "end": 734.9,
+     "cap": "**Tick:** Released weak **hunger strikers** and re-arrested them later — because **force-feeding** caused public outrage!",
+     "who": "tick"
+    },
+    {
+     "id": "q3",
+     "start": 735.2,
+     "end": 741.941,
+     "cap": "**Scroll:** Question 3: Who got the vote in **1918**, and when did women get equal votes at **21**?",
+     "who": "scroll"
+    },
+    {
+     "id": "a3",
+     "start": 746.241,
+     "end": 758.081,
+     "cap": "**Scroll:** **1918**: all men **over 21** (19 if served) and women **over 30** with property (~8.4m). Equal votes at **21**: **1928**!",
+     "who": "scroll"
+    },
+    {
+     "id": "q4",
+     "start": 758.381,
+     "end": 763.075,
+     "cap": "**Arjun:** Question 4: Why wasn't **1918** simply a “reward for war work”?",
+     "who": "arjun"
+    },
+    {
+     "id": "a4",
+     "start": 767.375,
+     "end": 774.308,
+     "cap": "**Arjun:** Most **munitions workers** were young and working class — **under 30**, so they couldn't vote in **1918**!",
+     "who": "arjun"
+    },
+    {
+     "id": "q5",
+     "start": 774.608,
+     "end": 783.184,
+     "cap": "**Quill:** Question 5: Which country first gave women national votes in **1893**, and when did women first vote in **Singapore**?",
+     "who": "quill"
+    },
+    {
+     "id": "a5",
+     "start": 787.484,
+     "end": 794.14,
+     "cap": "**Ms Patel:** **New Zealand** (**1893**), and **Singapore** (**1948**), in the first Legislative Council election!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "outro",
+     "start": 794.44,
+     "end": 798.643,
+     "cap": "**Ms Patel:** Brilliant work! Now head to **Practise** for the Quick check and Votes for Women drills.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 798.943,
+     "end": 814.58,
+     "cap": "**Quill:** Wait! Behold my fixed banner: **NUWSS** and **WSPU** separate, **1918** (over 30) to **1928** (at 21), plus New Zealand **1893** and Singapore **1948**!",
+     "who": "quill"
+    },
+    {
+     "id": "sting2",
+     "start": 814.88,
+     "end": 820.853,
+     "cap": "**Scroll:** Splendid, Quill — stamped **Verified** with my wax seal! Look, Tick isn't even rattling!",
+     "who": "scroll"
+    }
+   ]
+  }
+ ],
+ "total": 822.053
+}

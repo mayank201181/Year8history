@@ -1,0 +1,643 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Why Do Dictatorships Rise?",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 71.06,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 5.336,
+     "cap": "Room H2, Raffles Quay Academy, Singapore. Term 2 finale.",
+     "who": "narr"
+    },
+    {
+     "id": "recipe",
+     "start": 5.636,
+     "end": 18.415,
+     "cap": "**Quill:** Behold my **Dictator Recipe**! Hitler, Mao, Pol Pot: elected by **over 50%**, famous speakers, same ideology, ruling in **1975, 1933, 1949**!",
+     "who": "quill"
+    },
+    {
+     "id": "votes",
+     "start": 18.715,
+     "end": 29.147,
+     "cap": "**Arjun:** Stop, Quill! Nazis **never won a majority** — peaking at **37.3%** before Hitler was appointed — while **Mao** and **Pol Pot** won **civil wars**!",
+     "who": "arjun"
+    },
+    {
+     "id": "dates",
+     "start": 29.447,
+     "end": 40.113,
+     "cap": "**Tick:** Remember **33 – 49 – 75: H, M, P** — **Hitler 1933**, **Mao 1949**, **Pol Pot 1975**: alphabetical order matches date order!",
+     "who": "tick"
+    },
+    {
+     "id": "myths",
+     "start": 40.413,
+     "end": 48.627,
+     "cap": "**Scroll:** **Pol Pot** hid behind faceless **Angkar**, and **Nazism** and **Communism** were bitter enemies — not the same ideology!",
+     "who": "scroll"
+    },
+    {
+     "id": "patel",
+     "start": 48.927,
+     "end": 55.881,
+     "cap": "**Ms Patel:** Today pulls Term 2 together: **Adolf Hitler**, **Mao Zedong**, and **Pol Pot** — where **crisis**, **weak government**, and **leadership** meet.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "roadmap",
+     "start": 56.181,
+     "end": 64.48,
+     "cap": "**Arjun:** Map the **spectrum**, trace crisis, weak states, and leaders, compare control — respecting victims — and master **how far** judgements.",
+     "who": "arjun"
+    },
+    {
+     "id": "title",
+     "start": 64.78,
+     "end": 69.26,
+     "cap": "**ARCHIVE FEVER** — Episode 10: Why Do Dictatorships Rise?",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "spectrum",
+   "title": "Democracy vs dictatorship",
+   "short": "Spectrum",
+   "card": true,
+   "start": 71.06,
+   "end": 167.785,
+   "lines": [
+    {
+     "id": "core",
+     "start": 72.86,
+     "end": 80.007,
+     "cap": "**Ms Patel:** Ask: **who holds power, and can they be removed?** In a **democracy**, power comes from people via free elections, rights, and law.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "lincoln",
+     "start": 80.307,
+     "end": 89.331,
+     "cap": "**Scroll:** **Abraham Lincoln** (Gettysburg, **1863**): “…government of the people, by the people, for the people, shall not perish from the earth.”",
+     "who": "scroll"
+    },
+    {
+     "id": "spec",
+     "start": 89.631,
+     "end": 102.495,
+     "cap": "**Tick:** **Dictatorships** rule without accountability; **autocracy** is unlimited one-person rule. **Authoritarian** regimes crush opposition; **totalitarian** ones aim to control **everything** — even thoughts!",
+     "who": "tick"
+    },
+    {
+     "id": "trap",
+     "start": 102.795,
+     "end": 116.0,
+     "cap": "**Arjun:** Emergency powers (**Article 48**), one-candidate ballots (Nazi **Nov 1933**), or **Democratic Kampuchea's 1976** constitution are **not** democracy without real choice!",
+     "who": "arjun"
+    },
+    {
+     "id": "slide",
+     "start": 116.3,
+     "end": 129.143,
+     "cap": "**Tick:** Systems sit on a **spectrum**! Germany slid from **democracy (1919–30)** to **decrees (1930–32)** to **totalitarian rule (1933–34)** via the **Enabling Act**.",
+     "who": "tick"
+    },
+    {
+     "id": "ideol",
+     "start": 129.443,
+     "end": 143.224,
+     "cap": "**Ms Patel:** An **ideology** is big ideas for society. **Communism** (Mao, Pol Pot) abolished private property and class; **Fascism** glorified nation and leader; **Nazism** (Hitler) added extreme racism and **antisemitism**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "tools",
+     "start": 143.524,
+     "end": 154.361,
+     "cap": "**Scroll:** Shared tools: **one-party state**, **propaganda** (regime messaging), **censorship** (silencing critics), **cult of personality** (heroic leader image), and **terror**.",
+     "who": "scroll"
+    },
+    {
+     "id": "exam",
+     "start": 154.661,
+     "end": 166.885,
+     "cap": "**Arjun:** For 4-mark 'two features' answers, pair **feature plus example** — banning parties (**July 1933**) or **Red Guards** attacking 'bourgeois' ideas (**1966**) — never democratic traits!",
+     "who": "arjun"
+    }
+   ]
+  },
+  {
+   "id": "crisis",
+   "title": "Crisis: war & collapse",
+   "short": "Crisis",
+   "card": true,
+   "start": 167.785,
+   "end": 252.927,
+   "lines": [
+    {
+     "id": "jump",
+     "start": 169.585,
+     "end": 180.764,
+     "cap": "**Arjun:** Nazi votes surged: **2.6%** (**May 1928**), **18.3%** (**Sept 1930**), **37.3%** (**July 1932**)! What changed?",
+     "who": "arjun"
+    },
+    {
+     "id": "crash",
+     "start": 181.064,
+     "end": 192.029,
+     "cap": "**Tick:** **October 1929 Wall Street Crash**! US loans vanished, **about 6 million** were jobless by **1932**, and **Brüning** ruled via **Article 48** from **March 1930**.",
+     "who": "tick"
+    },
+    {
+     "id": "four",
+     "start": 192.329,
+     "end": 202.825,
+     "cap": "**Ms Patel:** A **crisis** is a sudden emergency normal systems cannot handle — fuelling **desperation**, **blame**, **normalised violence**, and **scapegoats** like 'November Criminals' or 'class enemies'.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "germany",
+     "start": 203.125,
+     "end": 212.256,
+     "cap": "**Tick:** **Germany**: **1918 defeat**, **1919 Versailles**, **1923 hyperinflation**, **1929 Depression**, and street battles before **1933**.",
+     "who": "tick"
+    },
+    {
+     "id": "china",
+     "start": 212.556,
+     "end": 223.457,
+     "cap": "**Scroll:** **China**: **1911–12 Qing collapse**, Japan's **1937–45 invasion**, civil wars, and late-1940s inflation before **1949**.",
+     "who": "scroll"
+    },
+    {
+     "id": "cambodia",
+     "start": 223.757,
+     "end": 235.021,
+     "cap": "**Arjun:** **Cambodia**: **Vietnam War** spillover, **US bombing (1969–73)** driving refugees into **Phnom Penh**, and the **1970–75 civil war**.",
+     "who": "arjun"
+    },
+    {
+     "id": "necsuff",
+     "start": 235.321,
+     "end": 245.817,
+     "cap": "**Ms Patel:** Crisis was **necessary** — first in all three — yet **not sufficient**: **Britain and the USA** stayed democratic, and **Singapore** moved towards elections after **1942–45**!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "soil",
+     "start": 246.117,
+     "end": 252.027,
+     "cap": "**Arjun:** Crisis is the **soil** creating demand — other factors turn demand into dictatorship.",
+     "who": "arjun"
+    }
+   ]
+  },
+  {
+   "id": "weakgov",
+   "title": "Weak government & elites",
+   "short": "Weak Gov",
+   "card": true,
+   "start": 252.927,
+   "end": 345.492,
+   "lines": [
+    {
+     "id": "gamble",
+     "start": 254.727,
+     "end": 267.143,
+     "cap": "**Scroll:** **January 1933**: **Hindenburg** sees **Brüning, Papen, Schleicher** fail. **Papen** offers: appoint Hitler with just **three Nazis** in cabinet; conservatives will control him!",
+     "who": "scroll"
+    },
+    {
+     "id": "weimar",
+     "start": 267.443,
+     "end": 279.56,
+     "cap": "**Tick:** Hindenburg agreed (**30 Jan 1933**) — ten months after beating Hitler! **Weimar** had **about 20** shaky coalitions in 14 years, disloyal elites, and **Article 48** decrees.",
+     "who": "tick"
+    },
+    {
+     "id": "china",
+     "start": 279.86,
+     "end": 292.148,
+     "cap": "**Ms Patel:** **Weak governments** fail at economy, order, and loyalty. After **1911–12**, **warlords** divided China (**1916**), and **Chiang Kai-shek's Guomindang (GMD)** was corrupt and failed peasants.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "cambodia",
+     "start": 292.448,
+     "end": 303.221,
+     "cap": "**Arjun:** In **March 1970**, General **Lon Nol** toppled **Prince Sihanouk**. His corrupt US-backed regime paid **'phantom soldiers'** on paper and lost the countryside.",
+     "who": "arjun"
+    },
+    {
+     "id": "elites",
+     "start": 303.521,
+     "end": 315.404,
+     "cap": "**Scroll:** Exiled **Sihanouk** backed the **Khmer Rouge** hoping to return — after **17 April 1975**, they made him a virtual prisoner! Elites badly misjudged extremists.",
+     "who": "scroll"
+    },
+    {
+     "id": "routes",
+     "start": 315.704,
+     "end": 326.413,
+     "cap": "**Ms Patel:** Different **routes**: **Hitler** was **appointed** inside democracy and dismantled it; **Mao** (**1 Oct 1949**) and **Pol Pot** (**17 Apr 1975**) won **civil wars**!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "pipeline",
+     "start": 326.713,
+     "end": 337.913,
+     "cap": "**Tick:** Follow the **Pipeline**: **Crisis** exposes **weak government**, leaving an **opening** that a **leader** exploits into **dictatorship** — using emergencies like the **1933 Reichstag Fire**!",
+     "who": "tick"
+    },
+    {
+     "id": "link",
+     "start": 338.213,
+     "end": 344.592,
+     "cap": "**Arjun:** Memory hook: **Cracks Widen, Leaders Enter** — Crisis, Weak government, Leadership, Entry to power!",
+     "who": "arjun"
+    }
+   ]
+  },
+  {
+   "id": "leaders",
+   "title": "Leadership: structure vs agency",
+   "short": "Leadership",
+   "card": true,
+   "start": 345.492,
+   "end": 434.132,
+   "lines": [
+    {
+     "id": "debate",
+     "start": 347.292,
+     "end": 358.321,
+     "cap": "**Arjun:** Historian A credits **Hitler's will**; Historian B credits the **Depression**. A **counterfactual** ('what if' test) removes each: both were necessary, neither sufficient!",
+     "who": "arjun"
+    },
+    {
+     "id": "weber",
+     "start": 358.621,
+     "end": 366.259,
+     "cap": "**Ms Patel:** **Max Weber** called it **charismatic authority**: power from followers believing a leader has heroic qualities. Test all three!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "hitler",
+     "start": 366.559,
+     "end": 377.332,
+     "cap": "**Scroll:** **Hitler** used speeches, **Goebbels'** propaganda, rallies, and **1932 'Hitler over Germany'** flights — yet peaked at **37.3%**, needing a deal.",
+     "who": "scroll"
+    },
+    {
+     "id": "mao",
+     "start": 377.632,
+     "end": 390.923,
+     "cap": "**Tick:** **Mao** used a **peasant revolution**, guerrilla war, and land reform — rising at **Zunyi (Jan 1935)** on the **10,000-km Long March** (~1 in 10 survived; **Edgar Snow, 1937**).",
+     "who": "tick"
+    },
+    {
+     "id": "polpot",
+     "start": 391.223,
+     "end": 403.767,
+     "cap": "**Arjun:** **Pol Pot** breaks the rule! Hidden behind faceless **Angkar** ('the Organisation'), revealing the Party only in **1977**, borrowing **Sihanouk's** popularity — charisma was **not essential**!",
+     "who": "arjun"
+    },
+    {
+     "id": "angkar",
+     "start": 404.067,
+     "end": 411.235,
+     "cap": "**Tick:** Spelling trap! **Angkar** with an **a** is the Khmer Rouge 'Organisation' — never **Angkor**, the ancient Khmer temple city!",
+     "who": "tick"
+    },
+    {
+     "id": "scale",
+     "start": 411.535,
+     "end": 422.351,
+     "cap": "**Ms Patel:** **Structure vs individual**: Carlyle's **1840s 'great man' view** versus deep forces. All three shared ruthless organisation — shaping each regime's ideology.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "marx",
+     "start": 422.651,
+     "end": 433.232,
+     "cap": "**Scroll:** **Karl Marx (1852)**: “Men make their own history, but they do not make it as they please.” Leaders exploited circumstances they did not create.",
+     "who": "scroll"
+    }
+   ]
+  },
+  {
+   "id": "control",
+   "title": "Keeping control & human cost",
+   "short": "Control",
+   "card": true,
+   "start": 434.132,
+   "end": 556.373,
+   "lines": [
+    {
+     "id": "fearbel",
+     "start": 435.932,
+     "end": 444.209,
+     "cap": "**Ms Patel:** Keeping power blends **fear** and **belief** — terror alone makes enemies, belief alone is fragile. Hook: **Tough Rulers Impose Power on Youth**!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "mterror",
+     "start": 444.509,
+     "end": 457.181,
+     "cap": "**Arjun:** **Terror** in our **3-Dictatorship Matrix**: **SS, Gestapo, Dachau (1933)**; China's camps and **1966 Red Guards**; Cambodia's **Angkar** purges and **S-21 (Tuol Sleng)**.",
+     "who": "arjun"
+    },
+    {
+     "id": "mprop",
+     "start": 457.481,
+     "end": 467.807,
+     "cap": "**Scroll:** **Propaganda and Youth**: **Goebbels' Führer cult** and **Hitler Youth**; Mao's **Little Red Book** and **Red Guards** (**1966**); hidden **Angkar** and child guards.",
+     "who": "scroll"
+    },
+    {
+     "id": "mrivals",
+     "start": 468.107,
+     "end": 483.808,
+     "cap": "**Tick:** **Rivals and Ideology**: Nazis banned parties (**July 1933**), purged **Ernst Röhm** (**30 June 1934**), kept **private business**; Mao purged **Liu Shaoqi** (**1958 communes**); Pol Pot declared **'Year Zero'**, abolishing money and schools!",
+     "who": "tick"
+    },
+    {
+     "id": "venn",
+     "start": 484.108,
+     "end": 496.78,
+     "cap": "**Arjun:** In the **Venn diagram**: all three shared **one-party rule, terror, youth control, censorship, purges**. Hitler and Mao built **cults**; Mao and Pol Pot shared **communism and civil wars**!",
+     "who": "arjun"
+    },
+    {
+     "id": "compare",
+     "start": 497.08,
+     "end": 514.915,
+     "cap": "**Scroll:** Compare Hitler and Pol Pot: both used terror (**SS/Dachau** vs **Angkar/S-21**), yet Hitler built a **Führer cult** while Pol Pot hid. Lifespans: Mao **27 years**, Hitler **12**, Pol Pot under **4** (**1979**).",
+     "who": "scroll"
+    },
+    {
+     "id": "cost1",
+     "start": 515.215,
+     "end": 529.871,
+     "cap": "**Ms Patel:** Now face the human cost soberly: these were **crimes**. In the **Holocaust**, Nazis murdered **about 6 million Jewish people**, plus Roma and disabled people; under **Mao**, an estimated **tens of millions** died in the **1958–62** famine.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "cost2",
+     "start": 530.171,
+     "end": 544.571,
+     "cap": "**Scroll:** In **Cambodia**, around **1.5 to 2 million** — roughly a **quarter** of the population — died (**1975–79**). Behind every number were real parents, children, teachers, farmers, and monks.",
+     "who": "scroll"
+    },
+    {
+     "id": "today",
+     "start": 544.871,
+     "end": 555.473,
+     "cap": "**Ms Patel:** Safeguards followed: the **1948 UN Genocide Convention**, West Germany's **1949 Basic Law**, **Tuol Sleng** museum, and spotting propaganda today.",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "judgement",
+   "title": "Judging causes in essays",
+   "short": "Judgement",
+   "card": true,
+   "start": 556.373,
+   "end": 632.148,
+   "lines": [
+    {
+     "id": "badconc",
+     "start": 558.173,
+     "end": 572.744,
+     "cap": "**Arjun:** Spot what fails: “In conclusion, crisis was the main reason because there were lots of crises in Germany, China and Cambodia, and crises are very bad.” No **criterion**, **evidence**, **counter-argument**, or **links**!",
+     "who": "arjun"
+    },
+    {
+     "id": "plan",
+     "start": 573.044,
+     "end": 580.297,
+     "cap": "**Ms Patel:** For 8-mark **'How far'** essays, use five steps: **Intro** (verdict plus criterion), **Agree**, **Disagree**, **Link**, **Conclusion**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "agree",
+     "start": 580.597,
+     "end": 595.531,
+     "cap": "**Tick:** **Agree (Crisis)** across all three: Depression (**about 6 million** jobless, **2.6% to 37.3%**); Japan's **1937** invasion (CCP **40,000** to **over a million**); **1969–73** US bombing.",
+     "who": "tick"
+    },
+    {
+     "id": "disagree",
+     "start": 595.831,
+     "end": 606.945,
+     "cap": "**Scroll:** **Disagree**: test **weak government** (Article 48, GMD, Lon Nol) and **leadership** (Hitler, Mao, Pol Pot) — plus **Britain and the USA** staying democratic!",
+     "who": "scroll"
+    },
+    {
+     "id": "criteria",
+     "start": 607.245,
+     "end": 613.731,
+     "cap": "**Arjun:** Use a clear **criterion**: **Necessary?** **In every case?** **Root or trigger?** Or **explains the outcome?**",
+     "who": "arjun"
+    },
+    {
+     "id": "link",
+     "start": 614.031,
+     "end": 620.921,
+     "cap": "**Ms Patel:** The **Link** paragraph wins top marks: **crisis** exposed **weak government**, creating an **opening** that **leaders** exploited!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "verdict",
+     "start": 621.221,
+     "end": 631.248,
+     "cap": "**Scroll:** Balanced **verdict**: crisis was the main **root** cause explaining **why** dictators had a chance; weak government and leadership explain **how** they took it!",
+     "who": "scroll"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 632.148,
+   "end": 700.18,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 633.948,
+     "end": 637.105,
+     "cap": "**Ms Patel:** Before the bell — three memory hooks and six exam traps!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 637.405,
+     "end": 645.597,
+     "cap": "**Arjun:** **Cracks Widen, Leaders Enter**; **33 – 49 – 75: H, M, P**; **Tough Rulers Impose Power on Youth**!",
+     "who": "arjun"
+    },
+    {
+     "id": "t1",
+     "start": 645.897,
+     "end": 657.439,
+     "cap": "**Tick:** Trap 1: saying Hitler won a majority (peak **37.3%**; appointed **30 Jan 1933**), or claiming Mao and Pol Pot rose the same way — they won **civil wars**!",
+     "who": "tick"
+    },
+    {
+     "id": "t2",
+     "start": 657.739,
+     "end": 665.675,
+     "cap": "**Scroll:** Trap 2: claiming crisis guarantees dictatorship — **necessary, not sufficient**! Remember **Britain and the USA**!",
+     "who": "scroll"
+    },
+    {
+     "id": "t3",
+     "start": 665.975,
+     "end": 675.425,
+     "cap": "**Arjun:** Trap 3: assuming every dictator is charismatic (**Pol Pot** hid behind **Angkar** — with an **a**!) or confusing **Nazism** and **Communism**!",
+     "who": "arjun"
+    },
+    {
+     "id": "t4",
+     "start": 675.725,
+     "end": 683.768,
+     "cap": "**Tick:** Trap 4: muddling **33 – 49 – 75: H, M, P**, or writing **only about Hitler** instead of all three cases!",
+     "who": "tick"
+    },
+    {
+     "id": "t5",
+     "start": 684.068,
+     "end": 692.324,
+     "cap": "**Quill:** Trap 5: telling life stories, using vague claims instead of **precise figures**, or listing causes without **linking** them!",
+     "who": "quill"
+    },
+    {
+     "id": "t6",
+     "start": 692.624,
+     "end": 699.28,
+     "cap": "**Ms Patel:** Trap 6: repeating your intro without a **criterion** — and always write about atrocities soberly, clearly as **crimes**!",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 700.18,
+   "end": 835.347,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 701.98,
+     "end": 707.015,
+     "cap": "**Arjun:** Five quick-fire questions! Say each answer out loud before the ring finishes.",
+     "who": "arjun"
+    },
+    {
+     "id": "q1",
+     "start": 707.315,
+     "end": 712.563,
+     "cap": "**Ms Patel:** Question 1: How does **totalitarian** differ from **authoritarian** — and name one shared tool!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "a1",
+     "start": 716.863,
+     "end": 725.652,
+     "cap": "**Ms Patel:** **Authoritarian** crushes opposition; **totalitarian** aims to control **everything** — via one-party rule, propaganda, censorship, cult, or terror!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "q2",
+     "start": 725.952,
+     "end": 732.16,
+     "cap": "**Tick:** Question 2: Put **Hitler, Mao, and Pol Pot** in year order — and why was crisis **necessary, not sufficient**?",
+     "who": "tick"
+    },
+    {
+     "id": "a2",
+     "start": 736.46,
+     "end": 744.631,
+     "cap": "**Tick:** **33 – 49 – 75: H, M, P**! Crisis came first in all three, yet **Britain and the USA** stayed democracies!",
+     "who": "tick"
+    },
+    {
+     "id": "q3",
+     "start": 744.931,
+     "end": 752.483,
+     "cap": "**Scroll:** Question 3: How did **Hitler's** 1933 route differ from **Mao's (1949)** and **Pol Pot's (1975)**?",
+     "who": "scroll"
+    },
+    {
+     "id": "a3",
+     "start": 756.783,
+     "end": 770.543,
+     "cap": "**Scroll:** Hitler was **appointed Chancellor** (**30 Jan 1933**) and dismantled democracy; Mao (**1 Oct 1949**) and Pol Pot (**17 Apr 1975**) won **civil wars**!",
+     "who": "scroll"
+    },
+    {
+     "id": "q4",
+     "start": 770.843,
+     "end": 777.691,
+     "cap": "**Arjun:** Question 4: Why does **Pol Pot** challenge charismatic leadership — and what name did the Khmer Rouge use?",
+     "who": "arjun"
+    },
+    {
+     "id": "a4",
+     "start": 781.991,
+     "end": 790.119,
+     "cap": "**Arjun:** He stayed **hidden**, ruling behind faceless **Angkar** ('the Organisation', with an **a**) and borrowing Sihanouk's popularity!",
+     "who": "arjun"
+    },
+    {
+     "id": "q5",
+     "start": 790.419,
+     "end": 797.736,
+     "cap": "**Quill:** Question 5: What is **Tough Rulers Impose Power on Youth** — and name one **criterion** for judging causes!",
+     "who": "quill"
+    },
+    {
+     "id": "a5",
+     "start": 802.036,
+     "end": 809.609,
+     "cap": "**Ms Patel:** **Terror, Removing rivals, Ideology, Propaganda, Youth** — and **Necessary?**, **In every case?**, **Root or trigger?**, or **Explains the outcome?**",
+     "who": "ms_patel"
+    },
+    {
+     "id": "outro",
+     "start": 809.909,
+     "end": 814.517,
+     "cap": "**Ms Patel:** Brilliant Term 2 work! Head to **Practise** for the Quick check and comparison drills.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 814.817,
+     "end": 826.679,
+     "cap": "**Quill:** Wait! Behold my fixed wall: **33 – 49 – 75: H, M, P**, appointed versus civil wars, **Angkar** with an **a**, and **Cracks Widen, Leaders Enter**!",
+     "who": "quill"
+    },
+    {
+     "id": "sting2",
+     "start": 826.979,
+     "end": 834.147,
+     "cap": "**Scroll:** Spotless, Quill — stamped **Approved** with my wax seal! And Tick says every date is finally in strict order.",
+     "who": "scroll"
+    }
+   ]
+  }
+ ],
+ "total": 835.347
+}

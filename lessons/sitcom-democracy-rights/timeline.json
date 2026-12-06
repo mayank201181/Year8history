@@ -1,0 +1,636 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Road to Democracy and Human Rights",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 63.657,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 5.336,
+     "cap": "Room H2, Raffles Quay Academy, Singapore. Term 3 finale.",
+     "who": "narr"
+    },
+    {
+     "id": "box",
+     "start": 5.636,
+     "end": 15.599,
+     "cap": "**Quill:** Bow to President-for-Life Quill! I won an open vote — **only feathers voted** — just like **1215 Magna Carta** gave everyone equal rights!",
+     "who": "quill"
+    },
+    {
+     "id": "arjun",
+     "start": 15.899,
+     "end": 24.283,
+     "cap": "**Arjun:** Three blunders! Shutting others out isn't democracy, open voting invites bullying, and Magna Carta didn't give peasants votes!",
+     "who": "arjun"
+    },
+    {
+     "id": "tick",
+     "start": 24.583,
+     "end": 33.671,
+     "cap": "**Tick:** My springs are rattling! You skipped **1,700 years** from **Athens** to **1215** — most voting rights arrived in the last **150 years**!",
+     "who": "tick"
+    },
+    {
+     "id": "scroll",
+     "start": 33.971,
+     "end": 40.648,
+     "cap": "**Scroll:** And a bold promise on parchment isn't proof — always ask who was **included** and who was **left out**!",
+     "who": "scroll"
+    },
+    {
+     "id": "patel",
+     "start": 40.948,
+     "end": 49.076,
+     "cap": "**Ms Patel:** Our enquiry: **How and why has democracy developed?** Follow **representation** (who decides) and **equality and rights** (who counts as 'the people').",
+     "who": "ms_patel"
+    },
+    {
+     "id": "skills",
+     "start": 49.376,
+     "end": 56.053,
+     "cap": "**Arjun:** Track **change and continuity**, **turning points**, and the **rate of change** — slow, fast, or sudden leaps!",
+     "who": "arjun"
+    },
+    {
+     "id": "title",
+     "start": 56.353,
+     "end": 61.857,
+     "cap": "**ARCHIVE FEVER** — Episode 13: The Road to Democracy and Human Rights.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "early",
+   "title": "Athens to the first Parliaments",
+   "short": "Athens–1295",
+   "card": true,
+   "start": 63.657,
+   "end": 163.583,
+   "lines": [
+    {
+     "id": "etym",
+     "start": 65.457,
+     "end": 78.791,
+     "cap": "**Ms Patel:** **Democracy** means **demos** (people) + **kratos** (power). From c. **508 BC**, **Cleisthenes** built **direct democracy** in **Athens**: voting in the **Assembly**, picking officials **by lot**, and **ostracising** (exiling) rivals.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "pericles",
+     "start": 79.091,
+     "end": 92.125,
+     "cap": "**Scroll:** Around **431 BC**, **Pericles** (via Thucydides) claimed: “Our constitution is called a democracy because power is in the hands not of a minority but of the whole people.”",
+     "who": "scroll"
+    },
+    {
+     "id": "excl",
+     "start": 92.425,
+     "end": 105.247,
+     "cap": "**Arjun:** Test that! Of **250,000–300,000** inhabitants, only **30,000** adult male citizens voted — **one in ten**. Women, enslaved people, and **metics** (foreign residents) couldn't!",
+     "who": "arjun"
+    },
+    {
+     "id": "rome",
+     "start": 105.547,
+     "end": 115.915,
+     "cap": "**Tick:** **Rome** became a **republic** (no monarch) in **509 BC**, electing two **consuls** yearly with the Senate — yet rich families ruled. Republic ≠ democracy!",
+     "who": "tick"
+    },
+    {
+     "id": "magna",
+     "start": 116.215,
+     "end": 131.895,
+     "cap": "**Scroll:** **15 June 1215**: **Magna Carta** barred taxes without 'common counsel' (clause 12), and clause 39 said: “No free man shall be seized or imprisoned … except by the lawful judgement of his equals or by the law of the land.”",
+     "who": "scroll"
+    },
+    {
+     "id": "mclim",
+     "start": 132.195,
+     "end": 139.832,
+     "cap": "**Arjun:** Not democracy! It protected barons and 'free men' — **not** unfree peasants (**villeins**). It put the king under the law.",
+     "who": "arjun"
+    },
+    {
+     "id": "parl",
+     "start": 140.132,
+     "end": 151.012,
+     "cap": "**Ms Patel:** **Representative** Parliaments followed: **de Montfort (1265)** first summoned **burgesses** (townsmen) with knights; Edward I's **1295 Model Parliament** made them regular!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "tax",
+     "start": 151.312,
+     "end": 162.683,
+     "cap": "**Quill:** Kings traded voice for **taxes** — so Parliament represented property! From c. **1430**, county votes needed **40-shilling** freehold land until **1832**.",
+     "who": "quill"
+    }
+   ]
+  },
+  {
+   "id": "crown",
+   "title": "Parliament vs the Crown",
+   "short": "Crown vs Parl",
+   "card": true,
+   "start": 163.583,
+   "end": 256.148,
+   "lines": [
+    {
+     "id": "divine",
+     "start": 165.383,
+     "end": 177.18,
+     "cap": "**Quill:** Behold the **Divine Right of Kings** — monarchs chosen by God, answering only to God! James I and **Charles I** (king from **1625**) swore by it.",
+     "who": "quill"
+    },
+    {
+     "id": "rule",
+     "start": 177.48,
+     "end": 187.805,
+     "cap": "**Tick:** From **1629 to 1640**, Charles ruled **11 years** without Parliament (**Personal Rule**), raising **Ship Money** without consent. War with Scotland forced a recall in **1640**!",
+     "who": "tick"
+    },
+    {
+     "id": "war",
+     "start": 188.105,
+     "end": 197.023,
+     "cap": "**Ms Patel:** Taxes were Parliament's lever. When Charles tried to arrest **five MPs** in **January 1642**, the **Civil Wars (1642–51)** began — Parliament's **New Model Army** won.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "exec",
+     "start": 197.323,
+     "end": 209.205,
+     "cap": "**Scroll:** Tried for treason, Charles I was executed on **30 January 1649**. On the scaffold he declared: “A subject and a sovereign are clean different things.”",
+     "who": "scroll"
+    },
+    {
+     "id": "rep",
+     "start": 209.505,
+     "end": 217.655,
+     "cap": "**Tick:** England became a republic (**1649–60**), with **Oliver Cromwell** as Lord Protector (**1653–58**) — not Henry VIII's minister Thomas Cromwell!",
+     "who": "tick"
+    },
+    {
+     "id": "glor",
+     "start": 217.955,
+     "end": 231.096,
+     "cap": "**Ms Patel:** Monarchy returned in **1660**. When Catholic **James II** ruled absolutely, politicians invited **William** and **Mary** in **1688** (**Glorious Revolution**); James fled, though Ireland and Scotland saw war.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "bor",
+     "start": 231.396,
+     "end": 244.004,
+     "cap": "**Scroll:** Parliament's **1689 Bill of Rights** set strict rules: no suspending laws, no taxes, and no peacetime army without Parliament — plus **free elections** and **free speech in Parliament**!",
+     "who": "scroll"
+    },
+    {
+     "id": "turn",
+     "start": 244.304,
+     "end": 255.248,
+     "cap": "**Arjun:** Classic **turning point** — compare **before** and **after**! Britain became a **constitutional monarchy**, ruling within laws made by Parliament, though only wealthy men voted.",
+     "who": "arjun"
+    }
+   ]
+  },
+  {
+   "id": "revolutions",
+   "title": "Revolutions, natural rights & abolition",
+   "short": "Rights 1776–1833",
+   "card": true,
+   "start": 256.148,
+   "end": 353.556,
+   "lines": [
+    {
+     "id": "locke",
+     "start": 257.948,
+     "end": 268.401,
+     "cap": "**Ms Patel:** In **1689**, **John Locke** argued everyone has **natural rights** — **Life, Liberty, Property (LLP)**. Rulers govern **by consent** and may be replaced if they break trust.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "sep",
+     "start": 268.701,
+     "end": 278.451,
+     "cap": "**Arjun:** **Montesquieu** added **separation of powers**: splitting government into law-makers, leaders, and independent courts so no ruler holds total power!",
+     "who": "arjun"
+    },
+    {
+     "id": "us",
+     "start": 278.751,
+     "end": 291.913,
+     "cap": "**Scroll:** **4 July 1776** — **Jefferson's US Declaration**: “We hold these truths to be self-evident, that all men are created equal … Life, Liberty and the pursuit of Happiness.”",
+     "who": "scroll"
+    },
+    {
+     "id": "const",
+     "start": 292.213,
+     "end": 304.565,
+     "cap": "**Tick:** The **US Constitution & Bill of Rights (1787–91)** added President, Congress, free speech, and fair trials. On **26 August 1789**, France's **Rights of Man** declared men 'free and equal in rights'.",
+     "who": "tick"
+    },
+    {
+     "id": "contra",
+     "start": 304.865,
+     "end": 318.284,
+     "cap": "**Arjun:** Huge **contradiction**! Jefferson enslaved over **600 people**, US slavery ran to **1865**, and **Olympe de Gouges** (**1791**) was executed in **1793**; French women voted in **1944**!",
+     "who": "arjun"
+    },
+    {
+     "id": "haiti",
+     "start": 318.584,
+     "end": 329.485,
+     "cap": "**Ms Patel:** Yet universal words outgrew their writers! In the **Haitian Revolution (1791–1804)**, enslaved people won freedom, founding the first state built by formerly enslaved people.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "abol1",
+     "start": 329.785,
+     "end": 341.412,
+     "cap": "**Scroll:** British **abolition** combined petitions and sugar boycotts from **Clarkson**, **Wilberforce**, and **Olaudah Equiano** with revolts like **Jamaica (1831–32)**.",
+     "who": "scroll"
+    },
+    {
+     "id": "abol2",
+     "start": 341.712,
+     "end": 352.656,
+     "cap": "**Tick:** Split the dates! **1807** banned the **slave trade**; **1833** banned **slavery** (from **1834**), paying owners **£20 million** with unpaid 'apprenticeships' until **1838**!",
+     "who": "tick"
+    }
+   ]
+  },
+  {
+   "id": "vote",
+   "title": "Widening the vote in Britain",
+   "short": "Britain's vote",
+   "card": true,
+   "start": 353.556,
+   "end": 440.744,
+   "lines": [
+    {
+     "id": "rotten",
+     "start": 355.356,
+     "end": 367.217,
+     "cap": "**Quill:** Before **1832**, just **5%** of UK adults voted! **Rotten boroughs** like **Old Sarum** elected MPs with tiny electorates, while Manchester had none.",
+     "who": "quill"
+    },
+    {
+     "id": "slow",
+     "start": 367.517,
+     "end": 380.68,
+     "cap": "**Tick:** Slow **rate of change**! **1832** axed rotten boroughs for **£10** householders (**7%**, 'male persons'). **1867** added town workers (**16%**); **1884** rural men (**28%**)!",
+     "who": "tick"
+    },
+    {
+     "id": "chart",
+     "start": 380.98,
+     "end": 392.521,
+     "cap": "**Ms Patel:** **1838 Chartists** demanded **Very Sensible People Pay Equal Yearly**: **Votes** for men, **Secret** ballot, no **Property** rule, **Pay** for MPs, **Equal** constituencies, **Yearly** elections!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "chart2",
+     "start": 392.821,
+     "end": 403.936,
+     "cap": "**Arjun:** Petitions (**1839, 1842, 1848**) were rejected, yet five of six points became law — including the **1872 secret ballot** stopping bribery. Only annual elections never happened!",
+     "who": "arjun"
+    },
+    {
+     "id": "leap",
+     "start": 404.236,
+     "end": 415.5,
+     "cap": "**Tick:** Sudden **turning point**! After World War One, **1918** gave all men **21+** and women **30+** with property the vote — leaping from **28% to 74%**!",
+     "who": "tick"
+    },
+    {
+     "id": "equal",
+     "start": 415.8,
+     "end": 428.579,
+     "cap": "**Ms Patel:** **1928** gave women equal **franchise** (voting rights) at **21** (~**97%**), and **1969** lowered the age to **18**! Hook: **32–67–84, then 18–28–69**!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "cont",
+     "start": 428.879,
+     "end": 439.844,
+     "cap": "**Scroll:** Check **continuity**: graduates and business owners kept a second vote until **1948** ('one person, one vote') — and Britain now debates votes at 16!",
+     "who": "scroll"
+    }
+   ]
+  },
+  {
+   "id": "udhr",
+   "title": "Human rights after 1945",
+   "short": "UDHR & rights",
+   "card": true,
+   "start": 440.744,
+   "end": 532.968,
+   "lines": [
+    {
+     "id": "lesson",
+     "start": 442.544,
+     "end": 453.445,
+     "cap": "**Ms Patel:** A sobering lesson: Hitler was appointed legally, then used laws to strip freedoms before the **Holocaust** — the murder of about **six million Jews**, Roma and Sinti, disabled people, and others.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "above",
+     "start": 453.745,
+     "end": 463.324,
+     "cap": "**Arjun:** That proved **elections alone do not make a free society**. **Human rights** protect minorities — standing **above** any government or majority vote!",
+     "who": "arjun"
+    },
+    {
+     "id": "un",
+     "start": 463.624,
+     "end": 475.549,
+     "cap": "**Scroll:** At **Nuremberg (1945–46)**, Nazis faced 'crimes against humanity'. Founded **24 October 1945**, the **UN** formed a Human Rights Commission chaired by **Eleanor Roosevelt**.",
+     "who": "scroll"
+    },
+    {
+     "id": "team",
+     "start": 475.849,
+     "end": 485.087,
+     "cap": "**Ms Patel:** Global drafters included **René Cassin**, **Peng Chun Chang**, **Charles Malik**, and **Hansa Mehta** (India), ensuring it read **'all human beings'**, not 'all men'!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "adopt",
+     "start": 485.387,
+     "end": 495.691,
+     "cap": "**Tick:** Adopted **10 December 1948** (**Human Rights Day**), the **Universal Declaration of Human Rights (UDHR)** passed **48 for, 0 against, 8 abstentions**!",
+     "who": "tick"
+    },
+    {
+     "id": "arts",
+     "start": 495.991,
+     "end": 509.004,
+     "cap": "**Scroll:** Its **30 articles** open with Article 1: “All human beings are born free and equal in dignity and rights.” Others ban torture, guarantee fair courts, free expression, and secret elections.",
+     "who": "scroll"
+    },
+    {
+     "id": "weak",
+     "start": 509.304,
+     "end": 520.419,
+     "cap": "**Arjun:** Its limit: a **declaration, not legally binding** in 1948! Later treaties — the **1950 European Convention** and **1966 UN covenants** — added legal force.",
+     "who": "arjun"
+    },
+    {
+     "id": "impact",
+     "start": 520.719,
+     "end": 532.068,
+     "cap": "**Ms Patel:** Its standard inspired **Rosa Parks (1955–56)** and **Martin Luther King (1963)** to win the US **1964** and **1965** Acts; in **South Africa**, **apartheid** ended in **1994**, electing **Nelson Mandela**!",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "singapore",
+   "title": "Democracy in Singapore",
+   "short": "Singapore",
+   "card": true,
+   "start": 532.968,
+   "end": 632.168,
+   "lines": [
+    {
+     "id": "pledge",
+     "start": 534.768,
+     "end": 551.899,
+     "cap": "**Scroll:** **S. Rajaratnam's 1966 National Pledge**: “We, the citizens of Singapore, pledge ourselves as one united people, regardless of race, language or religion, to build a democratic society based on justice and equality…”",
+     "who": "scroll"
+    },
+    {
+     "id": "jump",
+     "start": 552.199,
+     "end": 563.185,
+     "cap": "**Tick:** Voters leapt from **22,000** (**1948**) to **300,000** (**1955**) to **590,000** (**1959**) — over **25 times bigger** in **11 years**!",
+     "who": "tick"
+    },
+    {
+     "id": "whyjump",
+     "start": 563.485,
+     "end": 571.891,
+     "cap": "**Arjun:** Three causes: **automatic registration (1955)**, a **1957 citizenship law** for residents born in China, India, and Malaya, and **compulsory voting (1959)**!",
+     "who": "arjun"
+    },
+    {
+     "id": "path1",
+     "start": 572.191,
+     "end": 585.759,
+     "cap": "**Ms Patel:** Hook: **48–55–59–63–65**! **March 1948**: **6 elected seats** (women voted too). **April 1955**: **Rendel Constitution**, **25 of 32** seats, **David Marshall** Chief Minister.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "path2",
+     "start": 586.059,
+     "end": 596.939,
+     "cap": "**Tick:** **May 1959**: **self-government**, **51 seats**, **Lee Kuan Yew** PM (Britain kept defence and foreign affairs); **1963 merger**; **9 August 1965 independence**!",
+     "who": "tick"
+    },
+    {
+     "id": "speed",
+     "start": 597.239,
+     "end": 607.671,
+     "cap": "**Arjun:** Rate of change: Britain took **96 years** (1832–1928); Singapore went from 6 seats to a fully elected Assembly in **11 years (1948–59)**, after **1942–45**!",
+     "who": "arjun"
+    },
+    {
+     "id": "today",
+     "start": 607.971,
+     "end": 621.197,
+     "cap": "**Ms Patel:** Today's Parliament has **compulsory voting**, **age 21**, **NCMPs (1984)** for top losing opposition, **GRCs (1988)** for minority MPs, and an **elected President (1991; vote 1993)**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "neutral",
+     "start": 621.497,
+     "end": 631.268,
+     "cap": "**Scroll:** Historian's rule: describe these features **factually and neutrally**, explain reasons given, and weigh evidence — never argue party politics!",
+     "who": "scroll"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 632.168,
+   "end": 708.669,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 633.968,
+     "end": 637.531,
+     "cap": "**Ms Patel:** Before the bell — four memory hooks and six classic exam traps!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 637.831,
+     "end": 651.441,
+     "cap": "**Arjun:** **LLP** (Locke); **Very Sensible People Pay Equal Yearly**; **32–67–84, 18–28–69** (Britain); **48–55–59–63–65** (Singapore)!",
+     "who": "arjun"
+    },
+    {
+     "id": "t1",
+     "start": 651.741,
+     "end": 661.491,
+     "cap": "**Scroll:** Trap 1: claiming everyone voted in **Athens** (~1 in 10 men) or **1215 Magna Carta** (barons and free men, not peasants)!",
+     "who": "scroll"
+    },
+    {
+     "id": "t2",
+     "start": 661.791,
+     "end": 669.449,
+     "cap": "**Tick:** Trap 2: confusing **1807** (slave **trade**) with **1833** (**slavery**), or **Oliver Cromwell (1650s)** with Thomas Cromwell (1530s)!",
+     "who": "tick"
+    },
+    {
+     "id": "t3",
+     "start": 669.749,
+     "end": 681.461,
+     "cap": "**Arjun:** Trap 3: writing 'everyone voted'! Name the group: **1832** (~7%, middle-class men), **1918** (women **30+** with property, ~74%), **1928** (equal at **21**, ~97%)!",
+     "who": "arjun"
+    },
+    {
+     "id": "t4",
+     "start": 681.761,
+     "end": 687.905,
+     "cap": "**Ms Patel:** Trap 4: skipping **before and after** for a **turning point**, or skipping **slow, gradual, or sudden** for **rate of change**!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "t5",
+     "start": 688.205,
+     "end": 697.677,
+     "cap": "**Quill:** Trap 5: calling the **1948 UDHR** a binding law, or treating a declaration or pledge as reality instead of **aims and ideals**!",
+     "who": "quill"
+    },
+    {
+     "id": "t6",
+     "start": 697.977,
+     "end": 707.769,
+     "cap": "**Ms Patel:** Trap 6: calling **1959** Singapore's independence (**1959** = self-government; **1965** = independence) — and always stay factual and neutral!",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 708.669,
+   "end": 827.665,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 710.469,
+     "end": 715.504,
+     "cap": "**Arjun:** Five quick-fire questions! Say each answer out loud before the ring finishes.",
+     "who": "arjun"
+    },
+    {
+     "id": "q1",
+     "start": 715.804,
+     "end": 723.548,
+     "cap": "**Scroll:** Question 1: Who did **de Montfort (1265)** add, and what did the **1689 Bill of Rights** create?",
+     "who": "scroll"
+    },
+    {
+     "id": "a1",
+     "start": 727.848,
+     "end": 735.848,
+     "cap": "**Scroll:** **Burgesses** (townsmen) — and a **constitutional monarchy**: no taxes, army, or suspending laws without Parliament!",
+     "who": "scroll"
+    },
+    {
+     "id": "q2",
+     "start": 736.148,
+     "end": 740.799,
+     "cap": "**Tick:** Question 2: In British abolition, what changed in **1807** vs **1833**?",
+     "who": "tick"
+    },
+    {
+     "id": "a2",
+     "start": 745.099,
+     "end": 750.731,
+     "cap": "**Tick:** **1807** banned the **slave trade**; **1833** abolished **slavery itself** in most of the Empire!",
+     "who": "tick"
+    },
+    {
+     "id": "q3",
+     "start": 751.031,
+     "end": 758.455,
+     "cap": "**Arjun:** Question 3: How did women's votes differ in **1918** vs **1928**, and which **Chartist** point failed?",
+     "who": "arjun"
+    },
+    {
+     "id": "a3",
+     "start": 762.755,
+     "end": 769.603,
+     "cap": "**Ms Patel:** **1918**: women **30+** with property; **1928**: equal at **21** — **annual elections** never passed!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "q4",
+     "start": 769.903,
+     "end": 774.489,
+     "cap": "**Ms Patel:** Question 4: When was the **UDHR** adopted, who chaired it, and its main weakness?",
+     "who": "ms_patel"
+    },
+    {
+     "id": "a4",
+     "start": 778.789,
+     "end": 785.765,
+     "cap": "**Arjun:** **10 December 1948**, chaired by **Eleanor Roosevelt** — a **declaration, not legally binding**!",
+     "who": "arjun"
+    },
+    {
+     "id": "q5",
+     "start": 786.065,
+     "end": 792.849,
+     "cap": "**Quill:** Question 5: Name Singapore's steps (**48–55–59–63–65**), and what **GRCs** guarantee!",
+     "who": "quill"
+    },
+    {
+     "id": "a5",
+     "start": 797.149,
+     "end": 805.448,
+     "cap": "**Scroll:** **6 seats, Rendel, self-government, merger, independence** — **GRCs** guarantee **minority representation**!",
+     "who": "scroll"
+    },
+    {
+     "id": "outro",
+     "start": 805.748,
+     "end": 809.759,
+     "cap": "**Ms Patel:** Brilliant work! Now head to **Practise** for the Quick check and democracy drills.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 810.059,
+     "end": 818.976,
+     "cap": "**Quill:** Behold my fair ballot box: **secret ballot**, **one person one vote**, ALL archive members eligible, and rules above rulers!",
+     "who": "quill"
+    },
+    {
+     "id": "sting2",
+     "start": 819.276,
+     "end": 826.465,
+     "cap": "**Scroll:** Stamped **DEMOCRATIC!** with my wax seal — though Arjun is guarding that padlock until every vote is counted!",
+     "who": "scroll"
+    }
+   ]
+  }
+ ],
+ "total": 827.665
+}

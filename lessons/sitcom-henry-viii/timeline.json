@@ -1,0 +1,622 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Henry VIII and the Tudors",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 71.081,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.211,
+     "cap": "Room H2, Raffles Quay Academy, Singapore. Quill unveils his Tudor exhibition.",
+     "who": "narr"
+    },
+    {
+     "id": "display",
+     "start": 6.511,
+     "end": 17.476,
+     "cap": "**Quill:** Behold **Henry VIII**! Won **Bosworth in 1485**, turned England **Protestant**, wrote Greensleeves, and hired one adviser called **Thomas Everything**!",
+     "who": "quill"
+    },
+    {
+     "id": "bosworth",
+     "start": 17.776,
+     "end": 25.989,
+     "cap": "**Tick:** Stop the clock! His father **Henry VII** won Bosworth in **1485**! **Henry VIII** inherited **peacefully in 1509**!",
+     "who": "tick"
+    },
+    {
+     "id": "protest",
+     "start": 26.289,
+     "end": 36.849,
+     "cap": "**Arjun:** Henry VIII did **not** become Protestant — he broke with the Pope but kept Catholic beliefs! And Greensleeves first appears in **1580**, decades after he died!",
+     "who": "arjun"
+    },
+    {
+     "id": "thomases",
+     "start": 37.149,
+     "end": 41.843,
+     "cap": "**Scroll:** And there were **four different Thomases** — **Wolsey, Cromwell, Cranmer, and More**!",
+     "who": "scroll"
+    },
+    {
+     "id": "enquiry",
+     "start": 42.143,
+     "end": 53.279,
+     "cap": "**Ms Patel:** Our Term 1 enquiry asks **under what circumstances kings rose to power**. Unlike William I's conquest or John's disputed crown, Henry VIII's rise had **two stages**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "roadmap",
+     "start": 53.579,
+     "end": 64.501,
+     "cap": "**Arjun:** First, a peaceful inheritance his father secured. Second, vast growth in royal power — through the Great Matter, Rome, monasteries, six wives, and propaganda!",
+     "who": "arjun"
+    },
+    {
+     "id": "title",
+     "start": 64.801,
+     "end": 69.281,
+     "cap": "**ARCHIVE FEVER** — Episode 4: Henry VIII and the Tudors.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "tudors",
+   "title": "Bosworth and the first Tudor",
+   "short": "Henry VII",
+   "card": true,
+   "start": 71.081,
+   "end": 153.32,
+   "lines": [
+    {
+     "id": "roses",
+     "start": 72.881,
+     "end": 83.441,
+     "cap": "**Ms Patel:** From **1455 to 1485**, two branches descended from Edward III — **Lancaster** (red rose) and **York** (white rose) — fought the **Wars of the Roses**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "bosworth",
+     "start": 83.741,
+     "end": 94.152,
+     "cap": "**Tick:** On **22 August 1485**, **Henry Tudor** beat and killed Yorkist king **Richard III** at **Bosworth**, helped decisively when **Sir William Stanley** joined Henry!",
+     "who": "tick"
+    },
+    {
+     "id": "claim",
+     "start": 94.452,
+     "end": 106.292,
+     "cap": "**Scroll:** Henry VII started the Tudor **dynasty** — a family ruling across generations. His blood claim through **Margaret Beaufort** was weak, so he had to make himself hard to remove.",
+     "who": "scroll"
+    },
+    {
+     "id": "unite",
+     "start": 106.592,
+     "end": 116.021,
+     "cap": "**Ms Patel:** In **January 1486**, he married **Elizabeth of York**, uniting both houses under the red-and-white **Tudor rose** so Yorkists had less reason to rebel.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "rivals",
+     "start": 116.321,
+     "end": 130.636,
+     "cap": "**Arjun:** He beat **pretenders** — false royal claimants: **Lambert Simnel** lost at **Stoke (1487)** and worked in the royal kitchens; **Perkin Warbeck** was captured in **1497** and executed in **1499**.",
+     "who": "arjun"
+    },
+    {
+     "id": "nobles",
+     "start": 130.936,
+     "end": 144.461,
+     "cap": "**Scroll:** He limited private armies, made nobles sign **bonds** promising huge fines if disloyal, built a rich treasury, and dated his reign from **21 August 1485** — the day **before** Bosworth!",
+     "who": "scroll"
+    },
+    {
+     "id": "peaceful",
+     "start": 144.761,
+     "end": 152.42,
+     "cap": "**Ms Patel:** After **24 years**, Henry VII died in **1509** — and his son **Henry VIII** inherited peacefully without a battle.",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "young",
+   "title": "Young Henry: Renaissance prince",
+   "short": "Young Henry",
+   "card": true,
+   "start": 153.32,
+   "end": 242.833,
+   "lines": [
+    {
+     "id": "second",
+     "start": 155.12,
+     "end": 165.979,
+     "cap": "**Tick:** Born **28 June 1491**, Henry was a **second son**! When elder brother **Prince Arthur** died in **April 1502**, ten-year-old Henry became **heir**, next for the throne.",
+     "who": "tick"
+    },
+    {
+     "id": "king",
+     "start": 166.279,
+     "end": 180.508,
+     "cap": "**Arjun:** King at **17** in **April 1509**, Henry arrested his father's hated tax collectors **Empson and Dudley**, then married Arthur's widow, **Catherine of Aragon**, with a papal **dispensation** — special Church permission.",
+     "who": "arjun"
+    },
+    {
+     "id": "prince",
+     "start": 180.808,
+     "end": 194.205,
+     "cap": "**Quill:** Forget the myth Henry was always unhealthy! Young Henry was a **Renaissance** prince — Europe's rebirth of learning and arts — tall, musical, educated, and champion at jousting, hunting, and tennis!",
+     "who": "quill"
+    },
+    {
+     "id": "quote",
+     "start": 194.505,
+     "end": 206.857,
+     "cap": "**Scroll:** A Venetian diplomat wrote in **1515**: “His Majesty is the handsomest potentate I ever set eyes on.” Check **provenance**, though — foreign diplomats often flattered kings!",
+     "who": "scroll"
+    },
+    {
+     "id": "wolsey",
+     "start": 207.157,
+     "end": 217.013,
+     "cap": "**Ms Patel:** Henry left daily work to **Cardinal Thomas Wolsey**, a butcher's son who became **Lord Chancellor** — top minister and legal chief — in **1515** for nearly 15 years.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "gold",
+     "start": 217.313,
+     "end": 228.94,
+     "cap": "**Quill:** Craving glory, Henry invaded France in **1513**, then dazzled French king **Francis I** near Calais at the **Field of the Cloth of Gold** in **June 1520**!",
+     "who": "quill"
+    },
+    {
+     "id": "defender",
+     "start": 229.24,
+     "end": 241.933,
+     "cap": "**Arjun:** In **1521**, Henry attacked Martin Luther in a book, earning the Pope's title **Defender of the Faith** — still **F D** on British coins! Yet marrying his brother's widow would soon cause crisis.",
+     "who": "arjun"
+    }
+   ]
+  },
+  {
+   "id": "matter",
+   "title": "The 'Great Matter'",
+   "short": "Great Matter",
+   "card": true,
+   "start": 242.833,
+   "end": 322.683,
+   "lines": [
+    {
+     "id": "crisis",
+     "start": 244.633,
+     "end": 254.937,
+     "cap": "**Ms Patel:** By **1527**, Henry and Catherine had been married **18 years**. After at least six pregnancies, only one child survived: **Princess Mary**, born in **1516**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "fear",
+     "start": 255.237,
+     "end": 265.136,
+     "cap": "**Arjun:** No woman had ever ruled England, and the Wars of the Roses were only **40 years** past — Henry feared a disputed succession could restart civil war!",
+     "who": "arjun"
+    },
+    {
+     "id": "anne",
+     "start": 265.436,
+     "end": 277.788,
+     "cap": "**Quill:** By **1526**, Henry loved **Anne Boleyn**, who refused to be his mistress — she wanted to be queen! Henry also cited **Leviticus**, arguing God was punishing his marriage!",
+     "who": "quill"
+    },
+    {
+     "id": "annul",
+     "start": 278.088,
+     "end": 286.728,
+     "cap": "**Scroll:** Use the right word: Henry wanted an **annulment**, not a modern divorce — a ruling that his marriage to Catherine had **never been valid**.",
+     "who": "scroll"
+    },
+    {
+     "id": "pope",
+     "start": 287.028,
+     "end": 298.975,
+     "cap": "**Tick:** Why did **Pope Clement VII** refuse? In **May 1527**, Emperor **Charles V**'s troops sacked Rome, controlling the Pope — and Charles V was **Catherine's nephew**, not brother or father!",
+     "who": "tick"
+    },
+    {
+     "id": "court",
+     "start": 299.275,
+     "end": 310.453,
+     "cap": "**Ms Patel:** Catherine insisted her marriage to Arthur was never consummated. At the **1529 Blackfriars court**, she knelt before Henry — then **Cardinal Campeggio** sent the case back to Rome.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "fall",
+     "start": 310.753,
+     "end": 321.783,
+     "cap": "**Arjun:** Wolsey failed, lost Lord Chancellor in **October 1529**, was arrested for treason in **1530**, and died at Leicester — pushing Henry toward a radical break.",
+     "who": "arjun"
+    }
+   ]
+  },
+  {
+   "id": "rome",
+   "title": "The Break with Rome",
+   "short": "Break w/ Rome",
+   "card": true,
+   "start": 322.683,
+   "end": 417.851,
+   "lines": [
+    {
+     "id": "newmen",
+     "start": 324.483,
+     "end": 333.08,
+     "cap": "**Ms Patel:** Henry turned to **Thomas Cromwell**, a Putney lawyer using **Parliament** to pass laws, and **Thomas Cranmer**, made **Archbishop of Canterbury** in **1533**.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "steps",
+     "start": 333.38,
+     "end": 346.479,
+     "cap": "**Tick:** **January 1533**: Henry secretly marries **Anne Boleyn**, who is pregnant. The **Act in Restraint of Appeals** blocks Rome. **May**: Cranmer declares Catherine's marriage invalid. **September**: **Elizabeth** is born!",
+     "who": "tick"
+    },
+    {
+     "id": "supremacy",
+     "start": 346.779,
+     "end": 361.477,
+     "cap": "**Scroll:** In **November 1534**, the **Act of Supremacy** declared: “The King our sovereign lord, his heirs and successors… shall be taken, accepted and reputed the only supreme head in earth of the Church of England.”",
+     "who": "scroll"
+    },
+    {
+     "id": "shift",
+     "start": 361.777,
+     "end": 374.172,
+     "cap": "**Arjun:** Huge power shift! Before 1534, the Pope oversaw bishops, Church courts, and taxes. Afterwards, **Henry** ruled Church and State — and passing laws strengthened **Parliament** too!",
+     "who": "arjun"
+    },
+    {
+     "id": "more",
+     "start": 374.472,
+     "end": 388.168,
+     "cap": "**Ms Patel:** The **1534 Act of Succession** and **Treason Act** punished refusal with death. Bishop **John Fisher** and **Sir Thomas More** refused; beheaded on **6 July 1535**, More died “the King's good servant, but God's first”.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "motives",
+     "start": 388.468,
+     "end": 400.756,
+     "cap": "**Quill:** Remember **H M P R — Heirs Make Popes Rage**! **Heir** triggered it; **Money**, **Power**, and **Religion** — **Protestant** ideas of the **Reformation**, challenging Rome — made it permanent!",
+     "who": "quill"
+    },
+    {
+     "id": "catholic",
+     "start": 401.056,
+     "end": 410.72,
+     "cap": "**Arjun:** Watch out! England was **not yet Protestant**! Henry rejected the Pope but kept most **Catholic beliefs**, like the Mass — only the top boss changed!",
+     "who": "arjun"
+    },
+    {
+     "id": "four",
+     "start": 411.02,
+     "end": 416.951,
+     "cap": "**Scroll:** Lock in the four Thomases: **Wolsey Fell**, **Cromwell Fixed**, **Cranmer Freed**, **More Refused**!",
+     "who": "scroll"
+    }
+   ]
+  },
+  {
+   "id": "monasteries",
+   "title": "Dissolution of the Monasteries",
+   "short": "Monasteries",
+   "card": true,
+   "start": 417.851,
+   "end": 521.659,
+   "lines": [
+    {
+     "id": "houses",
+     "start": 419.651,
+     "end": 427.139,
+     "cap": "**Ms Patel:** About **800** monasteries, nunneries, and friaries owned huge land — feeding the poor, caring for the sick, and sheltering travellers.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "valor",
+     "start": 427.439,
+     "end": 440.687,
+     "cap": "**Scroll:** In the **Dissolution of the Monasteries**, Henry closed them for their wealth. In **1535**, the **Valor Ecclesiasticus** measured Church riches while Cromwell's **commissioners** reported corrupt monks.",
+     "who": "scroll"
+    },
+    {
+     "id": "nop",
+     "start": 440.987,
+     "end": 453.445,
+     "cap": "**Arjun:** Test **provenance** with **NOP** — Nature, Origin, Purpose! Cromwell paid those commissioners; quick visits gave Henry excuses! Real motives: **money** and ending loyalty to the Pope!",
+     "who": "arjun"
+    },
+    {
+     "id": "stages",
+     "start": 453.745,
+     "end": 469.212,
+     "cap": "**Tick:** **1536** closed **smaller houses** under **£200 a year**. **1538–1540** forced **larger houses** to surrender, ending at **Waltham Abbey** (**March 1540**); resisting abbots like Glastonbury died in **1539**.",
+     "who": "tick"
+    },
+    {
+     "id": "grace",
+     "start": 469.512,
+     "end": 480.093,
+     "cap": "**Ms Patel:** In **October 1536**, around **30,000** northerners joined the **Pilgrimage of Grace**, led by lawyer **Robert Aske**, defending monasteries while claiming loyalty to Henry.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "oath",
+     "start": 480.393,
+     "end": 494.388,
+     "cap": "**Scroll:** Their **1536 oath** swore: “Ye shall not enter into this our Pilgrimage of Grace for the commonwealth, but only for the love that ye do bear unto Almighty God, his faith, and to Holy Church militant…”",
+     "who": "scroll"
+    },
+    {
+     "id": "crush",
+     "start": 494.688,
+     "end": 507.296,
+     "cap": "**Arjun:** Outnumbered, the **Duke of Norfolk** promised pardon and a parliament. After a new **1537** rising, Henry broke his word — executing about **200** people, including Aske at York.",
+     "who": "arjun"
+    },
+    {
+     "id": "wealth",
+     "start": 507.596,
+     "end": 520.759,
+     "cap": "**Ms Patel:** Abbey land, gold, and lead flowed via the **Court of Augmentations** to fund wars and **nobles and gentry** — giving families a stake against Rome — while monks lost homes, the poor lost help, and **Fountains Abbey** became ruins.",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "wives",
+   "title": "Wives, image and royal power",
+   "short": "Wives & Power",
+   "card": true,
+   "start": 521.659,
+   "end": 637.456,
+   "lines": [
+    {
+     "id": "order",
+     "start": 523.459,
+     "end": 536.259,
+     "cap": "**Quill:** Six wives! **A Bold Sailor Crossed Heavy Pacific** — **Aragon, Boleyn, Seymour, Cleves, Howard, Parr** — and **divorced, beheaded, died; divorced, beheaded, survived** — meaning **annulled**!",
+     "who": "quill"
+    },
+    {
+     "id": "scale",
+     "start": 536.559,
+     "end": 551.94,
+     "cap": "**Tick:** To scale: **Catherine of Aragon** lasted **24 years** (**Mary**, 1516); the next five fit into **14 years**! **Anne Boleyn** (**Elizabeth**, 1533) was beheaded **May 1536** on likely false charges.",
+     "who": "tick"
+    },
+    {
+     "id": "edward",
+     "start": 552.24,
+     "end": 569.477,
+     "cap": "**Ms Patel:** **Jane Seymour** bore **Edward** (**12 Oct 1537**), dying twelve days later. **Anne of Cleves** lasted six months (**1540**); **Cromwell** died **28 July 1540**, the day Henry married **Catherine Howard** (executed **1542**). **Catherine Parr** survived.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "holbein",
+     "start": 569.777,
+     "end": 586.609,
+     "cap": "**Arjun:** Spot **propaganda** — images shaping opinion! **Hans Holbein's 1537** Whitehall portrait shows wide stance, padded shoulders, jewels, and dagger — projecting power after a **1536 jousting injury**, rebellion, and no son yet!",
+     "who": "arjun"
+    },
+    {
+     "id": "useful",
+     "start": 586.909,
+     "end": 597.832,
+     "cap": "**Scroll:** Check **NOP**! Holbein's official painting is limited for Henry's real health at **46**, yet **very useful** for the unbeatable image Henry **wanted**!",
+     "who": "scroll"
+    },
+    {
+     "id": "other",
+     "start": 598.132,
+     "end": 608.287,
+     "cap": "**Quill:** Add **Hampton Court**, the **1539 Great Bible** title page, and coins — where less silver let copper show on his nose: **“Old Coppernose”**!",
+     "who": "quill"
+    },
+    {
+     "id": "power",
+     "start": 608.587,
+     "end": 620.981,
+     "cap": "**Ms Patel:** Dying **28 January 1547**, aged **55**, Henry ruled the Church, brought Wales under English law (**1535–42**), became **King of Ireland (1541)**, and grew the navy — while making **Parliament** vital.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "after",
+     "start": 621.281,
+     "end": 636.556,
+     "cap": "**Tick:** All three children ruled! **Edward VI** (aged 9) turned England more Protestant; **Mary** tried to restore Catholicism; **Elizabeth I** turned it more Protestant again — Tudors to **1603**, reaching **St Andrew's Cathedral in Singapore**!",
+     "who": "tick"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 637.456,
+   "end": 705.637,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 639.256,
+     "end": 642.669,
+     "cap": "**Ms Patel:** Before the bell — four memory hooks and six Tudor exam traps!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 642.969,
+     "end": 656.729,
+     "cap": "**Arjun:** **Heirs Make Popes Rage** (HMPR); **Wolsey Fell, Cromwell Fixed, Cranmer Freed, More Refused**; **A Bold Sailor Crossed Heavy Pacific**; and **divorced, beheaded, died; divorced, beheaded, survived**!",
+     "who": "arjun"
+    },
+    {
+     "id": "t1",
+     "start": 657.029,
+     "end": 665.051,
+     "cap": "**Tick:** Trap 1: mixing up **Henry VII** (won Bosworth, **1485**) and **Henry VIII** (inherited peacefully, **1509**)!",
+     "who": "tick"
+    },
+    {
+     "id": "t2",
+     "start": 665.351,
+     "end": 672.689,
+     "cap": "**Arjun:** Trap 2: calling Henry VIII a **Protestant** — he rejected the Pope yet kept **Catholic beliefs** like the Mass!",
+     "who": "arjun"
+    },
+    {
+     "id": "t3",
+     "start": 672.989,
+     "end": 681.053,
+     "cap": "**Scroll:** Trap 3: saying modern 'divorce' or giving only **one motive** — say **annulment**, and link **heir, money, power, and religion**!",
+     "who": "scroll"
+    },
+    {
+     "id": "t4",
+     "start": 681.353,
+     "end": 687.711,
+     "cap": "**Ms Patel:** Trap 4: confusing the **four Thomases**, or calling **Charles V** Catherine's brother or father — he was her **nephew**!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "t5",
+     "start": 688.011,
+     "end": 697.227,
+     "cap": "**Quill:** Trap 5: telling the six wives' drama instead of answering about **power** or **succession** — and keep the two Annes and three Catherines straight!",
+     "who": "quill"
+    },
+    {
+     "id": "t6",
+     "start": 697.527,
+     "end": 704.737,
+     "cap": "**Ms Patel:** Trap 6: trusting **commissioners' reports** or **Holbein's portraits** blindly — check **NOP provenance** and ask **useful FOR what**!",
+     "who": "ms_patel"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 705.637,
+   "end": 831.609,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 707.437,
+     "end": 712.472,
+     "cap": "**Arjun:** Five quick-fire questions! Say each answer out loud before the ring finishes.",
+     "who": "arjun"
+    },
+    {
+     "id": "q1",
+     "start": 712.772,
+     "end": 719.556,
+     "cap": "**Tick:** Question 1: Who won **Bosworth (1485)** — and how did **Henry VIII** become king in **1509**?",
+     "who": "tick"
+    },
+    {
+     "id": "a1",
+     "start": 723.856,
+     "end": 732.389,
+     "cap": "**Tick:** **Henry VII** won Bosworth in **1485**; because he secured the dynasty, **Henry VIII** inherited **peacefully** in **1509**!",
+     "who": "tick"
+    },
+    {
+     "id": "q2",
+     "start": 732.689,
+     "end": 736.807,
+     "cap": "**Ms Patel:** Question 2: Why would **Pope Clement VII** not grant Henry's **annulment**?",
+     "who": "ms_patel"
+    },
+    {
+     "id": "a2",
+     "start": 741.107,
+     "end": 749.96,
+     "cap": "**Arjun:** Emperor **Charles V** — **Catherine's nephew** — sacked Rome in **May 1527** and controlled the Pope, while Catherine appealed to Rome!",
+     "who": "arjun"
+    },
+    {
+     "id": "q3",
+     "start": 750.26,
+     "end": 757.257,
+     "cap": "**Scroll:** Question 3: What did the **Act of Supremacy (1534)** do — and did it make England **Protestant**?",
+     "who": "scroll"
+    },
+    {
+     "id": "a3",
+     "start": 761.557,
+     "end": 768.875,
+     "cap": "**Scroll:** It made Henry **Supreme Head of the Church of England** — yet **no**, he kept most **Catholic beliefs**, like the Mass!",
+     "who": "scroll"
+    },
+    {
+     "id": "q4",
+     "start": 769.175,
+     "end": 776.236,
+     "cap": "**Quill:** Question 4: Name the **1536** northern rebellion against closing the monasteries and its leader!",
+     "who": "quill"
+    },
+    {
+     "id": "a4",
+     "start": 780.536,
+     "end": 788.877,
+     "cap": "**Ms Patel:** The **Pilgrimage of Grace** (October 1536), led by **Robert Aske** — crushed with about **200** executions in **1537**!",
+     "who": "ms_patel"
+    },
+    {
+     "id": "q5",
+     "start": 789.177,
+     "end": 794.617,
+     "cap": "**Arjun:** Question 5: Name Henry's **six wives in order** — and who was **Edward VI's** mother?",
+     "who": "arjun"
+    },
+    {
+     "id": "a5",
+     "start": 798.917,
+     "end": 807.579,
+     "cap": "**Quill:** **Catherine of Aragon, Anne Boleyn, Jane Seymour, Anne of Cleves, Catherine Howard, Catherine Parr** — **Jane Seymour** was Edward's mother!",
+     "who": "quill"
+    },
+    {
+     "id": "outro",
+     "start": 807.879,
+     "end": 811.655,
+     "cap": "**Ms Patel:** Brilliant work! Now head to **Practise** for the Quick check and Tudor drills.",
+     "who": "ms_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 811.955,
+     "end": 822.92,
+     "cap": "**Quill:** Wait! Behold my fixed Tudor display: **Henry VII** at Bosworth, **Henry VIII** keeping Catholic Mass, four separate **Thomases**, and zero Greensleeves!",
+     "who": "quill"
+    },
+    {
+     "id": "sting2",
+     "start": 823.22,
+     "end": 830.409,
+     "cap": "**Scroll:** Stamped **Approved** with my wax seal, Quill! Though Arjun is still checking the provenance on your Holbein portrait!",
+     "who": "scroll"
+    }
+   ]
+  }
+ ],
+ "total": 831.609
+}
