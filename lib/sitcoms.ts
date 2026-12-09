@@ -8,6 +8,7 @@ export interface SitcomInfo {
   dek: string;
   minutes: number;
   chapters: number;
+  youtubeId?: string;
 }
 
 export const SITCOMS: Record<string, SitcomInfo> = {
@@ -17,7 +18,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Historian's Toolkit",
     "dek": "Quill gives a Norman knight a wristwatch, Tick panics over 1900, and Room H2 masters chronology, sources, provenance, interpretations, causes, and significance — nine scenes.",
     "minutes": 13,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "BLZu8xeE498"
   },
   "william-i": {
     "href": "/lessons/sitcom-william-i.html",
@@ -25,7 +27,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "William I and the Norman Conquest",
     "dek": "Quill mixes up two Harolds, Tick panics over a 1066 Domesday label, and Room H2 unpacks Hastings, motte-and-bailey castles, the feudal system, and the Norman impact — nine scenes.",
     "minutes": 13,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "SGGvzlWdeuI"
   },
   "king-john": {
     "href": "/lessons/sitcom-king-john.html",
@@ -33,7 +36,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "King John and Magna Carta",
     "dek": "Quill hands King John a felt-tip pen and Robin Hood, Scroll guards his royal wax seal, and Room H2 uncovers how John gained power, lost his barons, and sealed Magna Carta — nine scenes.",
     "minutes": 14,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "lJ6tPIZb-NM"
   },
   "henry-viii": {
     "href": "/lessons/sitcom-henry-viii.html",
@@ -41,7 +45,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Henry VIII and the Tudors",
     "dek": "Quill muddles Henry VII with Henry VIII and blends four Thomases into one, while Room H2 unpacks Bosworth, the Great Matter, the Break with Rome, the monasteries, six wives, and Tudor power — nine scenes.",
     "minutes": 14,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "jzHhIJ1X7PA"
   },
   "power-of-monarchs": {
     "href": "/lessons/sitcom-power-of-monarchs.html",
@@ -49,7 +54,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "How Did Monarchs Gain and Keep Power?",
     "dek": "Quill unveils a one-ticket crown machine, Tick splits the two Arthurs, and Room H2 compares William I, John, Henry VIII, and monarchy across Asia to build a top enquiry essay — nine scenes.",
     "minutes": 13,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "JPc3akx55Wo"
   },
   "weimar-germany": {
     "href": "/lessons/sitcom-weimar-germany.html",
@@ -57,7 +63,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Weimar Germany in Crisis",
     "dek": "Quill tries to buy prop bread for 200 billion marks, Tick untangles 1918–33, and Room H2 traces the crises that broke German democracy — nine scenes.",
     "minutes": 14,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "QYJ_LYWxpmU"
   },
   "hitler-rise": {
     "href": "/lessons/sitcom-hitler-rise.html",
@@ -65,7 +72,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Hitler's Rise to Power",
     "dek": "Room H2 fact-checks Quill's exam board and traces how crisis, weak government, and propaganda put Hitler in power — and how he used the law to build a dictatorship — nine scenes.",
     "minutes": 13,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "FkwSLjVh1iE"
   },
   "mao-china": {
     "href": "/lessons/sitcom-mao-china.html",
@@ -73,7 +81,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Mao and Communist China",
     "dek": "Quill gets Mao's rise completely backwards, Tick untangles 1911 to 1976, and Room H2 traces how crisis, war, and ideology shaped Communist China — nine scenes.",
     "minutes": 14,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "6ibRA5nrTfA"
   },
   "pol-pot": {
     "href": "/lessons/sitcom-pol-pot.html",
@@ -81,7 +90,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Pol Pot and the Khmer Rouge",
     "dek": "Quill muddles his revision flashcards, Tick sets 1953 to 2018 straight, and Room H2 examines how war and crisis opened the door to the Khmer Rouge — and how Cambodia remembers — nine scenes.",
     "minutes": 14,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "K4ESY29yWY0"
   },
   "why-dictatorships": {
     "href": "/lessons/sitcom-why-dictatorships.html",
@@ -89,7 +99,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Why Do Dictatorships Rise?",
     "dek": "Quill unveils a one-size-fits-all dictator recipe, Tick untangles 1933, 1949, and 1975, and Room H2 compares Hitler, Mao, and Pol Pot to judge how crisis, weak government, and leadership made dictatorships rise — nine scenes.",
     "minutes": 14,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "ZTMQAQF3eok"
   },
   "french-revolution": {
     "href": "/lessons/sitcom-french-revolution.html",
@@ -97,7 +108,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The French Revolution",
     "dek": "Quill prints three classic French Revolution myths on his playbill, and Room H2 investigates the Three Estates, 1789, the Reign of Terror, Napoleon, and who really gained equal rights — nine scenes.",
     "minutes": 14,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "LYcVxMiuJYc"
   },
   "womens-suffrage": {
     "href": "/lessons/sitcom-womens-suffrage.html",
@@ -105,7 +117,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Votes for Women",
     "dek": "Quill mixes up suffragists and suffragettes on a museum banner, Tick rescues 1918 from 1928, and Room H2 weighs sixty years of campaigning, war work, and global suffrage — nine scenes.",
     "minutes": 14,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "-TGbmO6NUJY"
   },
   "democracy-rights": {
     "href": "/lessons/sitcom-democracy-rights.html",
@@ -113,6 +126,7 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Road to Democracy and Human Rights",
     "dek": "Quill crowns himself Room H2 President-for-Life with a rigged feather-only ballot box, so Arjun, Ms Patel, Scroll, and Tick trace 2,500 years from Athens and Magna Carta to the UDHR and Singapore's ballot box — nine scenes.",
     "minutes": 14,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "C6eKLvRYdps"
   }
 };
